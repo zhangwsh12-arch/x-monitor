@@ -1,0 +1,141 @@
+{
+  "date": "2026-11-23",
+  "generated_at": "2026-11-30T16:36:44.957629+08:00",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 2,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2124744693812752877",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2124744693812752877",
+          "text": "RT @NIKKE_japan: 【#NIKKE オケコンPV公開】\n『勝利の女神：NIKKE』オーケストラコンサート「NIKKE ORCHESTRAL CONCERT Echoes of Eternity」のPV Full Ver.を公開します！\n\nさらに、ただいまチケットの…",
+          "created_at": "Mon Nov 23 05:59:45 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 16609,
+            "retweet": 3345,
+            "reply": 69,
+            "quote": 466,
+            "view": 612409
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "NIKKE_japan",
+            "text": "【#NIKKE オケコンPV公開】\n『勝利の女神：NIKKE』オーケストラコンサート「NIKKE ORCHESTRAL CONCERT Echoes of Eternity」のPV Full Ver.を公開します！\n\nさらに、ただいまチケットの二次抽選受付中🎫\n\nおなじみの旋律が、再びコンサートホールに響き渡る――\n心に残るひとときを、ぜひ会場でお過ごしください♬\n\n◆公演情報\n開催日：2027年1月9日(土)\n会場：パシフィコ横浜 国立大ホール\n\n◆受付締切\n11月29日23:59\n\n詳細はスレッド内のURLよりご確認ください。\n\n#NIKKEconcert2027 #ニケオケコン2027",
+            "url": "https://x.com/NIKKE_japan/status/2124019980585074815"
+          },
+          "text_zh": "RT @NIKKE_japan: 【#NIKKE 音乐会PV公开】\n《胜利女神：NIKKE》管弦音乐会「NIKKE ORCHESTRAL CONCERT Echoes of Eternity」的PV完整版现已公开！\n\n此外，目前门票…"
+        },
+        {
+          "id": "2124741863127281994",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2124741863127281994",
+          "text": "RT @Hobbysakura: 🌌彩色見本初公開！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n人気アクションアドベンチャーゲーム\n『Stellar Blade』より\n◤ステラーブレイド デフォルメフィギュアシリーズ◢\n\nなんと今回、全8キャラクターの彩…",
+          "created_at": "2026-11-23T05:48:30+00:00",
+          "author_handle": "jamm3rd",
+          "lang": "ja",
+          "source_tweet": {
+            "handle": "Hobbysakura",
+            "text": "🌌彩色見本初公開！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n人気アクションアドベンチャーゲーム\n『Stellar Blade』より\n◤ステラーブレイド デフォルメフィギュアシリーズ◢\n\nなんと今回、全8キャラクターの彩色見本を一挙初公開いたします！\n\n今後の続報も、どうぞお楽しみに！\n\n#HobbySakura新商品公開",
+            "url": "https://x.com/Hobbysakura/status/2124699468658573636",
+            "id": "2124699468658573636"
+          },
+          "text_zh": "转发 @Hobbysakura 的帖子：原作者首次公开《剑星》Q 版手办系列全部 8 名角色的彩色样品。",
+          "metrics": {
+            "like": "—",
+            "retweet": "—",
+            "reply": "—",
+            "quote": "—",
+            "view": "—"
+          },
+          "archive_source": "test_state_backup"
+        }
+      ],
+      "topic": "转发《剑星》手办彩色样品及 NIKKE 管弦音乐会消息。"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2124705193686413637",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2124705193686413637",
+          "text": "RT @Hobbysakura: 🌌彩色見本初公開！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n人気アクションアドベンチャーゲーム\n『Stellar Blade』より\n◤ステラーブレイド デフォルメフィギュアシリーズ◢\n\nなんと今回、全8キャラクターの彩…",
+          "created_at": "2026-11-23T03:22:47+00:00",
+          "author_handle": "_yoojoonseok",
+          "lang": "ja",
+          "source_tweet": {
+            "handle": "Hobbysakura",
+            "text": "🌌彩色見本初公開！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n人気アクションアドベンチャーゲーム\n『Stellar Blade』より\n◤ステラーブレイド デフォルメフィギュアシリーズ◢\n\nなんと今回、全8キャラクターの彩色見本を一挙初公開いたします！\n\n今後の続報も、どうぞお楽しみに！\n\n#HobbySakura新商品公開",
+            "url": "https://x.com/Hobbysakura/status/2124699468658573636",
+            "id": "2124699468658573636"
+          },
+          "text_zh": "转发 @Hobbysakura 的帖子：原作者首次公开《剑星》Q 版手办系列全部 8 名角色的彩色样品。",
+          "metrics": {
+            "like": "—",
+            "retweet": "—",
+            "reply": "—",
+            "quote": "—",
+            "view": "—"
+          },
+          "archive_source": "test_state_backup"
+        }
+      ],
+      "topic": "转发《剑星》× Hobby Sakura 手办彩色样品公开消息。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "该日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "剑星",
+        "NIKKE",
+        "线下活动",
+        "角色扮演",
+        "游戏展"
+      ],
+      "_yoojoonseok": [
+        "剑星",
+        "实体版发售",
+        "Switch2",
+        "联动内容",
+        "ShiftUp"
+      ]
+    },
+    "common": [
+      "剑星"
+    ]
+  },
+  "archive_basis": "created_at_beijing_day",
+  "archive_added_ids": [
+    "2124705193686413637",
+    "2124741863127281994"
+  ],
+  "archive_note": "本日 2 条动态补自已保存的测试状态；其互动量未保存。"
+}

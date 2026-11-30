@@ -13,7 +13,16 @@ on:
         required: true
         default: "daily"
         type: choice
-        options: [daily, weekly, backfill, repair]
+        options: [daily, daily_preview, weekly, backfill, repair]
+      preview_date:
+        description: "仅 daily_preview 使用：已结束的北京时间日期 YYYY-MM-DD"
+        required: false
+        type: string
+      preview_llm:
+        description: "仅 daily_preview 使用：用正式 AI 配置补足缺失的中文概述；不发送"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,7 +51,28 @@ jobs:
             echo "mode=daily" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Preview full-day report without sending
+        if: steps.mode.outputs.mode == 'daily_preview' && github.event_name == 'workflow_dispatch'
+        env:
+          PREVIEW_DATE: ${{ inputs.preview_date }}
+          PREVIEW_LLM: ${{ inputs.preview_llm }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: |
+          cd scripts
+          if [ -z "$PREVIEW_DATE" ]; then
+            echo "只读预览必须填写已结束的北京时间日期" >&2
+            exit 1
+          fi
+          if [ "$PREVIEW_LLM" = "true" ]; then
+            python push.py --preview-date "$PREVIEW_DATE" --preview-llm >> "$GITHUB_STEP_SUMMARY"
+          else
+            python push.py --preview-date "$PREVIEW_DATE" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Run
+        if: steps.mode.outputs.mode != 'daily_preview'
         env:
           TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
@@ -62,6 +92,7 @@ jobs:
           fi
 
       - name: Commit results
+        if: steps.mode.outputs.mode != 'daily_preview'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
