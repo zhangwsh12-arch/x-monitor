@@ -69,6 +69,7 @@ def interpret_daily(fetch_result: dict) -> dict:
         to_translate = [
             it for it in items
             if _is_2026(it)
+            and not it.get("text_zh")
             and (it.get("lang") or "").lower() not in ("zh", "zh-cn", "zh-tw", "zh-hans", "zh-hant")
         ]
         if to_translate:

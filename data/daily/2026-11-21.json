@@ -1,11 +1,10 @@
 {
   "date": "2026-11-21",
-  "generated_at": "2026-11-21T12:03:43.190466+09:00",
+  "generated_at": "2026-11-30T16:36:44.957629+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
       "name": "金亨泰",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 1,
@@ -41,7 +40,6 @@
     {
       "handle": "_yoojoonseok",
       "name": "Jason",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -49,12 +47,11 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     },
     {
       "handle": "hsyoo___",
       "name": "Yoo",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -62,7 +59,7 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     }
   ],
   "keywords": {
@@ -86,5 +83,6 @@
       "剑星",
       "Shift Up"
     ]
-  }
+  },
+  "archive_basis": "created_at_beijing_day"
 }

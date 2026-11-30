@@ -20,8 +20,17 @@ STATE_FILE = DATA_DIR / "state.json"
 for d in (DAILY_DIR, WEEKLY_DIR, DOCS_DIR):
     d.mkdir(parents=True, exist_ok=True)
 
-# ---------- 时区（KST = UTC+9）----------
+# ---------- 时区 ----------
 KST = timezone(timedelta(hours=9))
+BEIJING = timezone(timedelta(hours=8))
+
+
+def now_beijing() -> datetime:
+    return datetime.now(BEIJING)
+
+
+def beijing_date_key(dt: datetime) -> str:
+    return dt.astimezone(BEIJING).strftime("%Y-%m-%d")
 
 
 def now_kst() -> datetime:
@@ -133,6 +142,7 @@ class TwitterApiClient:
             "tweets": tweets,
             "has_next_page": raw.get("has_next_page", False),
             "next_cursor": raw.get("next_cursor", ""),
-            "status": raw.get("status") or raw.get("msg"),
+            "status": raw.get("status") if "status" in raw else raw.get("msg"),
+            "code": raw.get("code"),
             "message": raw.get("message") or raw.get("msg"),
         }

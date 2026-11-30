@@ -1,24 +1,46 @@
 {
   "date": "2026-11-16",
-  "generated_at": "2026-11-16T10:46:03.429554+09:00",
+  "generated_at": "2026-11-30T16:36:44.957629+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
       "name": "金亨泰",
-      "first_run": false,
       "counts": {
         "post": 0,
-        "retweet": 0,
+        "retweet": 1,
         "quote": 0,
         "reply": 0
       },
-      "items": [],
-      "topic": "今日无更新"
+      "items": [
+        {
+          "id": "2122168059725271059",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2122168059725271059",
+          "text": "RT @PaweSasko: With the legendary Kim Hyung Tae @jamm3rd, CEO of SHIFT UP, acclaimed artist, and the creative visionary behind the Stellar…",
+          "created_at": "2026-11-16T03:21:08+00:00",
+          "author_handle": "jamm3rd",
+          "lang": "",
+          "source_tweet": {
+            "handle": "PaweSasko",
+            "text": "With the legendary Kim Hyung Tae @jamm3rd, CEO of SHIFT UP, acclaimed artist, and the creative visionary behind the Stellar Blade. The office looks incredible, truly a space made by creatives, I loved my visit!\n\nAnd congrats for shipping Stellar Blade on Switch II 🔥 https://t.co/M8dYyCrpo6",
+            "url": "https://x.com/PaweSasko/status/2121985405138456690"
+          },
+          "text_zh": "转发 @PaweSasko 的帖子：原作者称到访 Shift Up，赞赏办公室的创作氛围，并祝贺《剑星》登陆 Switch II。",
+          "metrics": {
+            "like": "—",
+            "retweet": "—",
+            "reply": "—",
+            "quote": "—",
+            "view": "—"
+          },
+          "archive_source": "test_state_backup"
+        }
+      ],
+      "topic": "该日有动态，详见下方原文。"
     },
     {
       "handle": "_yoojoonseok",
       "name": "Jason",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -26,12 +48,11 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     },
     {
       "handle": "hsyoo___",
       "name": "Yoo",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -39,7 +60,7 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     }
   ],
   "keywords": {
@@ -64,5 +85,10 @@
       "Shift Up",
       "联动服装"
     ]
-  }
+  },
+  "archive_basis": "created_at_beijing_day",
+  "archive_added_ids": [
+    "2122168059725271059"
+  ],
+  "archive_note": "本日 1 条动态补自已保存的测试状态；其互动量未保存。"
 }

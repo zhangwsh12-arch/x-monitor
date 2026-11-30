@@ -1,11 +1,10 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T12:48:15.766443+09:00",
+  "generated_at": "2026-11-30T16:36:44.957629+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
       "name": "金亨泰",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -13,25 +12,46 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     },
     {
       "handle": "_yoojoonseok",
       "name": "Jason",
-      "first_run": false,
       "counts": {
         "post": 0,
-        "retweet": 0,
+        "retweet": 1,
         "quote": 0,
         "reply": 0
       },
-      "items": [],
-      "topic": "今日无更新"
+      "items": [
+        {
+          "id": "2126629732645327084",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2126629732645327084",
+          "text": "RT @Hobbysakura: 🌌本日予約受付開始！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n\n人気アクションアドベンチャーゲーム\n『Stellar Blade』より\n\nステラーブレイド デフォルメフィギュアシリーズ\n◤イヴ◢\n\n凛々しくも可愛らしい…",
+          "created_at": "Sat Nov 28 10:50:13 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 532,
+            "retweet": 92,
+            "reply": 0,
+            "quote": 4,
+            "view": 18489
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "Hobbysakura",
+            "text": "🌌本日予約受付開始！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n\n人気アクションアドベンチャーゲーム\n『Stellar Blade』より\n\nステラーブレイド デフォルメフィギュアシリーズ\n◤イヴ◢\n\n凛々しくも可愛らしいイヴの姿を、デフォルメフィギュアで再現！\n\nご予約はこちら▼\nhttps://t.co/UjLaN1BCP0\n\n#HobbySakura新商品公開",
+            "url": "https://x.com/Hobbysakura/status/2126564690277093681"
+          },
+          "text_zh": "RT @Hobbysakura: 🌌今日开始接受预约！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n\n来自人气动作冒险游戏\n《剑星》\n\n剑星 Q版手办系列\n◤伊芙◢\n\n英姿飒爽又可爱……"
+        }
+      ],
+      "topic": "关注《剑星》×Hobby Sakura联名Q版伊芙手办今日开启预约。"
     },
     {
       "handle": "hsyoo___",
       "name": "Yoo",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -39,7 +59,7 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     }
   ],
   "keywords": {
@@ -62,5 +82,6 @@
     "common": [
       "剑星"
     ]
-  }
+  },
+  "archive_basis": "created_at_beijing_day"
 }

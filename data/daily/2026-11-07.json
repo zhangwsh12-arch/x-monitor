@@ -1,14 +1,13 @@
 {
   "date": "2026-11-07",
-  "generated_at": "2026-11-07T10:44:51.037917+09:00",
+  "generated_at": "2026-11-30T16:36:44.957629+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
       "name": "金亨泰",
-      "first_run": false,
       "counts": {
         "post": 0,
-        "retweet": 15,
+        "retweet": 11,
         "quote": 0,
         "reply": 0
       },
@@ -254,105 +253,16 @@
             "url": "https://x.com/NintendoAmerica/status/2118825755907940493"
           },
           "text_zh": "RT @NintendoAmerica：带上Nintendo Switch 2，把EVE带到任何地方！\n\n体验《剑星》的快节奏动作和电影式冒险…"
-        },
-        {
-          "id": "2118727830825836624",
-          "kind": "retweet",
-          "url": "https://x.com/jamm3rd/status/2118727830825836624",
-          "text": "RT @Nintendo: [トピックス]美しくも苛烈な地球奪還の戦いへ。SFアクション・アドベンチャー『Stellar Blade™ コンプリートエディション』がNintendo Switch 2 で本日発売。\n※本作の対象年齢は「17歳以上」です。\nhttps://t.co…",
-          "created_at": "Fri Nov 06 15:30:53 +0000 2026",
-          "lang": "ja",
-          "metrics": {
-            "like": 1465,
-            "retweet": 378,
-            "reply": 11,
-            "quote": 16,
-            "view": 360532
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "Nintendo",
-            "text": "[トピックス]美しくも苛烈な地球奪還の戦いへ。SFアクション・アドベンチャー『Stellar Blade™ コンプリートエディション』がNintendo Switch 2 で本日発売。\n※本作の対象年齢は「17歳以上」です。\nhttps://t.co/AjMa5QpdDy",
-            "url": "https://x.com/Nintendo/status/2118509501813006772"
-          },
-          "text_zh": "RT @Nintendo：[专题] 迈向美丽而残酷的地球夺回之战。科幻动作冒险游戏《剑星™ 完整版》今日在Nintendo Switch 2发售。\n※本作年龄分级为“17岁以上”。\nhttps://t.co…"
-        },
-        {
-          "id": "2118727624457699656",
-          "kind": "retweet",
-          "url": "https://x.com/jamm3rd/status/2118727624457699656",
-          "text": "RT @platinumgames: The Stellar Blade × Bayonetta collaboration costumes are out now!🖤\nSHIFT UP (@StellarBlade) have gifted us this gorgeous…",
-          "created_at": "Fri Nov 06 15:30:04 +0000 2026",
-          "lang": "en",
-          "metrics": {
-            "like": 2357,
-            "retweet": 293,
-            "reply": 14,
-            "quote": 5,
-            "view": 51772
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "platinumgames",
-            "text": "The Stellar Blade × Bayonetta collaboration costumes are out now!🖤\nSHIFT UP (@StellarBlade) have gifted us this gorgeous EVE figure 🫶\nThe box, signed by SHIFT UP CEO Kim Hyung Tae, shows that its the 17th out of just 50 produced.\nWhy 17? Because Bayonetta just reached its 17th Anniversary! Thank you for the stellar choice!!",
-            "url": "https://x.com/platinumgames/status/2118494039251300829"
-          },
-          "text_zh": "RT @platinumgames：《剑星》×《猎天使魔女》联动服装现已上线！🖤\nSHIFT UP（@StellarBlade）送给我们这份华丽的…"
-        },
-        {
-          "id": "2118727602726899793",
-          "kind": "retweet",
-          "url": "https://x.com/jamm3rd/status/2118727602726899793",
-          "text": "RT @platinumgames_j: こちらは、キム・ヒョンテ氏から稲葉へフィギュアを贈っていただいた際の一枚📸\nSHIFT UP（@StellarBlade）様、素敵なプレゼントをありがとうございました❤️ https://t.co/avZNPVXjgC",
-          "created_at": "Fri Nov 06 15:29:59 +0000 2026",
-          "lang": "ja",
-          "metrics": {
-            "like": 92,
-            "retweet": 11,
-            "reply": 0,
-            "quote": 0,
-            "view": 4034
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "platinumgames_j",
-            "text": "こちらは、キム・ヒョンテ氏から稲葉へフィギュアを贈っていただいた際の一枚📸\nSHIFT UP（@StellarBlade）様、素敵なプレゼントをありがとうございました❤️ https://t.co/avZNPVXjgC",
-            "url": "https://x.com/platinumgames_j/status/2118494679935406105"
-          },
-          "text_zh": "RT @platinumgames_j：这是金亨泰先生赠送手办给稻叶时的一张照片📸\n感谢SHIFT UP（@StellarBlade）送来的精美礼物❤️ https://t.co/avZNPVXjgC"
-        },
-        {
-          "id": "2118727570321756192",
-          "kind": "retweet",
-          "url": "https://x.com/jamm3rd/status/2118727570321756192",
-          "text": "RT @platinumgames_j: 『Stellar Blade』×『ベヨネッタ』コラボ衣装、本日より配信開始！🖤\n配信開始に合わせて、以前SHIFT UP（@StellarBlade）様からいただいた特別なイヴフィギュアをご紹介！✨… https://t.co/Aida…",
-          "created_at": "Fri Nov 06 15:29:51 +0000 2026",
-          "lang": "ja",
-          "metrics": {
-            "like": 690,
-            "retweet": 146,
-            "reply": 2,
-            "quote": 3,
-            "view": 21872
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "platinumgames_j",
-            "text": "『Stellar Blade』×『ベヨネッタ』コラボ衣装、本日より配信開始！🖤\n配信開始に合わせて、以前SHIFT UP（@StellarBlade）様からいただいた特別なイヴフィギュアをご紹介！✨\nいただいたのは、世界限定50体のイヴフィギュア！今年ベヨネッタの17周年に合わせて「17/50」を選んでいただいたとのこと……！🙇\nさらにBOXには、SHIFT UP CEO キム・ヒョンテ氏のサインまで！😱\nイヴとベヨネッタ、並べてみると最高に似合ってませんか？",
-            "url": "https://x.com/platinumgames_j/status/2118494592194765212"
-          },
-          "text_zh": "RT @platinumgames_j：《剑星》×《猎天使魔女》联动服装今日开始配信！🖤\n配合配信开始，介绍一下之前SHIFT UP（@StellarBlade）赠送的特别EVE手办！✨… https://t.co/Aida…"
         }
       ],
-      "topic": "该账号今日聚焦《NIKKE》四周年秋叶原线下活动盛况及《剑星》登陆Switch 2与猎天使魔女联动。"
+      "topic": "该日有动态，详见下方原文。"
     },
     {
       "handle": "_yoojoonseok",
       "name": "Jason",
-      "first_run": false,
       "counts": {
-        "post": 3,
-        "retweet": 3,
+        "post": 0,
+        "retweet": 2,
         "quote": 0,
         "reply": 0
       },
@@ -400,87 +310,13 @@
             "url": "https://x.com/PMStudiosUSA/status/2118741493582078404"
           },
           "text_zh": "转发 @PMStudiosUSA：《剑星》完整版实体版现已发售！\n\n它还附带了一大堆额外内容！带上伊芙……"
-        },
-        {
-          "id": "2118628516627718362",
-          "kind": "post",
-          "url": "https://x.com/_yoojoonseok/status/2118628516627718362",
-          "text": "Thank you so much! @theweeknd \nStellar Blade Complete Steelbook Edition\n\n#StellarBlade #StellarBladeNS2 https://t.co/tZDPaZYe1A",
-          "created_at": "Fri Nov 06 08:56:15 +0000 2026",
-          "lang": "en",
-          "metrics": {
-            "like": 248,
-            "retweet": 22,
-            "reply": 3,
-            "quote": 1,
-            "view": 2549
-          },
-          "author_handle": "_yoojoonseok",
-          "text_zh": "非常感谢！@theweeknd\n《剑星》完整 Steelbook 版\n\n#StellarBlade #StellarBladeNS2 https://t.co/tZDPaZYe1A"
-        },
-        {
-          "id": "2118586311527604715",
-          "kind": "post",
-          "url": "https://x.com/_yoojoonseok/status/2118586311527604715",
-          "text": "It’s almost too good to eat 🫣\n#StellarBlade #StellarBladeNS2 https://t.co/WPZBgbTkaT",
-          "created_at": "Fri Nov 06 06:08:32 +0000 2026",
-          "lang": "en",
-          "metrics": {
-            "like": 1042,
-            "retweet": 79,
-            "reply": 15,
-            "quote": 7,
-            "view": 8549
-          },
-          "author_handle": "_yoojoonseok",
-          "text_zh": "简直好看到舍不得吃 🫣\n#StellarBlade #StellarBladeNS2 https://t.co/WPZBgbTkaT"
-        },
-        {
-          "id": "2118584739972161985",
-          "kind": "post",
-          "url": "https://x.com/_yoojoonseok/status/2118584739972161985",
-          "text": "Shift Up’s first console publishing project has been successfully launched. I would like to extend my heartfelt gratitude to all the fans who have always believed in us, supported us, and patiently waited. My deepest thanks also go out all the Shift Up staff whose hard work made this challenge a reality. \n\nI hope you all thoroughly enjoy both the Stellar Blade Nintendo Switch 2 and the newly added Bayonetta collaboration content. Thank you!\n\nP.S. A big congratulations on the release of ‘The Legend of Zelda: Ocarina of Time’ as well! It is a great honor to launch on the very same day as such a masterpiece, and as a fan myself, I cannot wait to play it. Though... I'll have to play it right after I finish Stellar Blade on Nintendo Switch 2 🤭\n#StellarBlade #StellarBladeNS2",
-          "created_at": "Fri Nov 06 06:02:18 +0000 2026",
-          "lang": "en",
-          "metrics": {
-            "like": 734,
-            "retweet": 72,
-            "reply": 13,
-            "quote": 1,
-            "view": 7359
-          },
-          "author_handle": "_yoojoonseok",
-          "text_zh": "Shift Up 的首个主机发行项目已成功上线。我衷心感谢所有始终相信我们、支持我们并耐心等待的粉丝们。我也向所有辛勤付出、让这一挑战成为现实的 Shift Up 员工致以最深切的感谢。\n\n希望大家尽情享受《剑星》Nintendo Switch 2 版以及新增的猎天使魔女联动内容。谢谢！\n\n附言：热烈祝贺《The Lege》发售"
-        },
-        {
-          "id": "2118547977770029295",
-          "kind": "retweet",
-          "url": "https://x.com/_yoojoonseok/status/2118547977770029295",
-          "text": "RT @ellivahpla: @StellarBlade EVErywhere!\n#stellarblade https://t.co/IuY0bEshzb",
-          "created_at": "Fri Nov 06 03:36:13 +0000 2026",
-          "lang": "en",
-          "metrics": {
-            "like": 24,
-            "retweet": 3,
-            "reply": 0,
-            "quote": 0,
-            "view": 2992
-          },
-          "author_handle": "_yoojoonseok",
-          "source_tweet": {
-            "handle": "ellivahpla",
-            "text": "@StellarBlade EVErywhere!\n#stellarblade https://t.co/IuY0bEshzb",
-            "url": "https://x.com/ellivahpla/status/2118547373739958688"
-          },
-          "text_zh": "转发 @ellivahpla：@StellarBlade 伊芙无处不在！\n#stellarblade https://t.co/IuY0bEshzb"
         }
       ],
-      "topic": "《剑星》Switch 2版今日发售，团队庆祝上线并感谢粉丝支持。"
+      "topic": "该日有动态，详见下方原文。"
     },
     {
       "handle": "hsyoo___",
       "name": "Yoo",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -488,7 +324,7 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     }
   ],
   "keywords": {
@@ -512,5 +348,6 @@
       "剑星",
       "Switch 2"
     ]
-  }
+  },
+  "archive_basis": "created_at_beijing_day"
 }

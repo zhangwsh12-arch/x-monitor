@@ -1,9 +1,8 @@
-"""抓取：调 last_tweets，24h 过滤 + 增量去重 + 分类(post/retweet/quote)。"""
-from datetime import datetime, timedelta, timezone
+"""抓取：按北京时间日期回看，并用游标补偿延迟运行。"""
+from datetime import datetime
 
 from common import (
-    TwitterApiClient, load_accounts, load_state, save_state,
-    now_kst, log,
+    TwitterApiClient, load_accounts, load_state, log,
 )
 
 # X 的 createdAt 形如 "Tue Jul 22 05:12:33 +0000 2026"
@@ -26,7 +25,7 @@ def classify(t: dict) -> str:
         return "retweet"
     if t.get("quoted_tweet"):
         return "quote"
-    if t.get("isReply") and t.get("inReplyToUsername"):
+    if t.get("isReply"):
         return "reply"
     return "post"
 
@@ -72,79 +71,80 @@ def simplify(t: dict, kind: str) -> dict:
 
 
 def fetch_account(client: TwitterApiClient, handle: str, last_seen_id: str | None,
-                  since: datetime, max_pages: int = 5) -> tuple[list[dict], str | None]:
+                  since: datetime, max_pages: int = 40) -> tuple[list[dict], str | None]:
+    """回看 since 后的所有内容；若漏跑多日，还要读到旧游标才可前移游标。"""
+    if since.tzinfo is None:
+        raise ValueError("since 必须带时区")
     collected: list[dict] = []
+    seen_ids: set[str] = set()
     cursor = ""
     newest_id = last_seen_id
-    stop = False
     for _ in range(max_pages):
-        resp = client.last_tweets(handle, cursor=cursor)
+        resp = client.last_tweets(handle, cursor=cursor, include_replies=True)
+        status = resp.get("status")
+        if (status is False or
+                (isinstance(status, str) and status.lower() in ("error", "failed", "fail")) or
+                resp.get("code") not in (None, 0, 200, "0", "200")):
+            raise RuntimeError(f"@{handle} 接口返回失败状态: {status}, code={resp.get('code')}")
         tweets = resp.get("tweets") or []
         if not tweets:
+            if resp.get("has_next_page"):
+                raise RuntimeError(f"@{handle} 当前页为空但接口仍提示有下一页")
             break
+        reached_boundary = False
         for t in tweets:
-            tid = t.get("id")
-            # 命中上次已抓 → 停止（增量去重）。Snowflake ID 必须按数值比较，
-            # 否则 19 位新 ID（以 2 开头）会被误判为小于 18 位旧 ID（以 9 开头）。
-            if last_seen_id and tid and tweet_id_num(tid) <= tweet_id_num(last_seen_id):
-                stop = True
-                break
+            tid = str(t.get("id") or "")
             created = parse_created_at(t.get("createdAt", ""))
-            if created and created < since:
-                stop = True
+            if not tid or not created or created.tzinfo is None:
+                raise ValueError(f"@{handle} 返回缺少 ID 或有效 createdAt 的动态，停止归档")
+            # 最近的帖即使已越过游标也需重读，以补收 API 延迟出现的动态；
+            # 旧游标在回看窗口之外时继续翻页，避免调度延迟造成整日遗漏。
+            if created < since and (not last_seen_id or tweet_id_num(tid) <= tweet_id_num(last_seen_id)):
+                reached_boundary = True
                 break
-            kind = classify(t)
-            collected.append(simplify(t, kind))
-        if stop or not resp.get("has_next_page"):
+            if tid not in seen_ids:
+                collected.append(simplify(t, classify(t)))
+                seen_ids.add(tid)
+            if not newest_id or tweet_id_num(tid) > tweet_id_num(newest_id):
+                newest_id = tid
+        if reached_boundary or not resp.get("has_next_page"):
             break
-        cursor = resp.get("next_cursor") or ""
-        if not cursor:
-            break
-    # 新游标 = 本次抓到的最大 id（tweets 已按时间倒序）
-    if collected:
-        max_id = max(
-            (c["id"] for c in collected if c.get("id")),
-            key=tweet_id_num,
-            default=newest_id,
-        )
-        newest_id = max_id
+        next_cursor = resp.get("next_cursor") or ""
+        if not next_cursor or next_cursor == cursor:
+            raise RuntimeError(f"@{handle} 分页未结束但缺少有效下一页游标")
+        cursor = next_cursor
+    else:
+        raise RuntimeError(f"@{handle} 达到 {max_pages} 页上限，尚未确认抓取边界；不更新游标")
     return collected, newest_id
 
 
-def run_fetch(window_hours: int = 24) -> dict:
+def run_fetch(since: datetime) -> dict:
+    """只读取外部数据，不提交游标；由日归档完整写入后统一提交。"""
     accounts = load_accounts()
     state = load_state()
+    next_state = {key: value.copy() for key, value in state.items()}
     client = TwitterApiClient()
-    since = now_kst().astimezone(timezone.utc) - timedelta(hours=window_hours)
 
-    result = {"accounts": []}
+    result = {"accounts": [], "next_state": next_state}
     for acc in accounts:
         handle = acc["handle"].lstrip("@")
         last_seen = (state.get(handle) or {}).get("last_seen_id")
-        first_run = last_seen is None
-        try:
-            items, newest = fetch_account(client, handle, last_seen, since)
-        except Exception as e:  # noqa
-            log.error("抓取 @%s 失败: %s", handle, e)
-            items, newest = [], last_seen
+        # 任一账号失败必须整体中止，不能将网络错误写成三个账号均无更新。
+        items, newest = fetch_account(client, handle, last_seen, since)
         if newest:
-            state[handle] = {"last_seen_id": newest}
+            next_state[handle] = {**(state.get(handle) or {}), "last_seen_id": newest}
         counts = {"post": 0, "retweet": 0, "quote": 0, "reply": 0}
         for it in items:
             counts[it["kind"]] = counts.get(it["kind"], 0) + 1
-        log.info("@%s: 新增 %d 条 %s%s", handle, len(items), counts,
-                 " (首次建立基线)" if first_run else "")
+        log.info("@%s: 回看 %d 条 %s", handle, len(items), counts)
         result["accounts"].append({
             "handle": handle,
             "name": acc.get("name", handle),
-            "first_run": first_run,
             "counts": counts,
             "items": items,
         })
-    save_state(state)
     return result
 
 
 if __name__ == "__main__":
-    import json
-    print(json.dumps(run_fetch(), ensure_ascii=False, indent=2))
+    raise SystemExit("请使用 run_daily.py；直接抓取不会保存日报或游标")

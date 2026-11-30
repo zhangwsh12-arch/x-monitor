@@ -131,8 +131,12 @@ def build_weekly_markdown(
         agg, order = _weekly_counts(snaps)
         dmin = min((s["date"] for s in snaps), default="")
         dmax = max((s["date"] for s in snaps), default="")
+        zone = ("北京时间" if all(s.get("archive_basis") == "created_at_beijing_day" for s in snaps)
+                else "KST")
         if dmin and dmax and dmin != dmax:
-            lines[1] = f"> 覆盖近 7 日（{dmin}–{dmax}）· KST"
+            lines[1] = f"> 覆盖近 7 日（{dmin}–{dmax}）· {zone}"
+        elif dmin:
+            lines[1] = f"> 覆盖近 7 日 · {zone}"
         lines.append("## 📊 本周概览")
         for h in order:
             c = agg[h]

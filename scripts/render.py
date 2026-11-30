@@ -1,8 +1,9 @@
 """渲染看板 HTML 到 docs/。"""
 import re
+from datetime import timedelta
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from common import TEMPLATES_DIR, DOCS_DIR, DAILY_DIR, WEEKLY_DIR, now_kst, read_json
+from common import TEMPLATES_DIR, DOCS_DIR, DAILY_DIR, WEEKLY_DIR, now_kst, now_beijing, read_json
 
 KIND_LABEL = {"post": "原创", "retweet": "转发", "quote": "引用", "reply": "回复"}
 
@@ -28,6 +29,10 @@ def render_daily(daily: dict, update_index: bool = True) -> None:
     all_dates = sorted([p.stem for p in DAILY_DIR.glob("*.json")], reverse=True)
     weeks = sorted([p.stem for p in WEEKLY_DIR.glob("*.json")], reverse=True)[:12]
     cur = daily["date"]
+    if daily.get("archive_basis") == "created_at_beijing_day":
+        # 新口径的导航不展示尚未结束的今天；旧页面在完成迁移前保留旧标题。
+        completed_key = (now_beijing().date() - timedelta(days=1)).isoformat()
+        all_dates = [key for key in all_dates if key <= completed_key]
     if cur not in all_dates:
         all_dates = sorted(set(all_dates + [cur]), reverse=True)
 
@@ -35,6 +40,7 @@ def render_daily(daily: dict, update_index: bool = True) -> None:
     next_date = all_dates[idx - 1] if idx > 0 else None
     prev_date = all_dates[idx + 1] if idx < len(all_dates) - 1 else None
 
+    beijing_archive = daily.get("archive_basis") == "created_at_beijing_day"
     ctx = {
         "date": cur,
         "accounts": daily["accounts"],
@@ -42,11 +48,16 @@ def render_daily(daily: dict, update_index: bool = True) -> None:
         "weeks": weeks,
         "prev_date": prev_date,
         "next_date": next_date,
+        "archive_basis": daily.get("archive_basis"),
+        "archive_note": daily.get("archive_note"),
         "keywords": daily.get("keywords"),
-        "generated_at": now_kst().strftime("%Y-%m-%d %H:%M KST"),
+        "generated_at": (now_beijing().strftime("%Y-%m-%d %H:%M 北京时间") if beijing_archive
+                         else now_kst().strftime("%Y-%m-%d %H:%M KST")),
     }
 
     html = env.get_template("dashboard.html.j2").render(**ctx)
+    # Jinja 控制块留下的仅含缩进的空行不影响视觉，但会使生成页的版本检查失败。
+    html = "\n".join(line.rstrip() for line in html.split("\n"))
 
     if update_index:
         (DOCS_DIR / "index.html").write_text(html, encoding="utf-8")

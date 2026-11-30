@@ -65,7 +65,7 @@
 <div class="wrap">
   <header>
     <h1>📡 X 账号动态看板</h1>
-    <div class="date">日报 · {{ date }}（KST）· 过去 24 小时</div>
+    <div class="date">{% if archive_basis == 'created_at_beijing_day' %}日报 · {{ date }}（北京时间）· 00:00—24:00{% else %}日报 · {{ date }}（KST）· 过去 24 小时{% endif %}</div>
   </header>
 
   {% if keywords %}
@@ -115,11 +115,11 @@
   <section class="acct">
     <div class="acct-head">
       <div class="acct-name">{{ acc.name }}<span class="acct-handle">@{{ acc.handle }}</span></div>
-      <div class="counts">原创 {{ acc.counts.post }} · 转发 {{ acc.counts.retweet }} · 引用 {{ acc.counts.quote }}</div>
+      <div class="counts">原创 {{ acc.counts.post }} · 转发 {{ acc.counts.retweet }} · 引用 {{ acc.counts.quote }}{% if acc.counts.reply %} · 回复 {{ acc.counts.reply }}{% endif %}</div>
     </div>
     {% if acc.topic %}<div class="topic">💡 {{ acc.topic }}</div>{% endif %}
     {% if not acc["items"] %}
-      <div class="empty">今日无新增内容。</div>
+      <div class="empty">{% if archive_basis == 'created_at_beijing_day' %}该日无新增内容。{% else %}今日无新增内容。{% endif %}</div>
     {% else %}
       {% for it in acc["items"] %}
       <div class="item">
@@ -139,7 +139,7 @@
   </section>
   {% endfor %}
 
-  <footer>自动生成 · 数据来源 TwitterAPI.io · {{ generated_at }}</footer>
+  <footer>自动生成 · 数据来源 TwitterAPI.io{% if archive_note %}；{{ archive_note }}{% endif %} · {{ generated_at }}</footer>
 </div>
 </body>
 </html>

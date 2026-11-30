@@ -1,18 +1,139 @@
 {
   "date": "2026-11-05",
-  "generated_at": "2026-11-05T11:08:59.217247+09:00",
+  "generated_at": "2026-11-30T16:36:44.957629+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
       "name": "金亨泰",
-      "first_run": false,
       "counts": {
-        "post": 0,
-        "retweet": 4,
-        "quote": 6,
+        "post": 2,
+        "retweet": 5,
+        "quote": 3,
         "reply": 0
       },
       "items": [
+        {
+          "id": "2118366137742471234",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2118366137742471234",
+          "text": "RT @Nib1t_: @StellarBlade Lets go https://t.co/QyUQEHtO0z",
+          "created_at": "Thu Nov 05 15:33:39 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 60,
+            "retweet": 5,
+            "reply": 2,
+            "quote": 0,
+            "view": 2987
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "Nib1t_",
+            "text": "@StellarBlade Lets go https://t.co/QyUQEHtO0z",
+            "url": "https://x.com/Nib1t_/status/2118358631250858387"
+          },
+          "text_zh": "RT @Nib1t_: @StellarBlade 冲啊 https://t.co/QyUQEHtO0z"
+        },
+        {
+          "id": "2118363711929016661",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2118363711929016661",
+          "text": "RT @StellarBlade: 《  Nintendo Switch 2 Update Details 》\n\n🔶 Bayonetta Collaboration Costumes\nThe enchanting style of an Umbra Witch has arri…",
+          "created_at": "Thu Nov 05 15:24:00 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 2365,
+            "retweet": 263,
+            "reply": 36,
+            "quote": 12,
+            "view": 44764
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "《  Nintendo Switch 2 Update Details 》\n\n🔶 Bayonetta Collaboration Costumes\nThe enchanting style of an Umbra Witch has arrived in EVE’s world from another dimension! Acquire the Bayonetta collaboration outfits and step into battle with an elegant, bold new look.\n\n4 Nanosuits\n└ Couture Bullet (Bayonetta)\n└ Couture Bullet (Jeanne)\n└ Couture Bullet (Nun)\n└ Couture Bullet (Black Tresses)\n\n2 Pairs of Glasses\n└ Bayonetta's Glasses\n└ Nun's Glasses\n\n2 Pairs of Earrings\n└ Bayonetta's Earrings\n└ Jeanne's Earrings\n\n🔸 Added a Frame Generation toggle to the Display settings.\n🔸 Fixed game crashes and improved stability.\n🔸 Fixed some graphical issues and improved visual quality.\n🔸 Fixed an issue in Adam's entry in the Data Bank.",
+            "url": "https://x.com/StellarBlade/status/2118361507054657809"
+          },
+          "text_zh": "RT @StellarBlade: 《Nintendo Switch 2 更新详情》\n\n🔶 猎天使魔女联动服装\n暗影魔女的迷人风格已经降临…"
+        },
+        {
+          "id": "2118358738402976063",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2118358738402976063",
+          "text": "RT @PlayStation: It's Witch Time ⌛\n\nThe Stellar Blade - Bayonetta Collaboration content is available today. https://t.co/9CxuCqGmY8",
+          "created_at": "Thu Nov 05 15:04:15 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 6702,
+            "retweet": 643,
+            "reply": 272,
+            "quote": 87,
+            "view": 922432
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "PlayStation",
+            "text": "It's Witch Time ⌛\n\nThe Stellar Blade - Bayonetta Collaboration content is available today. https://t.co/9CxuCqGmY8",
+            "url": "https://x.com/PlayStation/status/2118357795330293795"
+          },
+          "text_zh": "RT @PlayStation: 魔女时间到 ⌛\n\n《剑星》- 猎天使魔女联动内容今日上线。https://t.co/9CxuCqGmY8"
+        },
+        {
+          "id": "2118358724062691797",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2118358724062691797",
+          "text": "RT @StellarBlade: Take EVE everywhere 💫 \n\nStellar Blade Complete Edition is now live on the Nintendo Switch 2! https://t.co/2iWfw8LsY5",
+          "created_at": "Thu Nov 05 15:04:11 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 9254,
+            "retweet": 1328,
+            "reply": 292,
+            "quote": 299,
+            "view": 422349
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "Take EVE everywhere 💫 \n\nStellar Blade Complete Edition is now live on the Nintendo Switch 2! https://t.co/2iWfw8LsY5",
+            "url": "https://x.com/StellarBlade/status/2118357672802025982"
+          },
+          "text_zh": "RT @StellarBlade: 带着 EVE 随时随地出发 💫\n\n《剑星》完整版现已在 Nintendo Switch 2 上线！https://t.co/2iWfw8LsY5"
+        },
+        {
+          "id": "2118358129130061968",
+          "kind": "post",
+          "url": "https://x.com/jamm3rd/status/2118358129130061968",
+          "text": "Heartfelt congratulations on the launch of The Legend of Zelda: Ocarina of Time!\n\nAs luck would have it, Stellar Blade also quietly made its Nintendo Switch 2 debut on the very same day. If you could spare just a little time for us too, we’d love to add a little extra joy to your gaming life!😇\n#StellarBlade #Switch2 #LaunchToday #Zelda",
+          "created_at": "Thu Nov 05 15:01:49 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 4341,
+            "retweet": 441,
+            "reply": 167,
+            "quote": 19,
+            "view": 68885
+          },
+          "author_handle": "jamm3rd",
+          "text_zh": "衷心祝贺《塞尔达传说：时之笛》发售！\n\n巧的是，《剑星》也在同一天悄然登陆 Nintendo Switch 2。如果各位能稍微分一点时间给我们，我们也希望能为你的游戏生活增添一点额外的快乐！😇\n#StellarBlade #Switch2 #LaunchToday #Zelda"
+        },
+        {
+          "id": "2118357959432683951",
+          "kind": "post",
+          "url": "https://x.com/jamm3rd/status/2118357959432683951",
+          "text": "『ゼルダの伝説 時のオカリナ』の発売、心よりおめでとうございます！\n\nなんと、このタイミングで『Stellar Blade』のNintendo Switch 2版もひっそりと発売されました。ほんの少しだけでもお時間を分けて、こちらも遊んでいただけたら、皆さまのゲームライフがさらに充実する……かもしれません! 🫠\n#StellarBlade #Switch2 #LaunchNow #Zelda",
+          "created_at": "Thu Nov 05 15:01:09 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 2742,
+            "retweet": 410,
+            "reply": 55,
+            "quote": 21,
+            "view": 71380
+          },
+          "author_handle": "jamm3rd",
+          "text_zh": "衷心祝贺《塞尔达传说：时之笛》发售！\n\n没想到，就在这个时机，《剑星》Nintendo Switch 2 版也悄然发售了。如果各位能稍微分一点时间，也来玩玩这边的话，大家的游戏生活或许会更加充实……也说不定！🫠\n#StellarBlade #Switch2 #LaunchNow #Zelda"
+        },
         {
           "id": "2118119768599531759",
           "kind": "quote",
@@ -100,153 +221,86 @@
             "url": "https://x.com/NIKKE_kr/status/2118116567368216994"
           },
           "text_zh": "非常抱歉来晚了。现在启动PC启动器后，已通过更新使检查程序能够自动检查并解决各位指挥官的安全状况。其余内容将通过更新公告详细告知大家。\n\n再次就此事给大家带来的极大担忧致以歉意，为了让大家拥有安全的旅程，我们将再次彻底加以关注。"
-        },
-        {
-          "id": "2117891546322252242",
-          "kind": "quote",
-          "url": "https://x.com/jamm3rd/status/2117891546322252242",
-          "text": "We are currently experiencing issues related to the PC launcher. In collaboration with LEVEL INFINITE, we are dedicating all our resources to identifying a fundamental solution, and we are also preparing follow-up measures. We sincerely apologize for the concern and inconvenience this has caused you, Commanders. We will provide updates on these follow-up measures as quickly as possible.\n\nOnce again, please accept our deepest apologies.",
-          "created_at": "Wed Nov 04 08:07:47 +0000 2026",
-          "lang": "en",
-          "metrics": {
-            "like": 5408,
-            "retweet": 736,
-            "reply": 283,
-            "quote": 52,
-            "view": 284148
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "NIKKE_en",
-            "text": "【Notice Regarding PC Launcher Anomaly】\n\nWe have identified an issue indicating that the PC Launcher's script files may have been tampered with by a third party.\n\nAccordingly, client fixes and an update were implemented on November 4 at approximately 02:30 (UTC+9).\n\nWe are currently investigating the scope of the impact caused by this issue, and we will provide further details regarding follow-up measures in a separate notice.\n\nWe apologize for the inconvenience caused.\n\nGODDESS OF VICTORY: NIKKE Team\n\n#NIKKE",
-            "url": "https://x.com/NIKKE_en/status/2117817602659770434"
-          },
-          "text_zh": "我们目前正面临与PC启动器相关的问题。我们正与LEVEL INFINITE合作，投入全部资源寻找根本性解决方案，同时也在准备后续措施。各位指挥官，对于此事给大家带来的担忧与不便，我们深表歉意。我们将尽快提供有关后续措施的最新消息。\n\n再次致以最诚挚的歉意。"
-        },
-        {
-          "id": "2117891215589007600",
-          "kind": "quote",
-          "url": "https://x.com/jamm3rd/status/2117891215589007600",
-          "text": "現在、PCランチャーに関連する問題が発生しております。Level Infiniteと協力し、全力を挙げて根本的な解決策の模索に取り組んでおり、今後の対応策についても準備を進めております。指揮官の皆様に多大なるご心配とご迷惑をおかけしておりますことを、深くお詫び申し上げます。今後の対応につきましては、可能な限り迅速にお知らせできるよう努めてまいります。\n\n改めて、深くお詫び申し上げます。",
-          "created_at": "Wed Nov 04 08:06:28 +0000 2026",
-          "lang": "ja",
-          "metrics": {
-            "like": 3162,
-            "retweet": 1041,
-            "reply": 136,
-            "quote": 69,
-            "view": 386313
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "NIKKE_japan",
-            "text": "【お知らせ】\nPCランチャーのスクリプトファイルが第三者によって改ざんされた可能性がある異常を確認しました。\n\nこれを受け、11月4日02:30頃にクライアントの修正およびアップデートを実施しました。\n\n現在、本現象による影響範囲を確認しており、今後の対応方針については別途お知らせにてご案内いたします。\n\nこの度は、ご不便とご迷惑をおかけし、大変申し訳ございません。",
-            "url": "https://x.com/NIKKE_japan/status/2117817740555956289"
-          },
-          "text_zh": "目前，已发生与PC启动器相关的问题。我们正与Level Infinite合作，全力以赴寻找根本性解决方案，同时也在推进后续应对措施的准备工作。对于给各位指挥官带来的极大担忧与困扰，我们深表歉意。关于后续应对措施，我们将努力尽快告知大家。\n\n再次深表歉意。"
-        },
-        {
-          "id": "2117891064984223887",
-          "kind": "quote",
-          "url": "https://x.com/jamm3rd/status/2117891064984223887",
-          "text": "현재, PC런처와 관련된 문제가 발생하였습니다. 레벨 인피니트와 협력하여 이 사안에 대해 모든 역량을 총 동원하여 근본적인 해결방법을 찾고 있으며, 후속 조치들 또한 준비 중입니다. 지휘관 여러분들께 깊은 심려와 피해를 끼쳐드려서 정말 죄송합니다. 최대한 빠르게 후속 조치에 대해 알려드릴 수 있도록 하겠습니다. \n\n다시 한번 깊은 사과의 말씀을 드립니다.",
-          "created_at": "Wed Nov 04 08:05:53 +0000 2026",
-          "lang": "ko",
-          "metrics": {
-            "like": 2440,
-            "retweet": 811,
-            "reply": 180,
-            "quote": 166,
-            "view": 351994
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "NIKKE_kr",
-            "text": "📢 PC 런처 이상 상황 안내\n\nPC 런처의 스크립트 파일이 제3자에 의해\n변조되었을 가능성이 있는 이상 현상을 확인하였습니다.\n\n이에 따라 11/4(수) 2:30경에\n클라이언트 수정 및 업데이트를 진행하였습니다.\n\n현재 해당 현상으로 인한 영향 범위를 확인 중이며,\n후속 조치 방안에 대해 별도 공지를 통해 안내드리겠습니다.\n\n게임 이용에 불편을 드린 점 진심으로 사과드립니다.\n\n* 인앱 구매(확률형 아이템 포함)",
-            "url": "https://x.com/NIKKE_kr/status/2117817404399210900"
-          },
-          "text_zh": "目前，已发生与PC启动器相关的问题。我们正与Level Infinite合作，倾注全部力量寻找此事的根本性解决方案，后续措施也在准备中。给各位指挥官带来深切担忧与损失，真的非常抱歉。我们将尽快告知大家后续措施。\n\n再次致以深切的歉意。"
-        },
-        {
-          "id": "2117885980963377154",
-          "kind": "retweet",
-          "url": "https://x.com/jamm3rd/status/2117885980963377154",
-          "text": "RT @NIKKE_kr: 📢 PC 런처 이상 상황 안내\n\nPC 런처의 스크립트 파일이 제3자에 의해\n변조되었을 가능성이 있는 이상 현상을 확인하였습니다.\n\n이에 따라 11/4(수) 2:30경에\n클라이언트 수정 및 업데이트를 진행하였습니다.\n\n현재 해…",
-          "created_at": "Wed Nov 04 07:45:40 +0000 2026",
-          "lang": "ko",
-          "metrics": {
-            "like": 1091,
-            "retweet": 430,
-            "reply": 162,
-            "quote": 274,
-            "view": 441583
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "NIKKE_kr",
-            "text": "📢 PC 런처 이상 상황 안내\n\nPC 런처의 스크립트 파일이 제3자에 의해\n변조되었을 가능성이 있는 이상 현상을 확인하였습니다.\n\n이에 따라 11/4(수) 2:30경에\n클라이언트 수정 및 업데이트를 진행하였습니다.\n\n현재 해당 현상으로 인한 영향 범위를 확인 중이며,\n후속 조치 방안에 대해 별도 공지를 통해 안내드리겠습니다.\n\n게임 이용에 불편을 드린 점 진심으로 사과드립니다.\n\n* 인앱 구매(확률형 아이템 포함)",
-            "url": "https://x.com/NIKKE_kr/status/2117817404399210900"
-          },
-          "text_zh": "RT @NIKKE_kr：📢 PC启动器异常情况通知\n\n我们已确认PC启动器的脚本文件可能被第三方篡改的异常现象。\n\n据此，我们已于11/4(周三) 2:30左右进行了客户端修正及更新。\n\n目前安…"
-        },
-        {
-          "id": "2117885895986860204",
-          "kind": "retweet",
-          "url": "https://x.com/jamm3rd/status/2117885895986860204",
-          "text": "RT @NIKKE_japan: 【お知らせ】\nPCランチャーのスクリプトファイルが第三者によって改ざんされた可能性がある異常を確認しました。\n\nこれを受け、11月4日02:30頃にクライアントの修正およびアップデートを実施しました。… https://t.co/rJvs0Bf…",
-          "created_at": "Wed Nov 04 07:45:20 +0000 2026",
-          "lang": "ja",
-          "metrics": {
-            "like": 14171,
-            "retweet": 9022,
-            "reply": 382,
-            "quote": 1585,
-            "view": 5551693
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "NIKKE_japan",
-            "text": "【お知らせ】\nPCランチャーのスクリプトファイルが第三者によって改ざんされた可能性がある異常を確認しました。\n\nこれを受け、11月4日02:30頃にクライアントの修正およびアップデートを実施しました。\n\n現在、本現象による影響範囲を確認しており、今後の対応方針については別途お知らせにてご案内いたします。\n\nこの度は、ご不便とご迷惑をおかけし、大変申し訳ございません。",
-            "url": "https://x.com/NIKKE_japan/status/2117817740555956289"
-          },
-          "text_zh": "RT @NIKKE_japan：【通知】\n我们已确认PC启动器的脚本文件可能被第三方篡改的异常现象。\n\n据此，我们已于11月4日02:30左右实施了客户端修正及更新。… https://t.co/rJvs0Bf…"
-        },
-        {
-          "id": "2117885833265168573",
-          "kind": "retweet",
-          "url": "https://x.com/jamm3rd/status/2117885833265168573",
-          "text": "RT @NIKKE_en: 【Notice Regarding PC Launcher Anomaly】\n\nWe have identified an issue indicating that the PC Launcher's script files may have b…",
-          "created_at": "Wed Nov 04 07:45:05 +0000 2026",
-          "lang": "en",
-          "metrics": {
-            "like": 12722,
-            "retweet": 1900,
-            "reply": 1042,
-            "quote": 503,
-            "view": 1509257
-          },
-          "author_handle": "jamm3rd",
-          "source_tweet": {
-            "handle": "NIKKE_en",
-            "text": "【Notice Regarding PC Launcher Anomaly】\n\nWe have identified an issue indicating that the PC Launcher's script files may have been tampered with by a third party.\n\nAccordingly, client fixes and an update were implemented on November 4 at approximately 02:30 (UTC+9).\n\nWe are currently investigating the scope of the impact caused by this issue, and we will provide further details regarding follow-up measures in a separate notice.\n\nWe apologize for the inconvenience caused.\n\nGODDESS OF VICTORY: NIKKE Team\n\n#NIKKE",
-            "url": "https://x.com/NIKKE_en/status/2117817602659770434"
-          },
-          "text_zh": "RT @NIKKE_en：【关于PC启动器异常的通知】\n\n我们已确认一个问题，表明PC启动器的脚本文件可能已被…"
         }
       ],
-      "topic": "NIKKE PC启动器遭第三方篡改，官方致歉并更新安全扫描。"
+      "topic": "该日有动态，详见下方原文。"
     },
     {
       "handle": "_yoojoonseok",
       "name": "Jason",
-      "first_run": false,
       "counts": {
         "post": 0,
-        "retweet": 1,
+        "retweet": 4,
         "quote": 0,
         "reply": 0
       },
       "items": [
+        {
+          "id": "2118364580175102043",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2118364580175102043",
+          "text": "RT @StellarBlade: 🎵 You are now listening to「 White Night (Arrange 2)」, arranged by the wonderful @YOungji1615 ✨\n\nListen to the full album!…",
+          "created_at": "Thu Nov 05 15:27:27 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 2608,
+            "retweet": 312,
+            "reply": 26,
+            "quote": 12,
+            "view": 54656
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "🎵 You are now listening to「 White Night (Arrange 2)」, arranged by the wonderful @YOungji1615 ✨\n\nListen to the full album!\nYouTube: https://t.co/fcXB0iRw78\nSpotify: https://t.co/L6iLZiojl7\nApple Music: https://t.co/IWHt12CWCC https://t.co/FHJwHw3SCd",
+            "url": "https://x.com/StellarBlade/status/2117887790654632250"
+          },
+          "text_zh": "转发 @StellarBlade：🎵 你现在听到的是「White Night (Arrange 2)」，由出色的 @YOungji1615 编曲 ✨ 收听完整专辑！…"
+        },
+        {
+          "id": "2118361133694550365",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2118361133694550365",
+          "text": "RT @StellarBlade: Take EVE everywhere 💫 \n\nStellar Blade Complete Edition is now live on the Nintendo Switch 2! https://t.co/2iWfw8LsY5",
+          "created_at": "Thu Nov 05 15:13:46 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 9254,
+            "retweet": 1328,
+            "reply": 292,
+            "quote": 299,
+            "view": 422349
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "Take EVE everywhere 💫 \n\nStellar Blade Complete Edition is now live on the Nintendo Switch 2! https://t.co/2iWfw8LsY5",
+            "url": "https://x.com/StellarBlade/status/2118357672802025982"
+          },
+          "text_zh": "转发 @StellarBlade：带上 EVE 去任何地方 💫 《剑星》完整版现已在 Nintendo Switch 2 上线！https://t.co/2iWfw8LsY5"
+        },
+        {
+          "id": "2118359141437858067",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2118359141437858067",
+          "text": "RT @jamm3rd: Heartfelt congratulations on the launch of The Legend of Zelda: Ocarina of Time!\n\nAs luck would have it, Stellar Blade also qu…",
+          "created_at": "Thu Nov 05 15:05:51 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 4341,
+            "retweet": 441,
+            "reply": 167,
+            "quote": 19,
+            "view": 68885
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "jamm3rd",
+            "text": "Heartfelt congratulations on the launch of The Legend of Zelda: Ocarina of Time!\n\nAs luck would have it, Stellar Blade also quietly made its Nintendo Switch 2 debut on the very same day. If you could spare just a little time for us too, we’d love to add a little extra joy to your gaming life!😇\n#StellarBlade #Switch2 #LaunchToday #Zelda",
+            "url": "https://x.com/jamm3rd/status/2118358129130061968"
+          },
+          "text_zh": "转发 @jamm3rd：衷心祝贺《塞尔达传说：时之笛》发售！碰巧的是，《剑星》也恰…"
+        },
         {
           "id": "2118072903539565016",
           "kind": "retweet",
@@ -270,12 +324,11 @@
           "text_zh": "转发 @StellarBlade：《剑星》登陆 Nintendo Switch 2 仅剩 24 小时！https://t.co/psYhob0aEf"
         }
       ],
-      "topic": "《剑星》明日登陆Switch 2，账号转发倒计时预热。"
+      "topic": "该日有动态，详见下方原文。"
     },
     {
       "handle": "hsyoo___",
       "name": "Yoo",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -283,7 +336,7 @@
         "reply": 0
       },
       "items": [],
-      "topic": "今日无更新"
+      "topic": "该日无更新"
     }
   ],
   "keywords": {
@@ -302,5 +355,6 @@
       ]
     },
     "common": []
-  }
+  },
+  "archive_basis": "created_at_beijing_day"
 }
