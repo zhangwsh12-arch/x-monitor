@@ -148,6 +148,7 @@ def _daily_llm(item: dict) -> str:
               "回复只翻译本人回复，不能从未知父帖推断玩家身份或作品；原创只概述本人可见正文。"
               "不推断图片、视频、链接内容；缺少可见正文时summary设为空字符串。"
               "不要重复描述转发或回复动作，也不要用‘作者称’代替直接概述。"
+              "可见原文有主体和对象时必须写明，不能只写‘今日开始接受预约’等残句。"
               "Stellar Blade译为《剑星》，《剑星》角色Eve译为伊芙，NIKKE不翻译。")
     answer = _chat([{"role": "system", "content": prompt},
                     {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}],
@@ -171,7 +172,12 @@ def _description(item: dict, translate=None, prefer_llm: bool = False) -> str:
     own_text = _visible(item.get("text") or "")
     source_text = _visible(source.get("text") or "")
     old = _chinese(item.get("text_zh") or "")
-    fresh = _chinese(translate(item)) if prefer_llm and translate else ""
+    if prefer_llm and translate is None:
+        raise RuntimeError("正式日报必须取得新的 AI 中文概述，不能使用旧缓存")
+    fresh = _chinese(translate(item)) if prefer_llm else ""
+    evidence = source_text if kind == "retweet" else own_text or source_text
+    if prefer_llm and evidence and not fresh:
+        raise RuntimeError("可见原文缺少有效的 AI 中文概述，停止准备日报")
     if kind == "retweet":
         action = f"转发 @{handle} 的帖子" if handle else "转发一条帖子（源账号未核实）"
         # 顶层旧译文若仍以 RT 开头但只有泛泛活动名，不能替代源作者原文。
@@ -314,7 +320,12 @@ def draft_daily_intent(daily: dict, records: dict, start_date: str,
         raise ValueError("目标快照并非下一期未处理正式日报；禁止补发历史")
     if not re.fullmatch(r"[0-9]+:[0-9]+", run_token):
         raise ValueError("正式日报必须提供可识别的单次运行标识")
-    content = build_daily_markdown(daily, now=now, accounts=accounts, translate=translate)
+    if translate is None and any(acc.get("items") for acc in daily.get("accounts", [])):
+        if not os.getenv("LLM_API_KEY"):
+            raise RuntimeError("正式日报缺少 AI 配置，禁止用旧中文缓存准备投递")
+        translate = _daily_llm
+    content = build_daily_markdown(daily, now=now, accounts=accounts,
+                                   translate=translate, prefer_llm=True)
     if not content:
         return {"date": target, "status": "empty", "updates": 0,
                 "run_token": run_token, "parts": []}

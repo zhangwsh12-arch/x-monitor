@@ -182,6 +182,25 @@ class DailyCopyTests(TestCase):
                 self.assertEqual((result["status"], result["updates"]), ("ready", 1))
             self.assertEqual(push.load_formal_daily_state(state_path)["reports"], {})
 
+    def test_formal_intent_requires_fresh_ai_and_skips_empty_day(self):
+        now = datetime(2026, 11, 30, 20, tzinfo=self.BEIJING)
+        sample = json.loads((self.SAMPLE_DIR / "2026-11-28.json").read_text(encoding="utf-8"))
+        with patch.dict("os.environ", {"LLM_API_KEY": ""}):
+            with self.assertRaisesRegex(RuntimeError, "缺少 AI 配置"):
+                push.draft_daily_intent(sample, {}, "2026-11-28", "123:1", now)
+            with self.assertRaisesRegex(RuntimeError, "缺少有效的 AI 中文概述"):
+                push.draft_daily_intent(sample, {}, "2026-11-28", "123:1", now,
+                                        translate=lambda item: "")
+            intent = push.draft_daily_intent(
+                sample, {}, "2026-11-28", "123:1", now,
+                translate=lambda item: "Hobby Sakura宣布《剑星》Q版伊芙手办开始预订")
+            text = "".join(part["text"] for part in intent["parts"])
+            self.assertIn("Hobby Sakura宣布《剑星》Q版伊芙手办开始预订", text)
+            self.assertNotIn("原帖提到：今日开始接受预约", text)
+            empty = json.loads((self.SAMPLE_DIR / "2026-11-24.json").read_text(encoding="utf-8"))
+            self.assertEqual(push.draft_daily_intent(empty, {}, "2026-11-24", "123:1", now)["status"],
+                             "empty")
+
     def test_archive_gap_within_lookback_is_filled_but_older_gap_stops(self):
         with tempfile.TemporaryDirectory() as root:
             directory = Path(root)
