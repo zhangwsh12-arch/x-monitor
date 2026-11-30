@@ -30,17 +30,17 @@ def _load_archive_history(first_date: date, last_date: date, fetched: list[dict]
 
     读取是只读的；超过范围或碰到无法判定时间的旧记录时整体停止，避免丢帖。
     """
-    recent_dates = sorted(p.stem for p in DAILY_DIR.glob("*.json")
-                          if first_date.isoformat() <= p.stem <= last_date.isoformat())
-    pending = set(recent_dates)
-    pending.add(last_date.isoformat())
-    # 定时任务漏跑时，补齐最近一次快照之后的完整自然日（包括没有帖的日期）。
-    # 若本地完全没有近期快照，不凭空宣称更早日期已经核验为空。
-    if recent_dates:
-        missing = date.fromisoformat(recent_dates[-1]) + timedelta(days=1)
-        while missing <= last_date:
-            pending.add(missing.isoformat())
-            missing += timedelta(days=1)
+    archived = sorted(p.stem for p in DAILY_DIR.glob("*.json")
+                      if ARCHIVE_START_DATE.isoformat() <= p.stem <= last_date.isoformat())
+    # 超过 API 完整回看窗口的漏跑期不能凭有限抓取断言“没有动态”。
+    if archived and archived[-1] < (first_date - timedelta(days=1)).isoformat():
+        raise RuntimeError("日归档缺口已超出完整回看窗口；停止自动生成空快照，请人工核对")
+    # 窗口内每个缺失自然日都要建档，包括两份已有快照之间的空白日期。
+    pending = set()
+    cursor = first_date
+    while cursor <= last_date:
+        pending.add(cursor.isoformat())
+        cursor += timedelta(days=1)
     for acc in fetched:
         for item in acc["items"]:
             actual = _item_date(item)

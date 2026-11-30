@@ -2,7 +2,7 @@
 import json
 import sys
 import tempfile
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import TestCase, main
 from unittest.mock import patch
@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import push
 import run_backfill
+import run_daily
 from fetch import fetch_account, tweet_id_num
 
 
@@ -180,6 +181,40 @@ class DailyCopyTests(TestCase):
                 result = push.preflight_formal_daily(state_path, directory, now)
                 self.assertEqual((result["status"], result["updates"]), ("ready", 1))
             self.assertEqual(push.load_formal_daily_state(state_path)["reports"], {})
+
+    def test_archive_gap_within_lookback_is_filled_but_older_gap_stops(self):
+        with tempfile.TemporaryDirectory() as root:
+            directory = Path(root)
+            for day in ("2026-12-07", "2026-12-09"):
+                (directory / f"{day}.json").write_text(json.dumps({
+                    "date": day, "accounts": []}), encoding="utf-8")
+            with patch.object(run_daily, "DAILY_DIR", directory):
+                history = run_daily._load_archive_history(
+                    date(2026, 12, 7), date(2026, 12, 10), [])
+                self.assertEqual(set(history), {
+                    "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"})
+                with self.assertRaisesRegex(RuntimeError, "超出完整回看窗口"):
+                    run_daily._load_archive_history(
+                        date(2026, 12, 12), date(2026, 12, 25), [])
+
+    def test_archive_check_and_workflow_never_send(self):
+        sample = json.loads((self.SAMPLE_DIR / "2026-11-22.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as root:
+            directory = Path(root)
+            (directory / "2026-11-22.json").write_text(json.dumps(sample), encoding="utf-8")
+            with (patch.object(push, "load_accounts", return_value=sample["accounts"]),
+                  patch.object(push, "_post_markdown", side_effect=AssertionError("不得发群"))):
+                checked = push.check_completed_archive(
+                    "2026-11-22", directory, datetime(2026, 11, 30, 20, tzinfo=self.BEIJING))
+                self.assertEqual((checked["status"], checked["updates"]), ("ready", 1))
+        workflow = (Path(__file__).resolve().parent.parent / ".github" / "workflows" /
+                    "monitor.yml").read_text(encoding="utf-8")
+        self.assertIn('cron: "0 22 * * *"', workflow)
+        self.assertIn('cron: "0 2 * * 1"', workflow)
+        self.assertLess(workflow.index("      - name: Commit results"),
+                        workflow.index("      - name: Check completed daily archive without sending"))
+        self.assertIn("python push.py --check-completed-archive", workflow)
+        self.assertIn("if: steps.mode.outputs.mode == 'daily'", workflow)
 
 
 if __name__ == "__main__":

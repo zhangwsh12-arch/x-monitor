@@ -456,17 +456,10 @@ def reserve_formal_daily(daily: dict, start_date: str, run_token: str,
     return intent
 
 
-def preflight_formal_daily(path: Path = FORMAL_DAILY_STATE,
-                           daily_dir: Path = DAILY_DIR,
-                           now: datetime | None = None) -> dict:
-    """只读核验下一期归档和独立投递状态；不保留意图，也不发送消息。"""
+def check_completed_archive(target: str, daily_dir: Path = DAILY_DIR,
+                            now: datetime | None = None) -> dict:
+    """只读核验完整自然日快照，不依赖尚未启用的群投递状态。"""
     current = _beijing_now(now)
-    state = load_formal_daily_state(path)
-    if state is None:
-        raise RuntimeError("正式日报尚未设置启用日期和持久化状态；禁止准备发送")
-    target = next_formal_report_date(state["reports"], state["start_date"], current)
-    if target is None:
-        return {"date": None, "status": "up_to_date"}
     snapshot = read_json(daily_dir / f"{target}.json")
     if snapshot is None or snapshot.get("date") != target:
         raise RuntimeError(f"{target} 完整北京自然日归档缺失；禁止跳过或发送")
@@ -485,6 +478,20 @@ def preflight_formal_daily(path: Path = FORMAL_DAILY_STATE,
             "updates": sum(len(acc.get("items", [])) for acc in snapshot["accounts"]),
             "archive_sha256": hashlib.sha256(json.dumps(snapshot, sort_keys=True, ensure_ascii=False)
                                               .encode("utf-8")).hexdigest()}
+
+
+def preflight_formal_daily(path: Path = FORMAL_DAILY_STATE,
+                           daily_dir: Path = DAILY_DIR,
+                           now: datetime | None = None) -> dict:
+    """只读核验下一期归档和独立投递状态；不保留意图，也不发送消息。"""
+    current = _beijing_now(now)
+    state = load_formal_daily_state(path)
+    if state is None:
+        raise RuntimeError("正式日报尚未设置启用日期和持久化状态；禁止准备发送")
+    target = next_formal_report_date(state["reports"], state["start_date"], current)
+    if target is None:
+        return {"date": None, "status": "up_to_date"}
+    return check_completed_archive(target, daily_dir, current)
 
 
 def preview_formal_daily(date_key: str, now: datetime | None = None,
@@ -578,9 +585,21 @@ def build_weekly_markdown(
 if __name__ == "__main__":
     import argparse
 
-    parser = argparse.ArgumentParser(description="只读预览隔离样本中的正式日报文案")
-    parser.add_argument("--preview-date", required=True, help="已结束的北京时间自然日 YYYY-MM-DD")
+    parser = argparse.ArgumentParser(description="只读校验正式归档或预览隔离日报样本")
+    choice = parser.add_mutually_exclusive_group(required=True)
+    choice.add_argument("--preview-date", help="已结束的北京时间自然日 YYYY-MM-DD")
+    choice.add_argument("--check-completed-archive", action="store_true",
+                        help="校验前一完整北京自然日正式归档，只输出状态，不发群")
     parser.add_argument("--preview-llm", action="store_true", help="强制请求 AI 概述每条可见正文，不发群")
     args = parser.parse_args()
-    result = preview_formal_daily(args.preview_date, use_llm=args.preview_llm)
-    print(result or f"{args.preview_date} 三位管理层均无更新；不发送日报。")
+    if args.check_completed_archive:
+        if args.preview_llm:
+            parser.error("归档校验不调用 AI，不能使用 --preview-llm")
+        target = (_beijing_now(None).date() - timedelta(days=1)).isoformat()
+        status = check_completed_archive(target)
+        print(f"### 正式日报归档只读校验 · {target}\n")
+        result = "归档合格，有动态" if status["status"] == "ready" else "归档合格，无动态"
+        print(f"{result}；管理层动态：{status['updates']} 条。仅校验归档，自动群日报未启用、未发送消息。")
+    else:
+        result = preview_formal_daily(args.preview_date, use_llm=args.preview_llm)
+        print(result or f"{args.preview_date} 三位管理层均无更新；不发送日报。")

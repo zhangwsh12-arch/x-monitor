@@ -103,3 +103,9 @@ jobs:
             git commit -m "chore: update X monitor data ($(date -u +%Y-%m-%d))"
             git push
           fi
+
+      - name: Check completed daily archive without sending
+        if: steps.mode.outputs.mode == 'daily'
+        run: |
+          cd scripts
+          python push.py --check-completed-archive >> "$GITHUB_STEP_SUMMARY"
