@@ -1,12 +1,15 @@
 """推文 Snowflake ID 数值比较回归测试。"""
+import json
 import sys
-from datetime import datetime, timezone
+import tempfile
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import TestCase, main
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import push
 import run_backfill
 from fetch import fetch_account, tweet_id_num
 
@@ -15,7 +18,7 @@ class FakeClient:
     def __init__(self, tweets):
         self.tweets = tweets
 
-    def last_tweets(self, handle, cursor=""):
+    def last_tweets(self, handle, cursor="", include_replies=False):
         return {"tweets": self.tweets, "has_next_page": False, "next_cursor": ""}
 
 
@@ -94,6 +97,89 @@ class TweetIdComparisonTests(TestCase):
             run_backfill.main(max_pages=1)
 
         self.assertEqual(written_state["jamm3rd"]["last_seen_id"], self.NEW_19_DIGIT)
+
+
+class DailyCopyTests(TestCase):
+    SAMPLE_DIR = Path(__file__).resolve().parent.parent / "data" / "preview_samples"
+    BEIJING = timezone(timedelta(hours=8))
+
+    def report(self, day, translation):
+        sample = json.loads((self.SAMPLE_DIR / f"{day}.json").read_text(encoding="utf-8"))
+        with patch.object(push, "_post_markdown", side_effect=AssertionError("文案回归不得发群")):
+            return push.build_daily_markdown(
+                sample, now=datetime(2026, 11, 30, 20, tzinfo=self.BEIJING),
+                translate=lambda item: translation.get(item["id"], ""), prefer_llm=True,
+            )
+
+    def test_original_exhibition_topic_and_historical_empty_label(self):
+        text = self.report("2026-11-22", {
+            "2124397868631068733": "作者称G-STAR 2026很有趣，与老友重聚、结识新朋友，期待明年再见",
+        })
+        self.assertIn("G-STAR 2026\n", text)
+        self.assertIn("发布原创帖，提到：G-STAR 2026很有趣", text)
+        self.assertIn("当日无更新", text)
+        self.assertNotIn("昨日无更新", text)
+
+    def test_reply_keeps_visible_addressee_but_not_redundant_preface(self):
+        text = self.report("2026-11-10", {
+            "2120107303919890432": "本人回复@yosp：一半一半，好选择👍",
+        })
+        self.assertIn("互动回复\n", text)
+        self.assertIn("回复 @yosp 的帖子，回复称：一半一半，好选择", text)
+        self.assertNotIn("本人回复@yosp", text)
+
+    def test_nikke_repost_drops_repeated_action_and_keeps_other_reposts(self):
+        text = self.report("2026-11-23", {
+            "2124744693812752877": "转发NIKKE官方：公开管弦音乐会完整版宣传片及票务信息",
+            "2124741863127281994": "Hobby Sakura公开《剑星》8名角色手办彩色样品",
+            "2124705193686413637": "Hobby Sakura公开《剑星》8名角色手办彩色样品",
+        })
+        self.assertIn("转发 @NIKKE_japan 的帖子，原帖提到：公开管弦音乐会", text)
+        self.assertNotIn("原帖提到：转发NIKKE官方", text)
+        self.assertEqual(text.count("转发 @Hobbysakura 的帖子"), 2)
+
+    def test_stellar_blade_eve_uses_yifu(self):
+        text = self.report("2026-11-28", {
+            "2126629732645327084": "Hobby Sakura开启《剑星》Q版Eve手办预订",
+        })
+        self.assertIn("《剑星》Q版伊芙手办预订", text)
+        self.assertNotIn("Q版Eve", text)
+
+    def test_preflight_requires_complete_archive_and_never_sends(self):
+        day = "2026-12-01"
+        now = datetime(2026, 12, 2, 5, tzinfo=self.BEIJING)
+        accounts = [{"handle": handle, "name": handle, "counts": {
+            "post": 0, "retweet": 0, "quote": 0, "reply": 0}, "items": []}
+                    for handle in ("jamm3rd", "_yoojoonseok", "hsyoo___")]
+        with tempfile.TemporaryDirectory() as root:
+            directory = Path(root)
+            state_path = directory / "formal_daily_delivery.json"
+            snapshot_path = directory / f"{day}.json"
+            with self.assertRaisesRegex(RuntimeError, "尚未设置"):
+                push.preflight_formal_daily(state_path, directory, now)
+            push.initialize_formal_daily_state(day, state_path,
+                                               datetime(2026, 12, 1, 5, tzinfo=self.BEIJING))
+            with self.assertRaisesRegex(RuntimeError, "归档缺失"):
+                push.preflight_formal_daily(state_path, directory, now)
+            snapshot = {"date": day, "archive_basis": "created_at_beijing_day",
+                        "generated_at": "2026-12-01T16:00:00+08:00", "accounts": accounts}
+            snapshot_path.write_text(json.dumps(snapshot), encoding="utf-8")
+            with (patch.object(push, "load_accounts", return_value=accounts),
+                  patch.object(push, "_post_markdown", side_effect=AssertionError("不得发群"))):
+                with self.assertRaisesRegex(ValueError, "自然日结束前"):
+                    push.preflight_formal_daily(state_path, directory, now)
+                snapshot["generated_at"] = "2026-12-02T04:59:00+08:00"
+                snapshot_path.write_text(json.dumps(snapshot), encoding="utf-8")
+                self.assertEqual(push.preflight_formal_daily(state_path, directory, now)["status"], "empty")
+                snapshot["accounts"][1]["items"] = [{
+                    "id": "123", "kind": "post", "text": "G-STAR was fun",
+                    "text_zh": "G-STAR 很有趣", "created_at": "2026-12-01T15:59:00+00:00",
+                    "author_handle": "_yoojoonseok"}]
+                snapshot["accounts"][1]["counts"]["post"] = 1
+                snapshot_path.write_text(json.dumps(snapshot), encoding="utf-8")
+                result = push.preflight_formal_daily(state_path, directory, now)
+                self.assertEqual((result["status"], result["updates"]), ("ready", 1))
+            self.assertEqual(push.load_formal_daily_state(state_path)["reports"], {})
 
 
 if __name__ == "__main__":

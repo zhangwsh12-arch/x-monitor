@@ -7,7 +7,7 @@ import tempfile
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from common import DATA_DIR, load_accounts, log, read_json
+from common import DAILY_DIR, DATA_DIR, load_accounts, log, read_json
 from fetch import parse_created_at
 
 BEIJING = timezone(timedelta(hours=8))
@@ -122,7 +122,14 @@ def _topic(item: dict) -> str:
     if item["kind"] == "retweet" and not (stellar or nikke):
         handle = (source.get("handle") or "").lower()
         stellar, nikke = handle == "stellarblade", handle.startswith("nikke_")
-    return "《剑星》" if stellar and not nikke else "NIKKE" if nikke and not stellar else "其他动态"
+    if stellar and not nikke:
+        return "《剑星》"
+    if nikke and not stellar:
+        return "NIKKE"
+    event = re.search(r"(?i)\bG-STAR\s*(20\d{2})\b", evidence)
+    if event:
+        return f"G-STAR {event.group(1)}"
+    return "互动回复" if item["kind"] == "reply" else "其他动态"
 
 
 def _daily_llm(item: dict) -> str:
@@ -140,7 +147,8 @@ def _daily_llm(item: dict) -> str:
               "转发只概述源作者可见正文，不臆测转发者立场；引用要区分本人文字与源作者内容；"
               "回复只翻译本人回复，不能从未知父帖推断玩家身份或作品；原创只概述本人可见正文。"
               "不推断图片、视频、链接内容；缺少可见正文时summary设为空字符串。"
-              "Stellar Blade译为《剑星》，NIKKE不翻译。")
+              "不要重复描述转发或回复动作，也不要用‘作者称’代替直接概述。"
+              "Stellar Blade译为《剑星》，《剑星》角色Eve译为伊芙，NIKKE不翻译。")
     answer = _chat([{"role": "system", "content": prompt},
                     {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}],
                    temperature=0, max_tokens=160)
@@ -170,20 +178,29 @@ def _description(item: dict, translate=None, prefer_llm: bool = False) -> str:
         content = (fresh or _chinese(item.get("retweet_zh") or "") or old) if source_text else ""
         if not content and source_text and translate and not prefer_llm:
             content = _chinese(translate(item))
+        if handle.lower() == "nikke_japan":
+            content = re.sub(r"^转发\s*(?:@NIKKE_japan|NIKKE官方)\s*[：:]\s*", "", content, flags=re.I)
+        if _DAILY_TOPIC.search(source_text):
+            content = re.sub(r"(?i)(?<![a-z])Eve(?![a-z])", "伊芙", content)
         return f"{action}，原帖提到：{content}" if content else f"{action}，源帖内容暂无法可靠概述为中文"
     if kind == "reply":
         parent = item.get("reply_parent") or {}
         parent_handle = parent.get("handle") or ""
+        if not parent_handle:
+            mention = re.match(r"^@([A-Za-z0-9_]{1,15})\b", own_text)
+            parent_handle = mention.group(1) if mention else ""
         parent_handle = parent_handle if re.fullmatch(r"[A-Za-z0-9_]{1,15}", parent_handle) else ""
         action = f"回复 @{parent_handle} 的帖子" if parent_handle else "回复一条帖子"
         content = fresh or _chinese(item.get("reply_zh") or "") or old
         if not content and own_text and translate and not prefer_llm:
             content = _chinese(translate(item))
+        content = re.sub(r"^(?:本人)?回复\s*@[A-Za-z0-9_]{1,15}\s*[：:]\s*", "", content)
         return f"{action}，回复称：{content}" if content else f"{action}，回复内容暂无法可靠概述为中文"
     if kind == "post":
         content = fresh or _chinese(item.get("post_zh") or "") or old
         if not content and own_text and translate and not prefer_llm:
             content = _chinese(translate(item))
+        content = re.sub(r"^(?:作者称|本人称|本人表示)\s*", "", content)
         return f"发布原创帖，提到：{content}" if content else "发布原创帖，正文暂无法可靠概述为中文"
     content = fresh or _chinese(item.get("quote_zh") or "") or (old if own_text else "")
     if not content and own_text and translate and not prefer_llm:
@@ -242,7 +259,7 @@ def build_daily_markdown(daily: dict, now: datetime | None = None,
         rows = actual[handle].get("items", [])
         lines.extend(["", account.get("name") or actual[handle].get("name") or handle])
         if not rows:
-            lines.append("- 昨日无更新")
+            lines.append("- 当日无更新")
         else:
             grouped = {}
             for item in sorted(rows, key=lambda row: (parse_created_at(row["created_at"]), str(row["id"]))):
@@ -437,6 +454,37 @@ def reserve_formal_daily(daily: dict, start_date: str, run_token: str,
     state["reports"][intent["date"]] = intent
     _atomic_formal_state(path, state)
     return intent
+
+
+def preflight_formal_daily(path: Path = FORMAL_DAILY_STATE,
+                           daily_dir: Path = DAILY_DIR,
+                           now: datetime | None = None) -> dict:
+    """只读核验下一期归档和独立投递状态；不保留意图，也不发送消息。"""
+    current = _beijing_now(now)
+    state = load_formal_daily_state(path)
+    if state is None:
+        raise RuntimeError("正式日报尚未设置启用日期和持久化状态；禁止准备发送")
+    target = next_formal_report_date(state["reports"], state["start_date"], current)
+    if target is None:
+        return {"date": None, "status": "up_to_date"}
+    snapshot = read_json(daily_dir / f"{target}.json")
+    if snapshot is None or snapshot.get("date") != target:
+        raise RuntimeError(f"{target} 完整北京自然日归档缺失；禁止跳过或发送")
+    try:
+        generated = datetime.fromisoformat(snapshot["generated_at"])
+    except (KeyError, TypeError, ValueError):
+        raise ValueError(f"{target} 归档缺少有效生成时间；禁止发送") from None
+    if generated.tzinfo is None or generated.utcoffset() is None:
+        raise ValueError(f"{target} 归档生成时间无时区；禁止发送")
+    complete_at = datetime.combine(date.fromisoformat(target) + timedelta(days=1),
+                                   datetime.min.time(), tzinfo=BEIJING)
+    if generated.astimezone(BEIJING) < complete_at or generated > current:
+        raise ValueError(f"{target} 归档生成于自然日结束前或当前时间之后；禁止发送")
+    content = build_daily_markdown(snapshot, now=current, accounts=load_accounts())
+    return {"date": target, "status": "ready" if content else "empty",
+            "updates": sum(len(acc.get("items", [])) for acc in snapshot["accounts"]),
+            "archive_sha256": hashlib.sha256(json.dumps(snapshot, sort_keys=True, ensure_ascii=False)
+                                              .encode("utf-8")).hexdigest()}
 
 
 def preview_formal_daily(date_key: str, now: datetime | None = None,
