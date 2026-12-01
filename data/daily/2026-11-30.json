@@ -1,11 +1,10 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T12:15:54.074557+09:00",
+  "generated_at": "2026-12-01T14:55:18.803239+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
       "name": "金亨泰",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -18,7 +17,6 @@
     {
       "handle": "_yoojoonseok",
       "name": "Jason",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -31,7 +29,6 @@
     {
       "handle": "hsyoo___",
       "name": "Yoo",
-      "first_run": false,
       "counts": {
         "post": 0,
         "retweet": 0,
@@ -47,20 +44,23 @@
       "jamm3rd": [
         "剑星",
         "NIKKE",
-        "游戏音乐会",
-        "线下活动",
-        "角色扮演"
+        "Shift Up",
+        "手办周边",
+        "游戏音乐会"
       ],
       "_yoojoonseok": [
         "剑星",
-        "实体版发售",
-        "Switch2版",
-        "联动内容",
-        "手办周边"
+        "Switch 2版",
+        "实体版",
+        "手办周边",
+        "Shift Up"
       ]
     },
     "common": [
-      "剑星"
+      "剑星",
+      "手办周边",
+      "Shift Up"
     ]
-  }
+  },
+  "archive_basis": "created_at_beijing_day"
 }

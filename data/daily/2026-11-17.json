@@ -1,6 +1,6 @@
 {
   "date": "2026-11-17",
-  "generated_at": "2026-11-30T16:36:44.957629+08:00",
+  "generated_at": "2026-12-01T14:55:18.803239+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -20,11 +20,11 @@
           "created_at": "Tue Nov 17 13:57:28 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 2082,
-            "retweet": 338,
-            "reply": 7,
+            "like": 2130,
+            "retweet": 345,
+            "reply": 6,
             "quote": 1,
-            "view": 21780
+            "view": 23924
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -42,11 +42,11 @@
           "created_at": "Tue Nov 17 13:57:05 +0000 2026",
           "lang": "zxx",
           "metrics": {
-            "like": 3969,
-            "retweet": 457,
+            "like": 4113,
+            "retweet": 470,
             "reply": 3,
             "quote": 4,
-            "view": 50620
+            "view": 56405
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -64,11 +64,11 @@
           "created_at": "Tue Nov 17 13:57:01 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 410,
-            "retweet": 20,
-            "reply": 5,
+            "like": 446,
+            "retweet": 21,
+            "reply": 6,
             "quote": 0,
-            "view": 7239
+            "view": 8823
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -86,11 +86,11 @@
           "created_at": "Tue Nov 17 13:56:19 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 2615,
-            "retweet": 163,
-            "reply": 25,
+            "like": 2858,
+            "retweet": 178,
+            "reply": 26,
             "quote": 4,
-            "view": 53612
+            "view": 64040
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -101,7 +101,7 @@
           "text_zh": "RT @yosp: 金先生，谢谢您😊  \nThank you, Kim-san!\n@jamm3rd #StellarBlade https://t.co/rEDJKQ8iSz"
         }
       ],
-      "topic": "该账号今日关注《剑星》相关内容和温泉俱乐部。"
+      "topic": "该账号今日关注《剑星》相关内容，转发吉田修平致谢及玩家讨论。"
     },
     {
       "handle": "_yoojoonseok",
