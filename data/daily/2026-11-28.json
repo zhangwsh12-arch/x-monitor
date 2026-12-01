@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-12-01T14:55:18.803239+08:00",
+  "generated_at": "2026-12-01T18:34:50.880555+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -32,11 +32,11 @@
           "created_at": "Sat Nov 28 10:50:13 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 560,
+            "like": 562,
             "retweet": 98,
             "reply": 0,
             "quote": 4,
-            "view": 23211
+            "view": 23482
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -47,7 +47,7 @@
           "text_zh": "RT @Hobbysakura: 🌌今日开始接受预约！🌌\n\n◆#StellarBlade x Hobby Sakura◆\n\n来自人气动作冒险游戏\n《剑星》\n\n剑星 Q版手办系列\n◤伊芙◢\n\n英姿飒爽又可爱……"
         }
       ],
-      "topic": "该账号今日关注《剑星》伊芙Q版手办开启预约。"
+      "topic": "关注《剑星》伊芙Q版手办今日开启预约。"
     },
     {
       "handle": "hsyoo___",

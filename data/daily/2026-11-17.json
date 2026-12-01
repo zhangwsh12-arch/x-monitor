@@ -1,6 +1,6 @@
 {
   "date": "2026-11-17",
-  "generated_at": "2026-12-01T14:55:18.803239+08:00",
+  "generated_at": "2026-12-01T18:34:50.880555+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -24,7 +24,7 @@
             "retweet": 345,
             "reply": 6,
             "quote": 1,
-            "view": 23924
+            "view": 23928
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -42,11 +42,11 @@
           "created_at": "Tue Nov 17 13:57:05 +0000 2026",
           "lang": "zxx",
           "metrics": {
-            "like": 4113,
+            "like": 4112,
             "retweet": 470,
             "reply": 3,
             "quote": 4,
-            "view": 56405
+            "view": 56422
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -68,7 +68,7 @@
             "retweet": 21,
             "reply": 6,
             "quote": 0,
-            "view": 8823
+            "view": 8824
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -90,7 +90,7 @@
             "retweet": 178,
             "reply": 26,
             "quote": 4,
-            "view": 64040
+            "view": 64043
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -101,7 +101,7 @@
           "text_zh": "RT @yosp: 金先生，谢谢您😊  \nThank you, Kim-san!\n@jamm3rd #StellarBlade https://t.co/rEDJKQ8iSz"
         }
       ],
-      "topic": "该账号今日关注《剑星》相关内容，转发吉田修平致谢及玩家讨论。"
+      "topic": "该账号今日在转发讨论《剑星》相关内容，表达对游戏的喜爱与感谢。"
     },
     {
       "handle": "_yoojoonseok",

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-12-01T14:55:18.803239+08:00",
+  "generated_at": "2026-12-01T18:34:50.880555+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -44,22 +44,21 @@
       "jamm3rd": [
         "剑星",
         "NIKKE",
-        "Shift Up",
         "手办周边",
-        "游戏音乐会"
+        "游戏音乐会",
+        "角色Cosplay"
       ],
       "_yoojoonseok": [
         "剑星",
-        "Switch 2版",
-        "实体版",
-        "手办周边",
-        "Shift Up"
+        "Q版手办",
+        "Switch2版",
+        "实体版发售",
+        "ShiftUp"
       ]
     },
     "common": [
       "剑星",
-      "手办周边",
-      "Shift Up"
+      "Q版手办"
     ]
   },
   "archive_basis": "created_at_beijing_day"

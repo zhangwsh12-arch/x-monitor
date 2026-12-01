@@ -1,6 +1,6 @@
 {
   "date": "2026-11-21",
-  "generated_at": "2026-12-01T14:55:18.803239+08:00",
+  "generated_at": "2026-12-01T18:34:50.880555+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -20,11 +20,11 @@
           "created_at": "Fri Nov 20 19:31:48 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 4778,
-            "retweet": 636,
+            "like": 4779,
+            "retweet": 635,
             "reply": 17,
             "quote": 144,
-            "view": 204756
+            "view": 204905
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -35,7 +35,7 @@
           "text_zh": "RT @saaya_cosplay: 【胜利女神：NIKKE 大型合影 集体照】\n\n10月11日，共计129人举办了《胜利女神：NIKKE》的大型合影活动。\n\n大家各自为了自己喜爱的角色准备服装和小道具，为了这一天聚集在一起……"
         }
       ],
-      "topic": "该账号关注《胜利女神：NIKKE》129人大型合影活动。"
+      "topic": "关注《胜利女神：NIKKE》129人大型合影活动。"
     },
     {
       "handle": "_yoojoonseok",
