@@ -13,13 +13,13 @@ on:
         required: true
         default: "daily"
         type: choice
-        options: [daily, daily_preview, weekly, backfill, repair]
+        options: [daily, daily_preview, formal_daily_preview, weekly, backfill, repair]
       preview_date:
-        description: "仅 daily_preview 使用：已结束的北京时间日期 YYYY-MM-DD"
+        description: "只读预览使用：已结束的北京时间日期 YYYY-MM-DD"
         required: false
         type: string
       preview_llm:
-        description: "仅 daily_preview 使用：用正式 AI 配置补足缺失的中文概述；不发送"
+        description: "只读预览使用：用正式 AI 配置补足缺失的中文概述；不发送"
         required: false
         type: boolean
         default: false
@@ -71,8 +71,21 @@ jobs:
             python push.py --preview-date "$PREVIEW_DATE" >> "$GITHUB_STEP_SUMMARY"
           fi
 
+      - name: Formal daily preview - real archive, read only
+        if: steps.mode.outputs.mode == 'formal_daily_preview' && github.event_name == 'workflow_dispatch'
+        env:
+          PREVIEW_DATE: ${{ inputs.preview_date }}
+          PREVIEW_LLM: ${{ inputs.preview_llm }}
+          PAGES_BASE_URL: "https://zhangwsh12-arch.github.io/x-monitor"
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: |
+          cd scripts
+          python formal_daily_preview.py >> "$GITHUB_STEP_SUMMARY"
+
       - name: Run
-        if: steps.mode.outputs.mode != 'daily_preview'
+        if: steps.mode.outputs.mode != 'daily_preview' && steps.mode.outputs.mode != 'formal_daily_preview'
         env:
           TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
@@ -92,7 +105,7 @@ jobs:
           fi
 
       - name: Commit results
-        if: steps.mode.outputs.mode != 'daily_preview'
+        if: steps.mode.outputs.mode != 'daily_preview' && steps.mode.outputs.mode != 'formal_daily_preview'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
