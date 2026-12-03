@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-04T05:25:36.392605+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 2,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2128387428398625049",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2128387428398625049",
+          "text": "RT @GNFTOYZ: GNFTOYZ 신규 굿즈!\n승리의 여신: 니케 DORO 트럼프카드\n많은 관심 부탁드립니다! https://t.co/Ti3SxO3Z2b",
+          "created_at": "Thu Dec 03 07:14:41 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 82,
+            "retweet": 21,
+            "reply": 0,
+            "quote": 0,
+            "view": 17058
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "GNFTOYZ",
+            "text": "GNFTOYZ 신규 굿즈!\n승리의 여신: 니케 DORO 트럼프카드\n많은 관심 부탁드립니다! https://t.co/Ti3SxO3Z2b",
+            "url": "https://x.com/GNFTOYZ/status/2128386059377819980"
+          },
+          "text_zh": "RT @GNFTOYZ: GNFTOYZ 新周边！\n胜利女神：妮姬 DORO 扑克牌\n请大家多多关注！https://t.co/Ti3SxO3Z2b"
+        },
+        {
+          "id": "2128352966927372603",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2128352966927372603",
+          "text": "RT @HIPSTAKU: [SHIFT UP x HIPSTAKU]\nin AGF 2026 | GNFTOYZ &amp; 솜꼬리\n\n힙스타쿠가 시프트업과의 협업을 통해\n&lt;승리의 여신: 니케&gt;와 &lt;스텔라 블레이드&gt;\n공식 라이선스 굿즈를 ‘GNFTOYZ &amp; 솜꼬리 부스…",
+          "created_at": "Thu Dec 03 04:57:44 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 695,
+            "retweet": 176,
+            "reply": 11,
+            "quote": 52,
+            "view": 51844
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "HIPSTAKU",
+            "text": "[SHIFT UP x HIPSTAKU]\nin AGF 2026 | GNFTOYZ &amp; 솜꼬리\n\n힙스타쿠가 시프트업과의 협업을 통해\n&lt;승리의 여신: 니케&gt;와 &lt;스텔라 블레이드&gt;\n공식 라이선스 굿즈를 ‘GNFTOYZ &amp; 솜꼬리 부스’에서 판매합니다!\n\n📍 AGF 2026 | GNFTOYZ &amp; 솜꼬리\n킨텍스 제1전시장 / 1홀 / C25\n🗓 12.4–12.6(금-일) https://t.co/9dDnuzPy1T",
+            "url": "https://x.com/HIPSTAKU/status/2127961660988252455"
+          },
+          "text_zh": "RT @HIPSTAKU: [SHIFT UP x HIPSTAKU]\nAGF 2026 | GNFTOYZ &amp; 棉花尾巴\n\nHIPSTAKU 与 SHIFT UP 合作，\n将在‘GNFTOYZ &amp; 棉花尾巴展位’推出\n《胜利女神：妮姬》与《剑星》\n官方授权周边……"
+        }
+      ],
+      "topic": "该账号在转发推广《胜利女神：妮姬》与《剑星》的官方授权周边新品。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "剑星",
+        "NIKKE",
+        "Shift Up",
+        "手办周边",
+        "游戏音乐会"
+      ],
+      "_yoojoonseok": [
+        "剑星",
+        "NIKKE",
+        "Shift Up",
+        "官方周边",
+        "实体版"
+      ]
+    },
+    "common": [
+      "剑星",
+      "NIKKE",
+      "Shift Up",
+      "官方周边"
+    ]
+  }
+}
