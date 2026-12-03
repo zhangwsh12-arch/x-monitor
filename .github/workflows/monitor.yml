@@ -13,7 +13,7 @@ on:
         required: true
         default: "daily"
         type: choice
-        options: [daily, daily_preview, formal_daily_preview, weekly, backfill, repair]
+        options: [daily, daily_preview, formal_daily_preview, formal_daily_init, formal_daily_send, weekly, backfill, repair]
       preview_date:
         description: "只读预览使用：已结束的北京时间日期 YYYY-MM-DD"
         required: false
@@ -23,6 +23,11 @@ on:
         required: false
         type: boolean
         default: false
+      formal_start_date:
+        description: "仅 formal_daily_init 使用：正式日报首期日期，必须 >= 当天"
+        required: false
+        type: string
+        default: "2026-12-03"
 
 permissions:
   contents: write
@@ -44,12 +49,19 @@ jobs:
         id: mode
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "mode=${{ github.event.inputs.mode }}" >> "$GITHUB_OUTPUT"
+            MODE="${{ github.event.inputs.mode }}"
           elif [ "${{ github.event.schedule }}" = "0 2 * * 1" ]; then
-            echo "mode=weekly" >> "$GITHUB_OUTPUT"
+            MODE="weekly"
           else
-            echo "mode=daily" >> "$GITHUB_OUTPUT"
+            MODE="daily"
           fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          case "$MODE" in
+            daily_preview|formal_daily_preview|formal_daily_init|formal_daily_send)
+              echo "writes_data=false" >> "$GITHUB_OUTPUT" ;;
+            *)
+              echo "writes_data=true" >> "$GITHUB_OUTPUT" ;;
+          esac
 
       - name: Preview full-day report without sending
         if: steps.mode.outputs.mode == 'daily_preview' && github.event_name == 'workflow_dispatch'
@@ -84,8 +96,30 @@ jobs:
           cd scripts
           python formal_daily_preview.py >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Formal daily init - create state anchor, no message
+        if: steps.mode.outputs.mode == 'formal_daily_init' && github.event_name == 'workflow_dispatch'
+        env:
+          START_DATE: ${{ inputs.formal_start_date }}
+        run: |
+          cd scripts
+          python formal_daily_send.py init
+
+      - name: Formal daily send - real message, manual only
+        if: steps.mode.outputs.mode == 'formal_daily_send' && github.event_name == 'workflow_dispatch'
+        env:
+          RUN_TOKEN: ${{ github.run_id }}:${{ github.run_attempt }}
+          WECHAT_WEBHOOK_URL: ${{ secrets.WECHAT_WEBHOOK_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          PAGES_BASE_URL: "https://zhangwsh12-arch.github.io/x-monitor"
+        run: |
+          cd scripts
+          python formal_daily_send.py reserve
+          python formal_daily_send.py deliver
+
       - name: Run
-        if: steps.mode.outputs.mode != 'daily_preview' && steps.mode.outputs.mode != 'formal_daily_preview'
+        if: steps.mode.outputs.writes_data == 'true'
         env:
           TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
@@ -105,7 +139,7 @@ jobs:
           fi
 
       - name: Commit results
-        if: steps.mode.outputs.mode != 'daily_preview' && steps.mode.outputs.mode != 'formal_daily_preview'
+        if: steps.mode.outputs.writes_data == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
