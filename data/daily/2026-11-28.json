@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-12-04T05:25:36.392605+08:00",
+  "generated_at": "2026-12-04T18:58:34.531775+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -32,11 +32,11 @@
           "created_at": "Sat Nov 28 10:50:13 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 565,
+            "like": 567,
             "retweet": 98,
             "reply": 0,
             "quote": 4,
-            "view": 24745
+            "view": 25214
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
