@@ -1,6 +1,6 @@
 {
   "date": "2026-11-23",
-  "generated_at": "2026-12-04T18:58:34.531775+08:00",
+  "generated_at": "2026-12-05T11:29:47.839522+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -20,11 +20,11 @@
           "created_at": "Mon Nov 23 05:59:45 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 16738,
+            "like": 16739,
             "retweet": 3367,
             "reply": 69,
             "quote": 469,
-            "view": 661119
+            "view": 661792
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -53,7 +53,7 @@
             "retweet": 320,
             "reply": 15,
             "quote": 49,
-            "view": 92597
+            "view": 93072
           },
           "archive_source": "test_state_backup"
         }
@@ -89,7 +89,7 @@
             "retweet": 320,
             "reply": 15,
             "quote": 49,
-            "view": 92597
+            "view": 93072
           },
           "archive_source": "test_state_backup"
         }

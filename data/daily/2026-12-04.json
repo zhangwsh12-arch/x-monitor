@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-05T11:29:47.839522+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 9,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2128810419259371974",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128810419259371974",
+          "text": "RT @hani02189374550: 다들 슈엔을 사랑하죠?! https://t.co/iZqdAk9sRC",
+          "created_at": "Fri Dec 04 11:15:29 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 703,
+            "retweet": 73,
+            "reply": 21,
+            "quote": 5,
+            "view": 16131
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "hani02189374550",
+            "text": "다들 슈엔을 사랑하죠?! https://t.co/iZqdAk9sRC",
+            "url": "https://x.com/hani02189374550/status/2128692678535909484"
+          },
+          "text_zh": "RT @hani02189374550: 大家都爱Shuen吧？！https://t.co/iZqdAk9sRC"
+        },
+        {
+          "id": "2128810096763519224",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128810096763519224",
+          "text": "RT @ellivahpla: イヴ・クリスマスバージョン!\n#stellarblade https://t.co/AOUUokoJOi",
+          "created_at": "Fri Dec 04 11:14:13 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 135,
+            "retweet": 11,
+            "reply": 0,
+            "quote": 0,
+            "view": 4348
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "ellivahpla",
+            "text": "イヴ・クリスマスバージョン!\n#stellarblade https://t.co/AOUUokoJOi",
+            "url": "https://x.com/ellivahpla/status/2128691215294226868"
+          },
+          "text_zh": "RT @ellivahpla: 伊芙圣诞版本！\n#stellarblade https://t.co/AOUUokoJOi"
+        },
+        {
+          "id": "2128810012860731599",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128810012860731599",
+          "text": "RT @NIKKE_kr: ✈️ AGF 2026 DAY 1 현장 사진 공개 ✨\n\n기다리고 기다리던 첫날, AGF 2026 DAY 1의 현장을 공개합니다!\n\n많은 지휘관님 덕분에 첫날부터 현장이 뜨거운 열기로 가득했습니다.\n\n가장 먼저 함께해 주신 지휘…",
+          "created_at": "Fri Dec 04 11:13:53 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 291,
+            "retweet": 56,
+            "reply": 3,
+            "quote": 6,
+            "view": 17195
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "NIKKE_kr",
+            "text": "✈️ AGF 2026 DAY 1 현장 사진 공개 ✨\n\n기다리고 기다리던 첫날, AGF 2026 DAY 1의 현장을 공개합니다!\n\n많은 지휘관님 덕분에 첫날부터 현장이 뜨거운 열기로 가득했습니다.\n\n가장 먼저 함께해 주신 지휘관님께 진심으로 감사드리며\n앞으로도 <승리의 여신: 니케>를 향한 변함없는 응원을 부탁드려요!\n\n​✅ AGF 2026 행사 기간\n- 12/4(금) ~ 12/6(일) 9:30 ~ 18:00\n\n​👉 <승리의 여신: 니케> AGF 2026 행사 안내 공지사항 바로가기\nhttps://t.co/ux4QGzNjjF\n\n* 인앱 구매(확률형 아이템 포함)\n\n#니케 #NIKKE\n#니케AGF2026 #니케AGF #AGF_KOREA_2026",
+            "url": "https://x.com/NIKKE_kr/status/2128794067157012980"
+          },
+          "text_zh": "RT @NIKKE_kr: ✈️ AGF 2026 DAY 1 现场照片公开 ✨\n\n期待已久的第一天，AGF 2026 DAY 1 的现场公开了！\n\n多亏了众多指挥官，第一天现场就充满了热烈的气氛。\n\n最先与我们同在的指挥…"
+        },
+        {
+          "id": "2128774350686060939",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128774350686060939",
+          "text": "RT @inventeam: [인터뷰] 4주년과 시즌1의 마침표, 니케 유형석 디렉터에게 듣다\nhttps://t.co/LAX0Iz2Msg https://t.co/lAFqoA4lUp",
+          "created_at": "Fri Dec 04 08:52:10 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 96,
+            "retweet": 29,
+            "reply": 1,
+            "quote": 2,
+            "view": 6950
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "inventeam",
+            "text": "[인터뷰] 4주년과 시즌1의 마침표, 니케 유형석 디렉터에게 듣다\nhttps://t.co/LAX0Iz2Msg https://t.co/lAFqoA4lUp",
+            "url": "https://x.com/inventeam/status/2128681652436287785"
+          },
+          "text_zh": "RT @inventeam: [采访] 四周年与第一季的句号，采访NIKKE刘亨锡导演\nhttps://t.co/LAX0Iz2Msg https://t.co/lAFqoA4lUp"
+        },
+        {
+          "id": "2128774164748415391",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128774164748415391",
+          "text": "RT @hsyuy__: N A N I K O K O ! !\n\nDORODORODORO DORODORODORODORO https://t.co/hYNCopM9d8",
+          "created_at": "Fri Dec 04 08:51:26 +0000 2026",
+          "lang": "lt",
+          "metrics": {
+            "like": 302,
+            "retweet": 34,
+            "reply": 1,
+            "quote": 0,
+            "view": 5923
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "hsyuy__",
+            "text": "N A N I K O K O ! !\n\nDORODORODORO DORODORODORODORO https://t.co/hYNCopM9d8",
+            "url": "https://x.com/hsyuy__/status/2128750913393484200"
+          },
+          "text_zh": "RT @hsyuy__: N A N I K O K O ！！\n\nDORODORODORO DORODORODORODORO https://t.co/hYNCopM9d8"
+        },
+        {
+          "id": "2128773564342099987",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128773564342099987",
+          "text": "RT @PUNEW: NIKKE Live drawing TMI/2\n\n가장 난이도가 높았던 캐릭터는….\n\n#NIKKE\n#도로롱 https://t.co/cQSkvov0p3",
+          "created_at": "Fri Dec 04 08:49:03 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 1355,
+            "retweet": 211,
+            "reply": 7,
+            "quote": 3,
+            "view": 28283
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "PUNEW",
+            "text": "NIKKE Live drawing TMI/2\n\n가장 난이도가 높았던 캐릭터는….\n\n#NIKKE\n#도로롱 https://t.co/cQSkvov0p3",
+            "url": "https://x.com/PUNEW/status/2128408209123946748"
+          },
+          "text_zh": "RT @PUNEW: NIKKE 现场绘画 TMI/2\n\n难度最高的角色是……\n\n#NIKKE\n#Doro https://t.co/cQSkvov0p3"
+        },
+        {
+          "id": "2128767524653420955",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128767524653420955",
+          "text": "RT @hsyuy__: NIKKE！！ https://t.co/tyU9SU3Hvp",
+          "created_at": "Fri Dec 04 08:25:03 +0000 2026",
+          "lang": "da",
+          "metrics": {
+            "like": 274,
+            "retweet": 14,
+            "reply": 1,
+            "quote": 0,
+            "view": 8056
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "hsyuy__",
+            "text": "NIKKE！！ https://t.co/tyU9SU3Hvp",
+            "url": "https://x.com/hsyuy__/status/2128720529620353367"
+          },
+          "text_zh": "RT @hsyuy__: NIKKE！！ https://t.co/tyU9SU3Hvp"
+        },
+        {
+          "id": "2128767461797589168",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128767461797589168",
+          "text": "RT @_yoojoonseok: Stellar Blade merch is also at AGF!\n#AGF2026 #StellarBlade https://t.co/z47z0Uvxu0",
+          "created_at": "Fri Dec 04 08:24:48 +0000 2026",
+          "lang": "de",
+          "metrics": {
+            "like": 509,
+            "retweet": 70,
+            "reply": 5,
+            "quote": 8,
+            "view": 29126
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "_yoojoonseok",
+            "text": "Stellar Blade merch is also at AGF!\n#AGF2026 #StellarBlade https://t.co/z47z0Uvxu0",
+            "url": "https://x.com/_yoojoonseok/status/2128684133669118043"
+          },
+          "text_zh": "RT @_yoojoonseok: AGF上也有《剑星》周边！\n#AGF2026 #StellarBlade https://t.co/z47z0Uvxu0"
+        },
+        {
+          "id": "2128767425986580573",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2128767425986580573",
+          "text": "RT @StellarBlade: 이번 주말 @AGF_Korea  에 방문하시는 분들은 지니뮤직 부스에서 《스텔라 블레이드 OST 앨범》을 가장 먼저 만나보실 수 있습니다! 🎶✨\n현장에 함께하지 못하셔도 걱정 마세요. 12월 8일부터 글로벌 예약 판매…",
+          "created_at": "Fri Dec 04 08:24:39 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 1589,
+            "retweet": 174,
+            "reply": 26,
+            "quote": 8,
+            "view": 49047
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "이번 주말 @AGF_Korea  에 방문하시는 분들은 지니뮤직 부스에서 《스텔라 블레이드 OST 앨범》을 가장 먼저 만나보실 수 있습니다! 🎶✨\n현장에 함께하지 못하셔도 걱정 마세요. 12월 8일부터 글로벌 예약 판매가 시작됩니다!\n\nFor people attending #AGF_KOREA_2026 this weekend, you can pickup the 《Stellar Blade OST Album》 early at the Genie Music booth! \nDon’t worry if you can’t make it though, global pre-orders will be available from December 8th!",
+            "url": "https://x.com/StellarBlade/status/2128428905761829186"
+          },
+          "text_zh": "RT @StellarBlade: 本周末前往 @AGF_Korea 的朋友们，可以在Genie Music展台最先见到《剑星 OST专辑》！🎶✨\n无法到现场的朋友也不用担心。12月8日起全球预售…"
+        }
+      ],
+      "topic": "该账号今日在关注《NIKKE》四周年采访、AGF 2026现场及《剑星》OST预售等游戏动漫资讯。"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 2,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2128684133669118043",
+          "kind": "post",
+          "url": "https://x.com/_yoojoonseok/status/2128684133669118043",
+          "text": "Stellar Blade merch is also at AGF!\n#AGF2026 #StellarBlade https://t.co/z47z0Uvxu0",
+          "created_at": "Fri Dec 04 02:53:41 +0000 2026",
+          "lang": "de",
+          "metrics": {
+            "like": 509,
+            "retweet": 70,
+            "reply": 5,
+            "quote": 8,
+            "view": 29126
+          },
+          "author_handle": "_yoojoonseok",
+          "text_zh": "《剑星》周边也在AGF展出！\n#AGF2026 #StellarBlade https://t.co/z47z0Uvxu0"
+        },
+        {
+          "id": "2128661567416029422",
+          "kind": "post",
+          "url": "https://x.com/_yoojoonseok/status/2128661567416029422",
+          "text": "AGF has started, so many Commanders have already visited the NIKKE booth, please stop by whenever you have some time! Plenty of amazing merch is waiting for you🤩\n#AGF2026 #NIKKE https://t.co/3Pn9BZZYvR",
+          "created_at": "Fri Dec 04 01:24:00 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 165,
+            "retweet": 23,
+            "reply": 1,
+            "quote": 3,
+            "view": 7642
+          },
+          "author_handle": "_yoojoonseok",
+          "text_zh": "AGF已经开始了，很多指挥官已经参观了NIKKE展台，有空的话请随时过来！大量精美周边等着你🤩\n#AGF2026 #NIKKE https://t.co/3Pn9BZZYvR"
+        }
+      ],
+      "topic": "该账号今日在关注AGF2026展会上《剑星》和《NIKKE》的周边展出与展台情况。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "NIKKE",
+        "剑星",
+        "AGF展会",
+        "周边手办",
+        "联动活动"
+      ],
+      "_yoojoonseok": [
+        "剑星",
+        "NIKKE",
+        "AGF展会",
+        "官方周边",
+        "Q版手办"
+      ]
+    },
+    "common": [
+      "剑星",
+      "NIKKE",
+      "AGF展会",
+      "周边手办"
+    ]
+  }
+}
