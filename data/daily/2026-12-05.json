@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-06T11:06:59.845658+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 1,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 2
+      },
+      "items": [
+        {
+          "id": "2129230432483062154",
+          "kind": "reply",
+          "url": "https://x.com/_yoojoonseok/status/2129230432483062154",
+          "text": "@ravindavin74 @ShiftUpWorld We're the ones who are truly grateful for your support 🙏",
+          "created_at": "Sat Dec 05 15:04:28 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 2,
+            "retweet": 0,
+            "reply": 0,
+            "quote": 0,
+            "view": 37
+          },
+          "author_handle": "_yoojoonseok",
+          "text_zh": "@ravindavin74 @ShiftUpWorld 我们才是真正感谢你们支持的人 🙏"
+        },
+        {
+          "id": "2129178656413192584",
+          "kind": "reply",
+          "url": "https://x.com/_yoojoonseok/status/2129178656413192584",
+          "text": "@minakonha @ellivahpla @SHIFTUP_Corp @NIKKE_en @jamm3rd @kkuem @hsyoo___ @Dadedd @cosmograph0 私も楽しみです",
+          "created_at": "Sat Dec 05 11:38:44 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 2,
+            "retweet": 0,
+            "reply": 0,
+            "quote": 0,
+            "view": 50
+          },
+          "author_handle": "_yoojoonseok",
+          "text_zh": "@minakonha @ellivahpla @SHIFTUP_Corp @NIKKE_en @jamm3rd @kkuem @hsyoo___ @Dadedd @cosmograph0 我也很期待"
+        },
+        {
+          "id": "2129152169513508985",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2129152169513508985",
+          "text": "RT @NIKKE_kr: ✈️ AGF 2026 현장 스페셜 밴드 미니 콘서트 공연 영상 공개 ✨\n\nAGF 2026 현장 분위기를 뜨겁게 달군 스페셜 라이브 밴드 공연!\n\n감동과 전율의 무대를 느끼실 수 있는\n공연 영상을 공개해 드립니다!\n\n지휘관님의…",
+          "created_at": "Sat Dec 05 09:53:29 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 597,
+            "retweet": 114,
+            "reply": 5,
+            "quote": 6,
+            "view": 19549
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "NIKKE_kr",
+            "text": "✈️ AGF 2026 현장 스페셜 밴드 미니 콘서트 공연 영상 공개 ✨\n\nAGF 2026 현장 분위기를 뜨겁게 달군 스페셜 라이브 밴드 공연!\n\n감동과 전율의 무대를 느끼실 수 있는\n공연 영상을 공개해 드립니다!\n\n지휘관님의 가슴을 두근거리게 했던\n<승리의 여신: 니케>의 명곡들을 영상으로 즐겨 보세요!\n\n👉 자세히 보기\nhttps://t.co/5QbNhZKgLB\n\n​✅ AGF 2026 행사 기간\n- 12/4(금) ~ 12/6(일) 9:30 ~ 18:00\n\n​👉 <승리의 여신: 니케> AGF 2026 행사 안내 공지사항 바로가기\nhttps://t.co/ux4QGzNjjF\n\n* 인앱 구매(확률형 아이템 포함)\n\n#니케 #NIKKE\n#니케AGF2026 #니케AGF #AGF_KOREA_2026",
+            "url": "https://x.com/NIKKE_kr/status/2129146493231862200"
+          },
+          "text_zh": "RT @NIKKE_kr: ✈️ AGF 2026 现场特别乐队迷你演唱会表演视频公开 ✨\n\n点燃 AGF 2026 现场气氛的特别现场乐队表演！\n\n为您公开能感受到感动与震撼的舞台\n表演视频！\n\n指挥官您的…"
+        },
+        {
+          "id": "2129044184195809596",
+          "kind": "post",
+          "url": "https://x.com/_yoojoonseok/status/2129044184195809596",
+          "text": "AGF Day 2. Due to the massive gathering of Commanders, the stamp rally line is temporarily paused for venue safety. Is this what the Third Surface Reclamation feels like?\n#AGF2026 #NIKKE https://t.co/TCbaP81vbe",
+          "created_at": "Sat Dec 05 02:44:23 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 126,
+            "retweet": 18,
+            "reply": 1,
+            "quote": 8,
+            "view": 12475
+          },
+          "author_handle": "_yoojoonseok",
+          "text_zh": "AGF 第二天。由于指挥官们大量聚集，出于会场安全考虑，集章活动排队暂时中止。这就是第三次地表夺回的感觉吗？\n#AGF2026 #NIKKE https://t.co/TCbaP81vbe"
+        }
+      ],
+      "topic": "该账号在分享AGF 2026《NIKKE》线下活动盛况，并回应粉丝互动。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ]
+}

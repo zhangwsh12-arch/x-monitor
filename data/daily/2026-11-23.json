@@ -1,6 +1,6 @@
 {
   "date": "2026-11-23",
-  "generated_at": "2026-12-05T11:29:47.839522+08:00",
+  "generated_at": "2026-12-06T11:06:59.845658+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -20,11 +20,11 @@
           "created_at": "Mon Nov 23 05:59:45 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 16739,
-            "retweet": 3367,
+            "like": 16738,
+            "retweet": 3365,
             "reply": 69,
-            "quote": 469,
-            "view": 661792
+            "quote": 470,
+            "view": 663126
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -49,11 +49,11 @@
           },
           "text_zh": "转发 @Hobbysakura 的帖子：原作者首次公开《剑星》Q 版手办系列全部 8 名角色的彩色样品。",
           "metrics": {
-            "like": 1812,
+            "like": 1813,
             "retweet": 320,
             "reply": 15,
-            "quote": 49,
-            "view": 93072
+            "quote": 50,
+            "view": 93596
           },
           "archive_source": "test_state_backup"
         }
@@ -85,11 +85,11 @@
           },
           "text_zh": "转发 @Hobbysakura 的帖子：原作者首次公开《剑星》Q 版手办系列全部 8 名角色的彩色样品。",
           "metrics": {
-            "like": 1812,
+            "like": 1813,
             "retweet": 320,
             "reply": 15,
-            "quote": 49,
-            "view": 93072
+            "quote": 50,
+            "view": 93596
           },
           "archive_source": "test_state_backup"
         }

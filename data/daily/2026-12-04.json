@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-05T11:29:47.839522+08:00",
+  "generated_at": "2026-12-06T11:06:59.845658+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,11 +21,11 @@
           "created_at": "Fri Dec 04 11:15:29 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 703,
-            "retweet": 73,
-            "reply": 21,
-            "quote": 5,
-            "view": 16131
+            "like": 761,
+            "retweet": 76,
+            "reply": 22,
+            "quote": 6,
+            "view": 17775
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -43,11 +43,11 @@
           "created_at": "Fri Dec 04 11:14:13 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 135,
+            "like": 140,
             "retweet": 11,
             "reply": 0,
             "quote": 0,
-            "view": 4348
+            "view": 4773
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -65,11 +65,11 @@
           "created_at": "Fri Dec 04 11:13:53 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 291,
-            "retweet": 56,
+            "like": 335,
+            "retweet": 61,
             "reply": 3,
-            "quote": 6,
-            "view": 17195
+            "quote": 7,
+            "view": 21845
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -87,11 +87,11 @@
           "created_at": "Fri Dec 04 08:52:10 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 96,
-            "retweet": 29,
+            "like": 113,
+            "retweet": 32,
             "reply": 1,
             "quote": 2,
-            "view": 6950
+            "view": 7753
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -109,11 +109,11 @@
           "created_at": "Fri Dec 04 08:51:26 +0000 2026",
           "lang": "lt",
           "metrics": {
-            "like": 302,
-            "retweet": 34,
+            "like": 404,
+            "retweet": 47,
             "reply": 1,
             "quote": 0,
-            "view": 5923
+            "view": 7627
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -131,11 +131,11 @@
           "created_at": "Fri Dec 04 08:49:03 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 1355,
-            "retweet": 211,
+            "like": 1414,
+            "retweet": 222,
             "reply": 7,
             "quote": 3,
-            "view": 28283
+            "view": 30149
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -153,11 +153,11 @@
           "created_at": "Fri Dec 04 08:25:03 +0000 2026",
           "lang": "da",
           "metrics": {
-            "like": 274,
+            "like": 294,
             "retweet": 14,
             "reply": 1,
             "quote": 0,
-            "view": 8056
+            "view": 8847
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -175,11 +175,11 @@
           "created_at": "Fri Dec 04 08:24:48 +0000 2026",
           "lang": "de",
           "metrics": {
-            "like": 509,
-            "retweet": 70,
+            "like": 527,
+            "retweet": 73,
             "reply": 5,
             "quote": 8,
-            "view": 29126
+            "view": 31724
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -197,11 +197,11 @@
           "created_at": "Fri Dec 04 08:24:39 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 1589,
+            "like": 1608,
             "retweet": 174,
-            "reply": 26,
+            "reply": 28,
             "quote": 8,
-            "view": 49047
+            "view": 51302
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -212,7 +212,7 @@
           "text_zh": "RT @StellarBlade: 本周末前往 @AGF_Korea 的朋友们，可以在Genie Music展台最先见到《剑星 OST专辑》！🎶✨\n无法到现场的朋友也不用担心。12月8日起全球预售…"
         }
       ],
-      "topic": "该账号今日在关注《NIKKE》四周年采访、AGF 2026现场及《剑星》OST预售等游戏动漫资讯。"
+      "topic": "该账号今日在关注《NIKKE》四周年采访、AGF 2026现场及《剑星》OST与周边动态。"
     },
     {
       "handle": "_yoojoonseok",
@@ -232,11 +232,11 @@
           "created_at": "Fri Dec 04 02:53:41 +0000 2026",
           "lang": "de",
           "metrics": {
-            "like": 509,
-            "retweet": 70,
+            "like": 527,
+            "retweet": 73,
             "reply": 5,
             "quote": 8,
-            "view": 29126
+            "view": 31724
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "《剑星》周边也在AGF展出！\n#AGF2026 #StellarBlade https://t.co/z47z0Uvxu0"
@@ -249,17 +249,17 @@
           "created_at": "Fri Dec 04 01:24:00 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 165,
+            "like": 168,
             "retweet": 23,
             "reply": 1,
             "quote": 3,
-            "view": 7642
+            "view": 8506
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "AGF已经开始了，很多指挥官已经参观了NIKKE展台，有空的话请随时过来！大量精美周边等着你🤩\n#AGF2026 #NIKKE https://t.co/3Pn9BZZYvR"
         }
       ],
-      "topic": "该账号今日在关注AGF2026展会上《剑星》和《NIKKE》的周边展出与展台情况。"
+      "topic": "该账号今日在关注AGF2026展会上《剑星》和《NIKKE》的周边展出。"
     },
     {
       "handle": "hsyoo___",
