@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-07T11:13:11.112779+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 1,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2129416239428886941",
+          "kind": "post",
+          "url": "https://x.com/_yoojoonseok/status/2129416239428886941",
+          "text": "AGF Day 3, and Doro is still on duty today!\n#AGF2026 #NIKKE #DORO https://t.co/queNFK7FhF",
+          "created_at": "Sun Dec 06 03:22:48 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 73,
+            "retweet": 6,
+            "reply": 0,
+            "quote": 0,
+            "view": 1189
+          },
+          "author_handle": "_yoojoonseok",
+          "text_zh": "AGF 第三天，Doro 今天依然在岗！\n#AGF2026 #NIKKE #DORO https://t.co/queNFK7FhF"
+        },
+        {
+          "id": "2129267422448497139",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2129267422448497139",
+          "text": "RT @mayangi12: 3개월전에 그린 스텔라블레이드 펜아트입니다.추천 댓글이잇어서 올려봄니다. 많이 러프합니다 😅\n#StellarBlade #EVE #Raven #StellarBladefanart https://t.co/fq475pzBZu",
+          "created_at": "Sat Dec 05 17:31:28 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 1135,
+            "retweet": 117,
+            "reply": 7,
+            "quote": 1,
+            "view": 10750
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "mayangi12",
+            "text": "3개월전에 그린 스텔라블레이드 펜아트입니다.추천 댓글이잇어서 올려봄니다. 많이 러프합니다 😅\n#StellarBlade #EVE #Raven #StellarBladefanart https://t.co/fq475pzBZu",
+            "url": "https://x.com/mayangi12/status/2129070000376045700"
+          },
+          "text_zh": "RT @mayangi12：这是三个月前画的《剑星》同人图。因为有人推荐留言，所以发出来看看。画得很粗糙😅\n#StellarBlade #EVE #Raven #StellarBladefanart https://t.co/fq475pzBZu"
+        }
+      ],
+      "topic": "该账号今日关注AGF展会NIKKE的Doro出展及《剑星》同人图分享。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "NIKKE",
+        "剑星",
+        "AGF展会",
+        "游戏周边",
+        "角色同人"
+      ],
+      "_yoojoonseok": [
+        "NIKKE",
+        "剑星",
+        "AGF展会",
+        "游戏周边",
+        "Doro"
+      ]
+    },
+    "common": [
+      "NIKKE",
+      "剑星",
+      "AGF展会",
+      "游戏周边"
+    ]
+  }
+}
