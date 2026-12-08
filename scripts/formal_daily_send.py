@@ -1,4 +1,4 @@
-"""正式日报投递执行器（第二阶段：仅手动触发，尚未挂自动）。
+"""正式日报投递执行器（第三版：daily 归档成功后自动触发，保留手动排障模式）。
 
 子命令：
   init     创建状态锚点 data/formal_daily_delivery.json（禁用日期锁定，只能建一次）
@@ -223,6 +223,9 @@ def cmd_deliver(now: datetime | None = None) -> None:
         return
     if record["status"] == "sent":
         print("本期已全部发送，跳过（防重发）。")
+        return
+    if record["status"] == "empty":
+        print("本期无动态或已标记跳过，按设计不发送任何群消息。")
         return
     if record["status"] != "reserved":
         raise SystemExit(
