@@ -156,3 +156,17 @@ jobs:
         run: |
           cd scripts
           python push.py --check-completed-archive >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Formal daily send - automatic, after archive check
+        if: steps.mode.outputs.mode == 'daily' && success()
+        env:
+          RUN_TOKEN: ${{ github.run_id }}:${{ github.run_attempt }}
+          WECHAT_WEBHOOK_URL: ${{ secrets.WECHAT_WEBHOOK_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_API_BASE: ${{ secrets.LLM_API_BASE }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          PAGES_BASE_URL: "https://zhangwsh12-arch.github.io/x-monitor"
+        run: |
+          cd scripts
+          python formal_daily_send.py reserve
+          python formal_daily_send.py deliver
