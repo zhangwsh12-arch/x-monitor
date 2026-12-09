@@ -43,7 +43,7 @@
     },
     "2026-12-08": {
       "date": "2026-12-08",
-      "status": "reserved",
+      "status": "sending",
       "updates": 2,
       "run_token": "48244651282:1",
       "archive_sha256": "6ed7a541a316918bd9073ea23cc7973609753b338d3346d9d0568e549896d71f",
@@ -51,10 +51,10 @@
         {
           "text": "X 账号动态日报 · 2026-12-08\n覆盖 2026-12-08 00:00—24:00 · 北京时间\n\n本期概览\n- 金亨泰：原创 0 / 转发 0 / 引用 0 / 回复 0\n- Jason：原创 0 / 转发 2 / 引用 0 / 回复 0\n- Yoo：原创 0 / 转发 0 / 引用 0 / 回复 0\n\n主要内容\n\n金亨泰\n- 当日无更新\n──────────\n\nJason\nNIKKE\n- 1. 转发 @LIVET_KR 的帖子，原帖提到：NIKKE管弦音乐会「Echoes of Eternity」韩国场公布详情，演出于2027年3月20日至21日举行，门票12月15日20时开售。\n《剑星》\n- 1. 转发 @StellarBlade 的帖子，原帖提到：《剑星》原声带专辑现已正式开启预购。\n──────────\n\nYoo\n- 当日无更新\n\n看板首页：https://zhangwsh12-arch.github.io/x-monitor",
           "sha256": "6daca16b3c2434a20c7a60c9e52e9656734949a922fcd0dc1fa625d685d477e7",
-          "status": "reserved"
+          "status": "sending"
         }
       ]
     }
   },
-  "checksum": "5dacdc567f593ed5037ff270120e8517563d882e715557d86f659fcb6de82e9a"
+  "checksum": "c46d4589f3b3c1599915271d08e6c5b9ccd43743c36839eab247f3d786e88fcb"
 }
