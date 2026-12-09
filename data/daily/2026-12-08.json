@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-09T14:33:30.998889+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 2,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2130273912558911990",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2130273912558911990",
+          "text": "RT @StellarBlade: Pre-orders are now officially open for the Stellar Blade OST Album! 💫\n\nVisit the link below for a full list of retailers👇…",
+          "created_at": "Tue Dec 08 12:10:53 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 2620,
+            "retweet": 293,
+            "reply": 57,
+            "quote": 35,
+            "view": 102054
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "Pre-orders are now officially open for the Stellar Blade OST Album! 💫\n\nVisit the link below for a full list of retailers👇\nhttps://t.co/nPsZTBdIFf https://t.co/nL6S8uVOpD",
+            "url": "https://x.com/StellarBlade/status/2130246913002029285"
+          },
+          "text_zh": "转发 @StellarBlade：《剑星》原声带专辑现已正式开启预购！💫\n\n请访问下方链接查看完整零售商列表👇…"
+        },
+        {
+          "id": "2130233451160986069",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2130233451160986069",
+          "text": "RT @LIVET_KR: 📢 승리의 여신: 니케 오케스트라 콘서트\n티켓 예매 안내\n\nNIKKE 오케스트라 콘서트\nNIKKE ORCHESTRAL CONCERT 「Echoes of Eternity」\n한국 공연의 상세 정보가 공개되었습니다!\n\n✔️ 공연…",
+          "created_at": "Tue Dec 08 09:30:07 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 243,
+            "retweet": 78,
+            "reply": 1,
+            "quote": 24,
+            "view": 47119
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "LIVET_KR",
+            "text": "📢 승리의 여신: 니케 오케스트라 콘서트\n티켓 예매 안내\n\nNIKKE 오케스트라 콘서트\nNIKKE ORCHESTRAL CONCERT 「Echoes of Eternity」\n한국 공연의 상세 정보가 공개되었습니다!\n\n✔️ 공연 일정\n- 2027년 3월 20일(토) ~ 2027년 3월 21일(일)\n\n✔️ 티켓 예매 일정\n- 12월 15일(화) 20:00\n\n※ 상세 안내 및 최신 정보는 공식 웹사이트 및 예매 페이지를 통해 확인하실 수 있습니다.\n\n🎻\n- 공식 웹사이트: https://t.co/vDVS9iTISE\n- 예매 페이지\n🔗국내: https://t.co/RP5pqz2pEb \n🔗Global: https://t.co/guwuhwjwqG\n\n*인앱 구매(확률형 아이템 포함)\n\n#니케 #NIKKE\n#니케오케콘2027 #NIKKEconcert2027",
+            "url": "https://x.com/LIVET_KR/status/2130225886675034452"
+          },
+          "text_zh": "转发 @LIVET_KR：📢 胜利女神：妮姬管弦音乐会\n门票预订指南\n\nNIKKE管弦音乐会\nNIKKE ORCHESTRAL CONCERT「Echoes of Eternity」\n韩国演出的详细信息已公开！\n\n✔️ 演出…"
+        }
+      ],
+      "topic": "该账号今日关注《剑星》原声带预购和《妮姬》管弦音乐会门票信息。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "NIKKE",
+        "剑星",
+        "AGF展会",
+        "游戏周边",
+        "角色同人"
+      ],
+      "_yoojoonseok": [
+        "NIKKE",
+        "剑星",
+        "AGF展会",
+        "官方周边",
+        "音乐会"
+      ]
+    },
+    "common": [
+      "NIKKE",
+      "剑星",
+      "AGF展会",
+      "游戏周边"
+    ]
+  }
+}

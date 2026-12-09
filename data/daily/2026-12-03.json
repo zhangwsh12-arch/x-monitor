@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-08T20:36:27.624445+08:00",
+  "generated_at": "2026-12-09T14:33:30.998889+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -37,7 +37,7 @@
             "retweet": 21,
             "reply": 1,
             "quote": 0,
-            "view": 43221
+            "view": 43258
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -55,11 +55,11 @@
           "created_at": "Thu Dec 03 04:57:44 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 705,
+            "like": 704,
             "retweet": 176,
             "reply": 13,
             "quote": 53,
-            "view": 54877
+            "view": 55025
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -70,7 +70,7 @@
           "text_zh": "RT @HIPSTAKU: [SHIFT UP x HIPSTAKU]\nAGF 2026 | GNFTOYZ &amp; 棉花尾巴\n\nHIPSTAKU 与 SHIFT UP 合作，\n将在‘GNFTOYZ &amp; 棉花尾巴展位’推出\n《胜利女神：妮姬》与《剑星》\n官方授权周边……"
         }
       ],
-      "topic": "该账号今日在转发《胜利女神：妮姬》和《剑星》官方授权周边新品及展会信息。"
+      "topic": "该账号关注《胜利女神：妮姬》与《剑星》官方授权周边新品及展会动态。"
     },
     {
       "handle": "hsyoo___",

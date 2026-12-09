@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-08T20:36:27.624445+08:00",
+  "generated_at": "2026-12-09T14:33:30.998889+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -37,7 +37,7 @@
             "retweet": 0,
             "reply": 0,
             "quote": 0,
-            "view": 50
+            "view": 51
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "@ravindavin74 @ShiftUpWorld 我们才是真正感谢你们支持的人 🙏"
@@ -54,7 +54,7 @@
             "retweet": 0,
             "reply": 0,
             "quote": 0,
-            "view": 62
+            "view": 64
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "@minakonha @ellivahpla @SHIFTUP_Corp @NIKKE_en @jamm3rd @kkuem @hsyoo___ @Dadedd @cosmograph0 我也很期待"
@@ -67,11 +67,11 @@
           "created_at": "Sat Dec 05 09:53:29 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 728,
+            "like": 729,
             "retweet": 135,
             "reply": 4,
             "quote": 6,
-            "view": 26057
+            "view": 26376
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -93,7 +93,7 @@
             "retweet": 19,
             "reply": 1,
             "quote": 9,
-            "view": 15012
+            "view": 15067
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "AGF 第二天。由于指挥官们大量聚集，出于会场安全考虑，集章活动排队暂时中止。这就是第三次地表夺回的感觉吗？\n#AGF2026 #NIKKE https://t.co/TCbaP81vbe"

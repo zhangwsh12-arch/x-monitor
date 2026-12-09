@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-08T20:36:27.624445+08:00",
+  "generated_at": "2026-12-09T14:33:30.998889+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -25,7 +25,7 @@
             "retweet": 75,
             "reply": 22,
             "quote": 6,
-            "view": 18459
+            "view": 18519
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -43,11 +43,11 @@
           "created_at": "Fri Dec 04 11:14:13 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 143,
+            "like": 142,
             "retweet": 12,
             "reply": 0,
             "quote": 0,
-            "view": 5241
+            "view": 5283
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -65,11 +65,11 @@
           "created_at": "Fri Dec 04 11:13:53 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 352,
+            "like": 353,
             "retweet": 66,
             "reply": 4,
             "quote": 9,
-            "view": 26151
+            "view": 26456
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -91,7 +91,7 @@
             "retweet": 34,
             "reply": 1,
             "quote": 2,
-            "view": 8067
+            "view": 8088
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -113,7 +113,7 @@
             "retweet": 49,
             "reply": 1,
             "quote": 0,
-            "view": 7870
+            "view": 7903
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -131,11 +131,11 @@
           "created_at": "Fri Dec 04 08:49:03 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 1421,
+            "like": 1420,
             "retweet": 222,
             "reply": 7,
             "quote": 3,
-            "view": 30778
+            "view": 30856
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -157,7 +157,7 @@
             "retweet": 14,
             "reply": 1,
             "quote": 0,
-            "view": 9081
+            "view": 9103
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -175,11 +175,11 @@
           "created_at": "Fri Dec 04 08:24:48 +0000 2026",
           "lang": "de",
           "metrics": {
-            "like": 532,
+            "like": 531,
             "retweet": 74,
             "reply": 5,
             "quote": 8,
-            "view": 33077
+            "view": 33387
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -197,11 +197,11 @@
           "created_at": "Fri Dec 04 08:24:39 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 1629,
-            "retweet": 179,
+            "like": 1633,
+            "retweet": 180,
             "reply": 34,
             "quote": 8,
-            "view": 55433
+            "view": 56784
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -212,7 +212,7 @@
           "text_zh": "RT @StellarBlade: 本周末前往 @AGF_Korea 的朋友们，可以在Genie Music展台最先见到《剑星 OST专辑》！🎶✨\n无法到现场的朋友也不用担心。12月8日起全球预售…"
         }
       ],
-      "topic": "该账号今日关注《剑星》与《NIKKE》在AGF 2026的现场活动及周边资讯。"
+      "topic": "该账号今日关注《NIKKE》四周年采访及AGF 2026现场、《剑星》OST与圣诞版本等游戏资讯。"
     },
     {
       "handle": "_yoojoonseok",
@@ -232,11 +232,11 @@
           "created_at": "Fri Dec 04 02:53:41 +0000 2026",
           "lang": "de",
           "metrics": {
-            "like": 532,
+            "like": 531,
             "retweet": 74,
             "reply": 5,
             "quote": 8,
-            "view": 33077
+            "view": 33388
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "《剑星》周边也在AGF展出！\n#AGF2026 #StellarBlade https://t.co/z47z0Uvxu0"
@@ -253,13 +253,13 @@
             "retweet": 23,
             "reply": 1,
             "quote": 3,
-            "view": 8887
+            "view": 8920
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "AGF已经开始了，很多指挥官已经参观了NIKKE展台，有空的话请随时过来！大量精美周边等着你🤩\n#AGF2026 #NIKKE https://t.co/3Pn9BZZYvR"
         }
       ],
-      "topic": "该账号今日在关注AGF2026展会上《剑星》和《NIKKE》的周边展出情况。"
+      "topic": "该账号今日在关注AGF2026展会上《剑星》和《NIKKE》的周边展出。"
     },
     {
       "handle": "hsyoo___",
