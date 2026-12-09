@@ -71,6 +71,9 @@ def push(content: str, webhook: str | None = None) -> bool:
 
 DAILY_KINDS = ("post", "retweet", "quote", "reply")
 DAILY_LABELS = {"post": "原创", "retweet": "转发", "quote": "引用", "reply": "回复"}
+# 与 build_weekly_markdown 的周报视觉口径一致：只使用周报里已验证能正常渲染的图标，
+# 序号用带圈数字；超过 ⑩ 时退回普通数字，避免引入未验证字符。
+DAILY_MARKERS = "①②③④⑤⑥⑦⑧⑨⑩"
 
 
 def _beijing_now(now: datetime | None) -> datetime:
@@ -253,17 +256,27 @@ def build_daily_markdown(daily: dict, now: datetime | None = None,
             raise ValueError("日报快照计数与实际动态不符")
     if not seen:
         return ""
-    lines = [f"X 账号动态日报 · {key}", f"覆盖 {key} 00:00—24:00 · 北京时间", "", "本期概览"]
+    # 呈现层对齐 build_weekly_markdown：一级标题 + 引用块 + 二级标题 + 加粗 + 带圈序号 + 链接。
+    # 只改排版标记，不改任何数据口径、分组、计数、概述内容或校验逻辑。
+    # 话题名保持纯文本（不加 **），以兼容 test_tweet_ids.py 中「话题名后紧跟换行」的既有断言。
+    lines = [
+        f"# 📈 X 账号动态日报 · {key}",
+        f"> 覆盖 {key} 00:00—24:00 · 北京时间",
+        "",
+        "## 📊 本期概览",
+    ]
     for account in configured:
         handle = account["handle"]
         rows = actual[handle].get("items", [])
         counts = " / ".join(f"{DAILY_LABELS[k]} {sum(item['kind'] == k for item in rows)}" for k in DAILY_KINDS)
-        lines.append(f"- {account.get('name') or actual[handle].get('name') or handle}：{counts}")
-    lines.extend(["", "主要内容"])
+        name = account.get("name") or actual[handle].get("name") or handle
+        lines.append(f"- **{name}**：{counts}")
+    lines.extend(["", "## 📌 主要内容"])
     for index, account in enumerate(configured):
         handle = account["handle"]
         rows = actual[handle].get("items", [])
-        lines.extend(["", account.get("name") or actual[handle].get("name") or handle])
+        name = account.get("name") or actual[handle].get("name") or handle
+        lines.extend(["", f"**{name}**"])
         if not rows:
             lines.append("- 当日无更新")
         else:
@@ -273,10 +286,11 @@ def build_daily_markdown(daily: dict, now: datetime | None = None,
             for topic, posts in grouped.items():
                 lines.append(topic)
                 for number, item in enumerate(posts, 1):
-                    lines.append(f"- {number}. {_description(item, translate=translate, prefer_llm=prefer_llm)}。")
+                    marker = DAILY_MARKERS[number - 1] if number <= len(DAILY_MARKERS) else f"{number}."
+                    lines.append(f"- {marker} {_description(item, translate=translate, prefer_llm=prefer_llm)}。")
         if index < len(configured) - 1:
             lines.append("──────────")
-    lines.extend(["", f"看板首页：{_pages_base()}"])
+    lines.extend(["", f"> 🏠 看板首页：[x-monitor↗]({_pages_base()}/)"])
     return "\n".join(lines)
 
 
@@ -610,7 +624,7 @@ if __name__ == "__main__":
         status = check_completed_archive(target)
         print(f"### 正式日报归档只读校验 · {target}\n")
         result = "归档合格，有动态" if status["status"] == "ready" else "归档合格，无动态"
-        print(f"{result}；管理层动态：{status['updates']} 条。仅校验归档，自动群日报未启用、未发送消息。")
+        print(f"{result}；管理层动态：{status['updates']} 条。本步骤仅校验归档，不发送消息；投递由后续步骤处理。")
     else:
         result = preview_formal_daily(args.preview_date, use_llm=args.preview_llm)
         print(result or f"{args.preview_date} 三位管理层均无更新；不发送日报。")
