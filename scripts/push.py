@@ -128,7 +128,8 @@ def _topic(item: dict) -> str:
     if stellar and not nikke:
         return "《剑星》"
     if nikke and not stellar:
-        return "NIKKE"
+        # 日报分类行与《剑星》统一书名号；周报 analysis 与译文正文仍按术语规范写 NIKKE。
+        return "《NIKKE》"
     event = re.search(r"(?i)\bG-STAR\s*(20\d{2})\b", evidence)
     if event:
         return f"G-STAR {event.group(1)}"
@@ -258,7 +259,7 @@ def build_daily_markdown(daily: dict, now: datetime | None = None,
         return ""
     # 呈现层对齐 build_weekly_markdown：一级标题 + 引用块 + 二级标题 + 加粗 + 带圈序号 + 链接。
     # 只改排版标记，不改任何数据口径、分组、计数、概述内容或校验逻辑。
-    # 话题名保持纯文本（不加 **），以兼容 test_tweet_ids.py 中「话题名后紧跟换行」的既有断言。
+    # 话题名（《剑星》/《NIKKE》/活动等）加粗为独立分类小标题，与周报 analysis 的分类行一致。
     lines = [
         f"# 📈 X 账号动态日报 · {key}",
         f"> 覆盖 {key} 00:00—24:00 · 北京时间",
@@ -284,7 +285,7 @@ def build_daily_markdown(daily: dict, now: datetime | None = None,
             for item in sorted(rows, key=lambda row: (parse_created_at(row["created_at"]), str(row["id"]))):
                 grouped.setdefault(_topic(item), []).append(item)
             for topic, posts in grouped.items():
-                lines.append(topic)
+                lines.append(f"**{topic}**")
                 for number, item in enumerate(posts, 1):
                     marker = DAILY_MARKERS[number - 1] if number <= len(DAILY_MARKERS) else f"{number}."
                     lines.append(f"- {marker} {_description(item, translate=translate, prefer_llm=prefer_llm)}。")
