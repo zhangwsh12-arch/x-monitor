@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-09T14:33:30.998889+08:00",
+  "generated_at": "2026-12-10T18:16:09.983118+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -33,11 +33,11 @@
           "created_at": "Tue Dec 08 12:10:53 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 2620,
-            "retweet": 293,
-            "reply": 57,
-            "quote": 35,
-            "view": 102054
+            "like": 3000,
+            "retweet": 329,
+            "reply": 61,
+            "quote": 40,
+            "view": 133569
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -55,11 +55,11 @@
           "created_at": "Tue Dec 08 09:30:07 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 243,
+            "like": 250,
             "retweet": 78,
             "reply": 1,
             "quote": 24,
-            "view": 47119
+            "view": 48650
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -70,7 +70,7 @@
           "text_zh": "转发 @LIVET_KR：📢 胜利女神：妮姬管弦音乐会\n门票预订指南\n\nNIKKE管弦音乐会\nNIKKE ORCHESTRAL CONCERT「Echoes of Eternity」\n韩国演出的详细信息已公开！\n\n✔️ 演出…"
         }
       ],
-      "topic": "该账号今日关注《剑星》原声带预购和《妮姬》管弦音乐会门票信息。"
+      "topic": "该账号今日关注《剑星》原声带预购与《妮姬》管弦音乐会门票预订。"
     },
     {
       "handle": "hsyoo___",

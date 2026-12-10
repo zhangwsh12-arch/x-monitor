@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-09T14:33:30.998889+08:00",
+  "generated_at": "2026-12-10T18:16:09.983118+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -37,7 +37,7 @@
             "retweet": 6,
             "reply": 0,
             "quote": 0,
-            "view": 1303
+            "view": 1316
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "AGF 第三天，Doro 今天依然在岗！\n#AGF2026 #NIKKE #DORO https://t.co/queNFK7FhF"
@@ -50,11 +50,11 @@
           "created_at": "Sat Dec 05 17:31:28 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 1140,
+            "like": 1145,
             "retweet": 119,
             "reply": 7,
             "quote": 1,
-            "view": 11151
+            "view": 11350
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -65,7 +65,7 @@
           "text_zh": "RT @mayangi12：这是三个月前画的《剑星》同人图。因为有人推荐留言，所以发出来看看。画得很粗糙😅\n#StellarBlade #EVE #Raven #StellarBladefanart https://t.co/fq475pzBZu"
         }
       ],
-      "topic": "该账号今日在关注AGF展会Doro打卡及《剑星》同人图分享。"
+      "topic": "该账号今日关注AGF展会《NIKKE》Doro出展及《剑星》同人创作。"
     },
     {
       "handle": "hsyoo___",

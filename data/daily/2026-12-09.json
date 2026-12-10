@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-10T18:16:09.983118+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2130335094632239570",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2130335094632239570",
+          "text": "RT @nuninuni22: 咲いているなら、生きていかねば。\n\n勝利の女神:NIKKE ｜ 紅蓮\n#NIKKEcosplay  #NIKKE Photo Mark さん https://t.co/4RlLDyyk0N",
+          "created_at": "Tue Dec 08 16:14:00 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 674,
+            "retweet": 103,
+            "reply": 9,
+            "quote": 8,
+            "view": 16381
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "nuninuni22",
+            "text": "咲いているなら、生きていかねば。\n\n勝利の女神:NIKKE ｜ 紅蓮\n#NIKKEcosplay  #NIKKE Photo Mark さん https://t.co/4RlLDyyk0N",
+            "url": "https://x.com/nuninuni22/status/2130229372242292788"
+          },
+          "text_zh": "RT @nuninuni22: 既然绽放着，就必须活下去。\n\n胜利女神：NIKKE ｜ 红莲\n#NIKKEcosplay  #NIKKE Photo Mark 先生 https://t.co/4RlLDyyk0N"
+        }
+      ],
+      "topic": "该账号今日在转发《胜利女神：NIKKE》红莲角色的cosplay内容。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "NIKKE",
+        "剑星",
+        "AGF展会",
+        "游戏音乐会",
+        "角色周边"
+      ],
+      "_yoojoonseok": [
+        "NIKKE",
+        "剑星",
+        "AGF展会",
+        "游戏音乐会",
+        "周边商品"
+      ]
+    },
+    "common": [
+      "NIKKE",
+      "剑星",
+      "AGF展会",
+      "游戏音乐会"
+    ]
+  }
+}
