@@ -285,11 +285,15 @@ def build_daily_markdown(daily: dict, now: datetime | None = None,
             for item in sorted(rows, key=lambda row: (parse_created_at(row["created_at"]), str(row["id"]))):
                 grouped.setdefault(_topic(item), []).append(item)
             for topic, posts in grouped.items():
+                # 空行闭合上一个列表项：否则 GFM/企业微信 markdown 会把下一个分类行
+                # 当作该列表项的延续（lazy continuation）并缩进，导致分类行左边界不齐。
+                lines.append("")
                 lines.append(f"**{topic}**")
                 for number, item in enumerate(posts, 1):
                     marker = DAILY_MARKERS[number - 1] if number <= len(DAILY_MARKERS) else f"{number}."
                     lines.append(f"- {marker} {_description(item, translate=translate, prefer_llm=prefer_llm)}。")
         if index < len(configured) - 1:
+            lines.append("")
             lines.append("──────────")
     lines.extend(["", f"> 🏠 看板首页：[x-monitor↗]({_pages_base()}/)"])
     return "\n".join(lines)
