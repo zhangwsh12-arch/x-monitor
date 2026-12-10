@@ -2,8 +2,8 @@ name: X Account Monitor
 
 on:
   schedule:
-    # 日报：KST 07:00 = UTC 22:00
-    - cron: "0 22 * * *"
+    # 日报：北京时间次日 03:48 = UTC 19:48；非整点，避开 GitHub Actions 整点排队高峰
+    - cron: "48 19 * * *"
     # 周报：KST 周一 11:00 = UTC 周一 02:00
     - cron: "0 2 * * 1"
   workflow_dispatch:
