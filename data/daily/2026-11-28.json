@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-12-11T17:37:52.713650+08:00",
+  "generated_at": "2026-12-11T17:53:33.682306+08:00",
   "accounts": [
     {
       "handle": "jamm3rd",
@@ -36,7 +36,7 @@
             "retweet": 99,
             "reply": 0,
             "quote": 4,
-            "view": 28414
+            "view": 28415
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
