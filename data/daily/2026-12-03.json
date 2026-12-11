@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-10T18:16:09.983118+08:00",
+  "generated_at": "2026-12-11T17:37:52.713650+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -37,7 +37,7 @@
             "retweet": 21,
             "reply": 1,
             "quote": 0,
-            "view": 43320
+            "view": 43362
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -59,7 +59,7 @@
             "retweet": 176,
             "reply": 13,
             "quote": 53,
-            "view": 55288
+            "view": 55410
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
