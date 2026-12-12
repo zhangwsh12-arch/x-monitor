@@ -1,0 +1,610 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12T18:19:14.310627+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 5,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2131295614499713153",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131295614499713153",
+          "text": "RT @LufonaJP: 光るは本性、消えるは意志。\n\n『LUFONA：リオルと夜の城』は、Steam（Windows PC）、PlayStation 5、Xbox Series X|S、Nintendo Switch 2向けに2027年発売予定。\n\n詳しくは公式サイトをご覧…",
+          "created_at": "Fri Dec 11 07:50:46 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 126,
+            "retweet": 61,
+            "reply": 0,
+            "quote": 8,
+            "view": 16488
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "LufonaJP",
+            "text": "光るは本性、消えるは意志。\n\n『LUFONA：リオルと夜の城』は、Steam（Windows PC）、PlayStation 5、Xbox Series X|S、Nintendo Switch 2向けに2027年発売予定。\n\n詳しくは公式サイトをご覧ください！\nhttps://t.co/KI9VI2YaoH https://t.co/Ygyb8rHq8L",
+            "url": "https://x.com/LufonaJP/status/2131204233567625441"
+          },
+          "text_zh": "RT @LufonaJP: 闪耀是本性，消逝是意志。\n\n《LUFONA：里奥尔与夜之城》预计于2027年在Steam（Windows PC）、PlayStation 5、Xbox Series X|S、Nintendo Switch 2平台发售。\n\n详情请查看官方网站…"
+        },
+        {
+          "id": "2131246473237119138",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131246473237119138",
+          "text": "RT @UNBND_Official: アレッサンドロ・シルベストリがディレクターを務める「Codename: Rain」が @thegameawards にて初公開！\n不気味で幻想的な世界を旅する少女を導こう。\n音が響くたびに周囲が照らされ、闇に隠されたものが姿を現し、未知の…",
+          "created_at": "Fri Dec 11 04:35:30 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 440,
+            "retweet": 148,
+            "reply": 8,
+            "quote": 21,
+            "view": 60712
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "UNBND_Official",
+            "text": "アレッサンドロ・シルベストリがディレクターを務める「Codename: Rain」が @thegameawards にて初公開！\n不気味で幻想的な世界を旅する少女を導こう。\n音が響くたびに周囲が照らされ、闇に隠されたものが姿を現し、未知の世界へと続く道が開かれていく。 https://t.co/yZMHctzJdD",
+            "url": "https://x.com/UNBND_Official/status/2131203946501030307"
+          },
+          "text_zh": "RT @UNBND_Official: 由亚历山德罗·西尔维斯特里担任导演的《Codename: Rain》在@thegameawards上首次公开！\n引导少女踏上诡异而梦幻的世界之旅吧。\n每当声音响起，周围便会被照亮，隐藏在黑暗中的事物将显现身形，未知的…"
+        },
+        {
+          "id": "2131246392656204054",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131246392656204054",
+          "text": "RT @PlayLufona: Glow by Nature. Disappear by Choice.\n\nLUFONA: Lior's Nocturne launches in 2027 on Steam (for Windows PC), PlayStation 5, XB…",
+          "created_at": "Fri Dec 11 04:35:11 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 374,
+            "retweet": 101,
+            "reply": 14,
+            "quote": 20,
+            "view": 97898
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "PlayLufona",
+            "text": "Glow by Nature. Disappear by Choice.\n\nLUFONA: Lior's Nocturne launches in 2027 on Steam (for Windows PC), PlayStation 5, XBOX Series X|S, and Nintendo Switch 2.\n\nLearn more at https://t.co/DSz49MGhFu! https://t.co/n0fc17wOEQ",
+            "url": "https://x.com/PlayLufona/status/2131204132694524224"
+          },
+          "text_zh": "RT @PlayLufona: 闪耀是本性，消逝是意志。\n\n《LUFONA：里奥尔的夜曲》将于2027年在Steam（Windows PC）、PlayStation 5、XB…平台发售"
+        },
+        {
+          "id": "2131246131351027966",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131246131351027966",
+          "text": "RT @UNBND_Official: 三上真司（@shinji_mikami）が生み出す新たな世界。\n「Project Sanguis」の映像を初公開！ https://t.co/bDcpz0DTj7",
+          "created_at": "Fri Dec 11 04:34:09 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 1735,
+            "retweet": 537,
+            "reply": 20,
+            "quote": 52,
+            "view": 151873
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "UNBND_Official",
+            "text": "三上真司（@shinji_mikami）が生み出す新たな世界。\n「Project Sanguis」の映像を初公開！ https://t.co/bDcpz0DTj7",
+            "url": "https://x.com/UNBND_Official/status/2131203308320895006"
+          },
+          "text_zh": "RT @UNBND_Official: 由三上真司（@shinji_mikami）打造的全新世界。\n《Project Sanguis》的影像首次公开！ https://t.co/bDcpz0DTj7"
+        },
+        {
+          "id": "2131246121800585296",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131246121800585296",
+          "text": "RT @SHIFTUP_Corp: @UNBND_Official and @shinji_mikami just announced 3 new projects at @thegameawards !\n\n• LUFONA: Lior's Nocturne\n• Codenam…",
+          "created_at": "Fri Dec 11 04:34:06 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 1457,
+            "retweet": 275,
+            "reply": 32,
+            "quote": 12,
+            "view": 28486
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "SHIFTUP_Corp",
+            "text": "@UNBND_Official and @shinji_mikami just announced 3 new projects at @thegameawards !\n\n• LUFONA: Lior's Nocturne\n• Codename: Rain (Working Title)\n• Project Sanguis (Working Title)\n\nVisit our blog to learn more about each new project! 👇\nhttps://t.co/fP6v83rEG4 https://t.co/u8X4HSXAX5",
+            "url": "https://x.com/SHIFTUP_Corp/status/2131208101428859246"
+          },
+          "text_zh": "RT @SHIFTUP_Corp: @UNBND_Official 与 @shinji_mikami 刚刚在@thegameawards上公布了3个新项目！\n\n• 《LUFONA：里奥尔的夜曲》\n• Codenam…"
+        }
+      ],
+      "topic": "该账号在关注TGA公布的LUFONA、三上真司新作等多款游戏新项目。"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 2,
+        "retweet": 16,
+        "quote": 3,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2131354955730845997",
+          "kind": "post",
+          "url": "https://x.com/_yoojoonseok/status/2131354955730845997",
+          "text": "Jason met Jason, and Lucia\nGlad seeing you again\nCongrats on the win, so well deserved!\n#TheGameAwards",
+          "created_at": "Fri Dec 11 11:46:34 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 63,
+            "retweet": 8,
+            "reply": 2,
+            "quote": 0,
+            "view": 1226
+          },
+          "author_handle": "_yoojoonseok"
+        },
+        {
+          "id": "2131296516891705591",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131296516891705591",
+          "text": "RT @PlayStation_jp: 3Dアクションパズルアドベンチャー『LUFONA: リオルと夜の城』2027年にPS5®で発売予定。\n\nUNBOUND Inc.開発、SHIFT UPパブリッシング。光を操るリオルとなり、永遠の夜に囚われた城から8人の光の子を救い出そう。…",
+          "created_at": "Fri Dec 11 07:54:21 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 330,
+            "retweet": 82,
+            "reply": 4,
+            "quote": 4,
+            "view": 91635
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "PlayStation_jp",
+            "text": "3Dアクションパズルアドベンチャー『LUFONA: リオルと夜の城』2027年にPS5®で発売予定。\n\nUNBOUND Inc.開発、SHIFT UPパブリッシング。光を操るリオルとなり、永遠の夜に囚われた城から8人の光の子を救い出そう。\n\n時計が巡れば、城は元の姿へと巻き戻る。だが、あなたが得た知識だけは失われない。 https://t.co/7TZWobU48V",
+            "url": "https://x.com/PlayStation_jp/status/2131204898536751113"
+          }
+        },
+        {
+          "id": "2131230370641391739",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131230370641391739",
+          "text": "RT @SHIFTUP_Corp: UNBOUND's first title is LUFONA: Lior's Nocturne, a 3D action-puzzle adventure directed by Sosuke Honda!\n\nFollow @PlayLuf…",
+          "created_at": "Fri Dec 11 03:31:31 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 444,
+            "retweet": 63,
+            "reply": 3,
+            "quote": 0,
+            "view": 9807
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "SHIFTUP_Corp",
+            "text": "UNBOUND's first title is LUFONA: Lior's Nocturne, a 3D action-puzzle adventure directed by Sosuke Honda!\n\nFollow @PlayLufona to learn more about the game!",
+            "url": "https://x.com/SHIFTUP_Corp/status/2131220960334512474"
+          }
+        },
+        {
+          "id": "2131221084720726232",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131221084720726232",
+          "text": "RT @gematsu: SHIFT UP and UNBOUND announce puzzle action adventure game LUFONA: Lior's Nocturne for PS5, Xbox Series, Switch 2, and PC http…",
+          "created_at": "Fri Dec 11 02:54:37 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 181,
+            "retweet": 45,
+            "reply": 1,
+            "quote": 3,
+            "view": 8174
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "gematsu",
+            "text": "SHIFT UP and UNBOUND announce puzzle action adventure game LUFONA: Lior's Nocturne for PS5, Xbox Series, Switch 2, and PC https://t.co/7mEnP3xWkJ https://t.co/82XaXcE8Nc",
+            "url": "https://x.com/gematsu/status/2131206011327336821"
+          }
+        },
+        {
+          "id": "2131221074998439963",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131221074998439963",
+          "text": "RT @gematsu: SHIFT UP and UNBOUND announce Codename: Rain https://t.co/lcWskZSvpQ https://t.co/aPScAeCDs4",
+          "created_at": "Fri Dec 11 02:54:35 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 555,
+            "retweet": 91,
+            "reply": 1,
+            "quote": 2,
+            "view": 13839
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "gematsu",
+            "text": "SHIFT UP and UNBOUND announce Codename: Rain https://t.co/lcWskZSvpQ https://t.co/aPScAeCDs4",
+            "url": "https://x.com/gematsu/status/2131205671731290172"
+          }
+        },
+        {
+          "id": "2131220783796265243",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131220783796265243",
+          "text": "RT @famitsu: 三上真司氏の最新作『PROJECT SANGUIS』はホラーゲームか。『NIKKE』のSHIFT UPとの共同開発タイトル【The Game Awards 2026】\nhttps://t.co/AhMRw6v9br\n\n「主はサタンに問うた。」「汝、いず…",
+          "created_at": "Fri Dec 11 02:53:25 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 296,
+            "retweet": 108,
+            "reply": 0,
+            "quote": 9,
+            "view": 60315
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "famitsu",
+            "text": "三上真司氏の最新作『PROJECT SANGUIS』はホラーゲームか。『NIKKE』のSHIFT UPとの共同開発タイトル【The Game Awards 2026】\nhttps://t.co/AhMRw6v9br\n\n「主はサタンに問うた。」「汝、いずこより来たりしか」と、旧約聖書・ヨブ記 第1章第7節の文章を引用する演出が印象的。すべてが謎。 https://t.co/gpG1mVA2od",
+            "url": "https://x.com/famitsu/status/2131209762964652456"
+          }
+        },
+        {
+          "id": "2131220751554650133",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131220751554650133",
+          "text": "RT @famitsu: 『LUFONA リオルと夜の城』発表。三上真司氏開発の新作が2027年発売\nhttps://t.co/7uhFjs6MJl\n\n光の力と透明化を駆使して、永遠の夜に閉ざされた城を探索する3Dアクションパズル。制限時間を迎えると城の状態がリセット。探索で得…",
+          "created_at": "Fri Dec 11 02:53:17 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 96,
+            "retweet": 37,
+            "reply": 0,
+            "quote": 1,
+            "view": 36223
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "famitsu",
+            "text": "『LUFONA リオルと夜の城』発表。三上真司氏開発の新作が2027年発売\nhttps://t.co/7uhFjs6MJl\n\n光の力と透明化を駆使して、永遠の夜に閉ざされた城を探索する3Dアクションパズル。制限時間を迎えると城の状態がリセット。探索で得た知識を頼りにループをくり返し、8人の子どもたちの救出を目指す。 https://t.co/ueMMzPJKZr",
+            "url": "https://x.com/famitsu/status/2131206204068409474"
+          }
+        },
+        {
+          "id": "2131220610516959261",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131220610516959261",
+          "text": "RT @famitsu: 『バイオハザード』『サイコブレイク』三上真司氏の新作が3本発表！ ホラータイプの『PROJECT SANGUIS』、『Codename rain』、『LUFONA Lior’s Nocturne』\nhttps://t.co/gjaTUpaeUd htt…",
+          "created_at": "Fri Dec 11 02:52:44 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 425,
+            "retweet": 173,
+            "reply": 0,
+            "quote": 14,
+            "view": 50359
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "famitsu",
+            "text": "『バイオハザード』『サイコブレイク』三上真司氏の新作が3本発表！ ホラータイプの『PROJECT SANGUIS』、『Codename rain』、『LUFONA Lior’s Nocturne』\nhttps://t.co/gjaTUpaeUd https://t.co/mJyYfGY79F",
+            "url": "https://x.com/famitsu/status/2131204626963955755"
+          }
+        },
+        {
+          "id": "2131220546612498899",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131220546612498899",
+          "text": "RT @IGNFRA: Shinji Mikami, le créateur légendaire de Résident Evil monte sur scène pour montrer trois nouveaux projets de son studio, Unbou…",
+          "created_at": "Fri Dec 11 02:52:29 +0000 2026",
+          "lang": "fr",
+          "metrics": {
+            "like": 8,
+            "retweet": 2,
+            "reply": 0,
+            "quote": 0,
+            "view": 1020
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "IGNFRA",
+            "text": "Shinji Mikami, le créateur légendaire de Résident Evil monte sur scène pour montrer trois nouveaux projets de son studio, Unbound : Project Sanguis, Project Rain et Lufona Lior's Nocturne https://t.co/kLgJ45ZpM7",
+            "url": "https://x.com/IGNFRA/status/2131204479227990262"
+          }
+        },
+        {
+          "id": "2131220527373234507",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131220527373234507",
+          "text": "RT @4GamerNews: 三上真司氏の新作「PROJECT SANGUIS」が発表に。ダークな作風であることがうかがえるトレイラーも\nhttps://t.co/aEKxEYz1ns\n\nタイトルの「Sanguis」はラテン語で「血」を意味しており，ゲームの内容はまだ明らかに…",
+          "created_at": "Fri Dec 11 02:52:24 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 24,
+            "retweet": 9,
+            "reply": 0,
+            "quote": 1,
+            "view": 12929
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "4GamerNews",
+            "text": "三上真司氏の新作「PROJECT SANGUIS」が発表に。ダークな作風であることがうかがえるトレイラーも\nhttps://t.co/aEKxEYz1ns\n\nタイトルの「Sanguis」はラテン語で「血」を意味しており，ゲームの内容はまだ明らかにされていないものの，ダークな雰囲気の作品になることがうかがえる。 https://t.co/PRqdouYj0K",
+            "url": "https://x.com/4GamerNews/status/2131208382443110815"
+          }
+        },
+        {
+          "id": "2131220437954961416",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131220437954961416",
+          "text": "RT @4GamerNews: 三上真司氏の新作「Codename: Rain」発表。キム・ヒョンテ氏率いるSHIFT UPと組む新作は，音が重要になる？\nhttps://t.co/Owm7OH6xDi https://t.co/TUP3y73e6A",
+          "created_at": "Fri Dec 11 02:52:03 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 27,
+            "retweet": 7,
+            "reply": 0,
+            "quote": 0,
+            "view": 12516
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "4GamerNews",
+            "text": "三上真司氏の新作「Codename: Rain」発表。キム・ヒョンテ氏率いるSHIFT UPと組む新作は，音が重要になる？\nhttps://t.co/Owm7OH6xDi https://t.co/TUP3y73e6A",
+            "url": "https://x.com/4GamerNews/status/2131214838596841924"
+          }
+        },
+        {
+          "id": "2131219044640715096",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131219044640715096",
+          "text": "RT @ShiftUpWorld: Shift Up and UNBND led by the visionary @shinji_mikami, just unveiled three games full of heart at #TheGameAwards ✨ \n\n🔹LU…",
+          "created_at": "Fri Dec 11 02:46:31 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 414,
+            "retweet": 48,
+            "reply": 3,
+            "quote": 2,
+            "view": 11183
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "ShiftUpWorld",
+            "text": "Shift Up and UNBND led by the visionary @shinji_mikami, just unveiled three games full of heart at #TheGameAwards ✨ \n\n🔹LUFONA: Lior's Nocturne \n🔹Codename: Rain\n🔹Project Sanguis https://t.co/pvFkJghXx7",
+            "url": "https://x.com/ShiftUpWorld/status/2131211372985753850"
+          }
+        },
+        {
+          "id": "2131219001313488982",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131219001313488982",
+          "text": "RT @4GamerNews: 三上真司氏率いるUNBOUNDが新作「LUFONA：リオルと夜の城」を発表。光を操る少女が永遠の夜の城を探索する3Dアクションパズル\nhttps://t.co/cVWxbNuScS https://t.co/M0u7KiAVyS",
+          "created_at": "Fri Dec 11 02:46:20 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 45,
+            "retweet": 11,
+            "reply": 0,
+            "quote": 1,
+            "view": 15781
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "4GamerNews",
+            "text": "三上真司氏率いるUNBOUNDが新作「LUFONA：リオルと夜の城」を発表。光を操る少女が永遠の夜の城を探索する3Dアクションパズル\nhttps://t.co/cVWxbNuScS https://t.co/M0u7KiAVyS",
+            "url": "https://x.com/4GamerNews/status/2131214287540740130"
+          }
+        },
+        {
+          "id": "2131218974444781587",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131218974444781587",
+          "text": "RT @gematsu: SHIFT UP and UNBOUND announce Shinji Mikami-led Project Sanguis https://t.co/4jJAsNOWqq https://t.co/lhiGRag6T9",
+          "created_at": "Fri Dec 11 02:46:14 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 184,
+            "retweet": 53,
+            "reply": 1,
+            "quote": 2,
+            "view": 7985
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "gematsu",
+            "text": "SHIFT UP and UNBOUND announce Shinji Mikami-led Project Sanguis https://t.co/4jJAsNOWqq https://t.co/lhiGRag6T9",
+            "url": "https://x.com/gematsu/status/2131204875614585108"
+          }
+        },
+        {
+          "id": "2131214574959665317",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131214574959665317",
+          "text": "RT @GameSpot: Wield light and explore a castle of eternal night in LUFONA: Lior's Nocturne. Coming 2027.\n\n#TheGameAwards https://t.co/Ib7my…",
+          "created_at": "Fri Dec 11 02:28:45 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 38,
+            "retweet": 16,
+            "reply": 0,
+            "quote": 0,
+            "view": 10609
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "GameSpot",
+            "text": "Wield light and explore a castle of eternal night in LUFONA: Lior's Nocturne. Coming 2027.\n\n#TheGameAwards https://t.co/Ib7mygF4Ug",
+            "url": "https://x.com/GameSpot/status/2131204870497554487"
+          }
+        },
+        {
+          "id": "2131214460954267746",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131214460954267746",
+          "text": "RT @IGN: Blood-bending and bible verses take center stage in the reveal of Shinji Mikami's next horror game called Project Sanguis. https:/…",
+          "created_at": "Fri Dec 11 02:28:18 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 298,
+            "retweet": 41,
+            "reply": 1,
+            "quote": 2,
+            "view": 31355
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "IGN",
+            "text": "Blood-bending and bible verses take center stage in the reveal of Shinji Mikami's next horror game called Project Sanguis. https://t.co/v1xCumb4VB https://t.co/7CdWskSW6G",
+            "url": "https://x.com/IGN/status/2131208370245804440"
+          }
+        },
+        {
+          "id": "2131209866614337817",
+          "kind": "quote",
+          "url": "https://x.com/_yoojoonseok/status/2131209866614337817",
+          "text": "Project Sanguis\n\nAn upcoming AAA game directed by the legendary Shinji Mikami(@shinji_mikami ). \n\nIt's an incredible honor to be part of his new creative journey.\n\nFollow @UNBND_Official  & @SHIFTUP_Corp for more updates.\n\n#TheGameAwards #SHIFTUP #UNBOUND #ProjectSanguis #ShinjiMikami",
+          "created_at": "Fri Dec 11 02:10:02 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 55,
+            "retweet": 12,
+            "reply": 0,
+            "quote": 0,
+            "view": 1413
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "UNBND_Official",
+            "text": "三上真司（@shinji_mikami）が生み出す新たな世界。\n「Project Sanguis」の映像を初公開！ https://t.co/bDcpz0DTj7",
+            "url": "https://x.com/UNBND_Official/status/2131203308320895006"
+          }
+        },
+        {
+          "id": "2131209634308608106",
+          "kind": "quote",
+          "url": "https://x.com/_yoojoonseok/status/2131209634308608106",
+          "text": "Codename: Rain\n\nJust revealed at @TheGameAwards! \n\nGuide a girl through an eerie, dreamlike world where every sound lights up the darkness and reveals a hidden path into the unknown.\n\nFollow @UNBND_Official & @SHIFTUP_Corp for more updates.\n\n#TheGameAwards #SHIFTUP #UNBOUND #CodenameRain",
+          "created_at": "Fri Dec 11 02:09:07 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 68,
+            "retweet": 8,
+            "reply": 3,
+            "quote": 0,
+            "view": 2165
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "UNBND_Official",
+            "text": "アレッサンドロ・シルベストリがディレクターを務める「Codename: Rain」が @thegameawards にて初公開！\n不気味で幻想的な世界を旅する少女を導こう。\n音が響くたびに周囲が照らされ、闇に隠されたものが姿を現し、未知の世界へと続く道が開かれていく。 https://t.co/yZMHctzJdD",
+            "url": "https://x.com/UNBND_Official/status/2131203946501030307"
+          }
+        },
+        {
+          "id": "2131208201165307955",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131208201165307955",
+          "text": "RT @thegameawards: LUFONA: Lior’s Nocturne is a new 3D action-puzzle adventure coming to Steam, PlayStation 5, Xbox Series X|S and Nintendo…",
+          "created_at": "Fri Dec 11 02:03:25 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 544,
+            "retweet": 130,
+            "reply": 7,
+            "quote": 25,
+            "view": 141653
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "thegameawards",
+            "text": "LUFONA: Lior’s Nocturne is a new 3D action-puzzle adventure coming to Steam, PlayStation 5, Xbox Series X|S and Nintendo Switch 2 in 2027.\n\nGlow by Nature. Disappear by Choice. @PlayLufona\n\nWishlist now! https://t.co/P8RbtZaces https://t.co/VA0sMNlZ1E",
+            "url": "https://x.com/thegameawards/status/2131204412249190439"
+          }
+        },
+        {
+          "id": "2131208109284901028",
+          "kind": "quote",
+          "url": "https://x.com/_yoojoonseok/status/2131208109284901028",
+          "text": "LUFONA: Lior's Nocturne (@PlayLufona, @LufonaJP)\n\n\"Glow by Nature. Disappear by Choice.\"\n\nExplore a castle in eternal night and rescue the eight Children of Light. \n\nEvery interaction makes you shine and makes you a target.\n\nComing 2027 to Steam, PS5, Xbox Series X|S, and Nintendo Switch 2. Wishlist now! 🙌\n\n#TheGameAwards #SHIFTUP #UNBOUND #LUFONA #Lior",
+          "created_at": "Fri Dec 11 02:03:03 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 26,
+            "retweet": 6,
+            "reply": 2,
+            "quote": 0,
+            "view": 895
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "PlayLufona",
+            "text": "Glow by Nature. Disappear by Choice.\n\nLUFONA: Lior's Nocturne launches in 2027 on Steam (for Windows PC), PlayStation 5, XBOX Series X|S, and Nintendo Switch 2.\n\nLearn more at https://t.co/DSz49MGhFu! https://t.co/n0fc17wOEQ",
+            "url": "https://x.com/PlayLufona/status/2131204132694524224"
+          }
+        },
+        {
+          "id": "2131206597989020054",
+          "kind": "post",
+          "url": "https://x.com/_yoojoonseok/status/2131206597989020054",
+          "text": "Big news from @TheGameAwards! 🎉\n\nToday, we’re thrilled to reveal 3 new IPs developed by @UNBND_Official and published by @SHIFTUP_Corp.\n• LUFONA: Lior's Nocturne\n• Codename: Rain\n• Project Sanguis\n\nPublishing our first new IPs is an exciting new chapter. Proud of this milestone, grateful to all our teams and partners, and extremely excited for what's ahead!\n\n#TheGameAwards #SHIFTUP #UNBOUND #LUFONA #CodenameRain #ProjectSanguis",
+          "created_at": "Fri Dec 11 01:57:03 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 134,
+            "retweet": 29,
+            "reply": 5,
+            "quote": 0,
+            "view": 3412
+          },
+          "author_handle": "_yoojoonseok"
+        }
+      ],
+      "topic": "TGA上三上真司新工作室UNBOUND公布三款新作，聚焦《Project Sanguis》等。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "三上新作",
+        "LUFONA",
+        "NIKKE",
+        "SHIFT UP",
+        "游戏大奖"
+      ],
+      "_yoojoonseok": [
+        "三上新作",
+        "LUFONA",
+        "SHIFT UP",
+        "游戏大奖",
+        "Project Sanguis"
+      ]
+    },
+    "common": [
+      "三上新作",
+      "LUFONA",
+      "SHIFT UP",
+      "游戏大奖"
+    ]
+  }
+}

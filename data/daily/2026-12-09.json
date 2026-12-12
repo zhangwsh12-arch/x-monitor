@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-11T17:53:33.682306+08:00",
+  "generated_at": "2026-12-12T18:19:14.310627+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -33,11 +33,11 @@
           "created_at": "Tue Dec 08 16:14:00 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 675,
-            "retweet": 104,
+            "like": 678,
+            "retweet": 105,
             "reply": 9,
             "quote": 8,
-            "view": 16766
+            "view": 17007
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -48,7 +48,7 @@
           "text_zh": "RT @nuninuni22: 既然绽放着，就必须活下去。\n\n胜利女神：NIKKE ｜ 红莲\n#NIKKEcosplay  #NIKKE Photo Mark 先生 https://t.co/4RlLDyyk0N"
         }
       ],
-      "topic": "该账号今日在转发《胜利女神：NIKKE》红莲角色的cosplay内容。"
+      "topic": "该账号今日在转发《胜利女神：NIKKE》红莲角色cosplay作品。"
     },
     {
       "handle": "hsyoo___",
