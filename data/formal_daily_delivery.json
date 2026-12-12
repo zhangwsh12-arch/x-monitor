@@ -78,7 +78,7 @@
     },
     "2026-12-11": {
       "date": "2026-12-11",
-      "status": "sending",
+      "status": "sent",
       "updates": 26,
       "run_token": "48962453123:1",
       "archive_sha256": "bbb2f7c956020ca9cb9407f36dc38f9f1d9e5c88c951952db45fc6d095ae8f3d",
@@ -106,5 +106,5 @@
       ]
     }
   },
-  "checksum": "bc15d3eaccbf98a099034818c151e13f288fe1ccdcac4a731e4989c0944a40f7"
+  "checksum": "119f9cd76c1a2013d5181f47f1cd627220930b655a2ddefa734be8e5264d9a09"
 }
