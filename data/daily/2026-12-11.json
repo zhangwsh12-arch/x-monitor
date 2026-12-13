@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-12T18:19:14.310627+08:00",
+  "generated_at": "2026-12-13T16:12:06.377123+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,11 +21,11 @@
           "created_at": "Fri Dec 11 07:50:46 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 126,
-            "retweet": 61,
+            "like": 135,
+            "retweet": 63,
             "reply": 0,
             "quote": 8,
-            "view": 16488
+            "view": 17204
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -43,11 +43,11 @@
           "created_at": "Fri Dec 11 04:35:30 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 440,
-            "retweet": 148,
+            "like": 464,
+            "retweet": 154,
             "reply": 8,
-            "quote": 21,
-            "view": 60712
+            "quote": 23,
+            "view": 62325
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -65,11 +65,11 @@
           "created_at": "Fri Dec 11 04:35:11 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 374,
-            "retweet": 101,
-            "reply": 14,
-            "quote": 20,
-            "view": 97898
+            "like": 388,
+            "retweet": 103,
+            "reply": 16,
+            "quote": 21,
+            "view": 104934
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -87,11 +87,11 @@
           "created_at": "Fri Dec 11 04:34:09 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 1735,
-            "retweet": 537,
+            "like": 1759,
+            "retweet": 543,
             "reply": 20,
-            "quote": 52,
-            "view": 151873
+            "quote": 53,
+            "view": 154379
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -109,11 +109,11 @@
           "created_at": "Fri Dec 11 04:34:06 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 1457,
-            "retweet": 275,
+            "like": 1468,
+            "retweet": 277,
             "reply": 32,
             "quote": 12,
-            "view": 28486
+            "view": 29653
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -124,7 +124,7 @@
           "text_zh": "RT @SHIFTUP_Corp: @UNBND_Official 与 @shinji_mikami 刚刚在@thegameawards上公布了3个新项目！\n\n• 《LUFONA：里奥尔的夜曲》\n• Codenam…"
         }
       ],
-      "topic": "该账号在关注TGA公布的LUFONA、三上真司新作等多款游戏新项目。"
+      "topic": "TGA公布三上真司新作及多款2027年新游戏。"
     },
     {
       "handle": "_yoojoonseok",
@@ -144,11 +144,11 @@
           "created_at": "Fri Dec 11 11:46:34 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 63,
+            "like": 65,
             "retweet": 8,
             "reply": 2,
             "quote": 0,
-            "view": 1226
+            "view": 1275
           },
           "author_handle": "_yoojoonseok"
         },
@@ -160,11 +160,11 @@
           "created_at": "Fri Dec 11 07:54:21 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 330,
+            "like": 335,
             "retweet": 82,
             "reply": 4,
             "quote": 4,
-            "view": 91635
+            "view": 94470
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -181,11 +181,11 @@
           "created_at": "Fri Dec 11 03:31:31 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 444,
+            "like": 449,
             "retweet": 63,
             "reply": 3,
             "quote": 0,
-            "view": 9807
+            "view": 10284
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -202,11 +202,11 @@
           "created_at": "Fri Dec 11 02:54:37 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 181,
+            "like": 184,
             "retweet": 45,
             "reply": 1,
             "quote": 3,
-            "view": 8174
+            "view": 8258
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -223,11 +223,11 @@
           "created_at": "Fri Dec 11 02:54:35 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 555,
+            "like": 558,
             "retweet": 91,
             "reply": 1,
             "quote": 2,
-            "view": 13839
+            "view": 13939
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -244,11 +244,11 @@
           "created_at": "Fri Dec 11 02:53:25 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 296,
-            "retweet": 108,
+            "like": 300,
+            "retweet": 110,
             "reply": 0,
             "quote": 9,
-            "view": 60315
+            "view": 61675
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -265,11 +265,11 @@
           "created_at": "Fri Dec 11 02:53:17 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 96,
-            "retweet": 37,
+            "like": 97,
+            "retweet": 39,
             "reply": 0,
             "quote": 1,
-            "view": 36223
+            "view": 36549
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -286,11 +286,11 @@
           "created_at": "Fri Dec 11 02:52:44 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 425,
-            "retweet": 173,
+            "like": 426,
+            "retweet": 175,
             "reply": 0,
             "quote": 14,
-            "view": 50359
+            "view": 50864
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -311,7 +311,7 @@
             "retweet": 2,
             "reply": 0,
             "quote": 0,
-            "view": 1020
+            "view": 1039
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -332,7 +332,7 @@
             "retweet": 9,
             "reply": 0,
             "quote": 1,
-            "view": 12929
+            "view": 13026
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -349,11 +349,11 @@
           "created_at": "Fri Dec 11 02:52:03 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 27,
+            "like": 28,
             "retweet": 7,
             "reply": 0,
             "quote": 0,
-            "view": 12516
+            "view": 12623
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -370,11 +370,11 @@
           "created_at": "Fri Dec 11 02:46:31 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 414,
+            "like": 416,
             "retweet": 48,
             "reply": 3,
             "quote": 2,
-            "view": 11183
+            "view": 11533
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -391,11 +391,11 @@
           "created_at": "Fri Dec 11 02:46:20 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 45,
-            "retweet": 11,
+            "like": 46,
+            "retweet": 12,
             "reply": 0,
             "quote": 1,
-            "view": 15781
+            "view": 15894
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -412,11 +412,11 @@
           "created_at": "Fri Dec 11 02:46:14 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 184,
-            "retweet": 53,
+            "like": 186,
+            "retweet": 52,
             "reply": 1,
             "quote": 2,
-            "view": 7985
+            "view": 8070
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -437,7 +437,7 @@
             "retweet": 16,
             "reply": 0,
             "quote": 0,
-            "view": 10609
+            "view": 10801
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -454,11 +454,11 @@
           "created_at": "Fri Dec 11 02:28:18 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 298,
+            "like": 299,
             "retweet": 41,
             "reply": 1,
             "quote": 2,
-            "view": 31355
+            "view": 31794
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -475,11 +475,11 @@
           "created_at": "Fri Dec 11 02:10:02 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 55,
+            "like": 56,
             "retweet": 12,
             "reply": 0,
             "quote": 0,
-            "view": 1413
+            "view": 1493
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -517,11 +517,11 @@
           "created_at": "Fri Dec 11 02:03:25 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 544,
-            "retweet": 130,
+            "like": 550,
+            "retweet": 131,
             "reply": 7,
             "quote": 25,
-            "view": 141653
+            "view": 142769
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -559,16 +559,16 @@
           "created_at": "Fri Dec 11 01:57:03 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 134,
+            "like": 133,
             "retweet": 29,
             "reply": 5,
             "quote": 0,
-            "view": 3412
+            "view": 3499
           },
           "author_handle": "_yoojoonseok"
         }
       ],
-      "topic": "TGA上三上真司新工作室UNBOUND公布三款新作，聚焦《Project Sanguis》等。"
+      "topic": "TGA上三上真司新工作室UNBOUND公布三款新作，与SHIFT UP合作引关注。"
     },
     {
       "handle": "hsyoo___",

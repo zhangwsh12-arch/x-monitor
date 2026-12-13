@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-13T16:12:06.377123+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 3,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2131551620735582405",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131551620735582405",
+          "text": "RT @DoubleBakin: This Christmas, get the gift that keeps on giving. \n\nStellar Blade is now available on Switch 2, PS5, &amp; PC. https://t.co/w…",
+          "created_at": "Sat Dec 12 00:48:03 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 488,
+            "retweet": 57,
+            "reply": 3,
+            "quote": 0,
+            "view": 5568
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "DoubleBakin",
+            "text": "This Christmas, get the gift that keeps on giving. \n\nStellar Blade is now available on Switch 2, PS5, &amp; PC. https://t.co/wea19CN1Mj",
+            "url": "https://x.com/DoubleBakin/status/2131314153436618870"
+          },
+          "text_zh": "转发 @DoubleBakin：这个圣诞节，获得一份持续带来惊喜的礼物。\n\n《剑星》现已在 Switch 2、PS5 和 PC 平台上线。https://t.co/w…"
+        },
+        {
+          "id": "2131551605518725194",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131551605518725194",
+          "text": "RT @LufonaJP: すべての挑戦は無駄にならない。「黒の書」が知識を引き継ぎ、新たな道と選択肢を解放していく。幾度も運命を巡り、その先に待つ真実へ辿り着こう。\n\n#LUFONA #TheGameAwards https://t.co/CrLEP9rUeB",
+          "created_at": "Sat Dec 12 00:47:59 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 37,
+            "retweet": 7,
+            "reply": 0,
+            "quote": 0,
+            "view": 2912
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "LufonaJP",
+            "text": "すべての挑戦は無駄にならない。「黒の書」が知識を引き継ぎ、新たな道と選択肢を解放していく。幾度も運命を巡り、その先に待つ真実へ辿り着こう。\n\n#LUFONA #TheGameAwards https://t.co/CrLEP9rUeB",
+            "url": "https://x.com/LufonaJP/status/2131297938525548807"
+          },
+          "text_zh": "转发 @LufonaJP：所有的挑战都不会白费。《黑之书》将继承知识，开辟新的道路与选择。历经多次命运轮回，抵达前方等待的真相吧。\n\n#LUFONA #TheGameAwards https://t.co/CrLEP9rUeB"
+        },
+        {
+          "id": "2131551247459311716",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131551247459311716",
+          "text": "RT @PlayLufona: Explore a compact but layered castle of hidden routes, warp rooms and the clock spire, where mechanisms respond to Lior's r…",
+          "created_at": "Sat Dec 12 00:46:34 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 46,
+            "retweet": 8,
+            "reply": 1,
+            "quote": 0,
+            "view": 3583
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "PlayLufona",
+            "text": "Explore a compact but layered castle of hidden routes, warp rooms and the clock spire, where mechanisms respond to Lior's radiance.\n\n#LUFONA #TheGameAwards https://t.co/SnQ2fFJ404",
+            "url": "https://x.com/PlayLufona/status/2131373434059804731"
+          },
+          "text_zh": "转发 @PlayLufona：探索一座紧凑却层次丰富的城堡，隐藏路线、传送房间与钟楼尖塔交织其中，机关会响应利奥的……"
+        }
+      ],
+      "topic": "该账号今日在转发《剑星》多平台上线及《黑之书》等游戏宣传内容。"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2131528167127203887",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2131528167127203887",
+          "text": "RT @PlayLufona: A secret ritual is underway, and the Children of Light are its offering. Every run is a race against the Clock Spire: plan…",
+          "created_at": "Fri Dec 11 23:14:51 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 91,
+            "retweet": 15,
+            "reply": 0,
+            "quote": 0,
+            "view": 1238
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "PlayLufona",
+            "text": "A secret ritual is underway, and the Children of Light are its offering. Every run is a race against the Clock Spire: plan your route, time your moves and save them before the final hour tolls. https://t.co/A2idaa5Vtl",
+            "url": "https://x.com/PlayLufona/status/2131524434603442449"
+          },
+          "text_zh": "RT @PlayLufona：一场秘密仪式正在进行，而光之子民正是祭品。每一次奔跑都是与时钟尖塔的赛跑：规划……"
+        }
+      ],
+      "topic": "该账号今日关注游戏《光·遇》中的秘密仪式与限时挑战玩法。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "LUFONA新作",
+        "三上真司新项目",
+        "剑星",
+        "NIKKE",
+        "游戏大奖"
+      ],
+      "_yoojoonseok": [
+        "LUFONA",
+        "三上真司新作",
+        "SHIFT UP发行",
+        "游戏大奖",
+        "Project Sanguis"
+      ]
+    },
+    "common": [
+      "LUFONA",
+      "三上真司新作",
+      "游戏大奖"
+    ]
+  }
+}
