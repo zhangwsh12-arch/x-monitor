@@ -2,8 +2,8 @@ name: X Account Monitor
 
 on:
   schedule:
-    # 日报：北京时间次日 03:48 = UTC 19:48；非整点，避开 GitHub Actions 整点排队高峰
-    - cron: "48 19 * * *"
+    # 日报：北京时间次日 01:23 = UTC 17:23；从 03:48 到 00:23 的中间档，非整点
+    - cron: "23 17 * * *"
     # 周报：KST 周一 11:00 = UTC 周一 02:00
     - cron: "0 2 * * 1"
   workflow_dispatch:
@@ -133,7 +133,7 @@ jobs:
           elif [ "${{ steps.mode.outputs.mode }}" = "backfill" ]; then
             python run_backfill.py 30
           elif [ "${{ steps.mode.outputs.mode }}" = "repair" ]; then
-            python repair_history.py 2026-08-17
+            python repair_history.py 2026-12-11
           else
             python run_daily.py
           fi
