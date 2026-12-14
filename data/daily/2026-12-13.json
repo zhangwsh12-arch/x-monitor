@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-14T16:46:29.242699+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2131965886823276583",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2131965886823276583",
+          "text": "RT @yokotaro: こんにちは。ゲーム業界の寄生虫、ヨコオタロウです。ホッホッホー",
+          "created_at": "Sun Dec 13 04:14:12 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 13592,
+            "retweet": 1469,
+            "reply": 124,
+            "quote": 107,
+            "view": 392107
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "yokotaro",
+            "text": "こんにちは。ゲーム業界の寄生虫、ヨコオタロウです。ホッホッホー",
+            "url": "https://x.com/yokotaro/status/2131917997455614049"
+          },
+          "text_zh": "RT @yokotaro: 大家好，我是游戏行业的寄生虫，横尾太郎。呵呵呵～"
+        }
+      ],
+      "topic": "横尾太郎自嘲游戏行业寄生虫，引发关注讨论。"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2132119357547593968",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2132119357547593968",
+          "text": "RT @eve_fanside: A little Christmas greeting from me. 🧑‍🎄🫶\n\nStill looking for the perfect gift? How about a cute little Eve figurine for yo…",
+          "created_at": "Sun Dec 13 14:24:02 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 130,
+            "retweet": 7,
+            "reply": 1,
+            "quote": 0,
+            "view": 1726
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "eve_fanside",
+            "text": "A little Christmas greeting from me. 🧑‍🎄🫶\n\nStill looking for the perfect gift? How about a cute little Eve figurine for your loved ones? Another special gift idea would be the *Stellar Blade* Steelbook edition for the Nintendo Switch 2. 🎮🥰\n\n#StellarBlade https://t.co/HvCbW0b8KM",
+            "url": "https://x.com/eve_fanside/status/2132112433053389015"
+          },
+          "text_zh": "转发 @eve_fanside：来自我的小小圣诞祝福。🧑‍🎄🫶\n\n还在寻找完美的礼物吗？给你自己来一个可爱的伊芙小雕像怎么样…"
+        }
+      ],
+      "topic": "该账号今日转发伊芙粉丝周边圣诞祝福，关注可爱小雕像礼物推荐。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "游戏新作发布",
+        "LUFONA",
+        "三上真司新作",
+        "剑星",
+        "游戏展会"
+      ],
+      "_yoojoonseok": [
+        "LUFONA",
+        "三上真司新作",
+        "SHIFT UP",
+        "游戏新作发布",
+        "The Game Awards"
+      ]
+    },
+    "common": [
+      "LUFONA",
+      "三上真司新作",
+      "游戏新作发布"
+    ]
+  }
+}
