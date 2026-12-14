@@ -11,6 +11,9 @@ TERM_REPLACEMENTS = (
     ("星刃", "剑星"),
 )
 
+# 中文原文无需翻译；与 repair_history.py 共用同一口径。
+CHINESE_LANGS = {"zh", "zh-cn", "zh-tw", "zh-hans", "zh-hant"}
+
 
 def normalize_terms(text: str) -> str:
     """强制规范模型输出中的已知作品中文译名。"""
@@ -61,33 +64,53 @@ def _is_2026(it: dict) -> bool:
     return c.strip().endswith("2026")
 
 
+def translate_items(items: list[dict], batch_size: int = 5,
+                    max_chars: int = 500) -> int:
+    """分批补译缺少 text_zh 的非中文 2026 年推文，返回成功补译条数。
+
+    单次请求塞入过多条目时，模型输出的 JSON 数组会超过 max_tokens 被截断，
+    json.loads 失败会连累整批译文一起丢失（2026-12-11 的 21 条即如此）。
+    改为小批独立请求：单批无返回或解析失败只丢该批，其余批照常落盘。
+    interpret_daily 与 repair_history.py 共用本函数，避免两处口径漂移。
+    """
+    targets = [
+        it for it in items
+        if _is_2026(it)
+        and not it.get("text_zh")
+        and (it.get("lang") or "").lower() not in CHINESE_LANGS
+        and it.get("text")
+    ]
+    done = 0
+    for start in range(0, len(targets), batch_size):
+        batch = targets[start:start + batch_size]
+        payload = [{"i": idx, "text": it["text"][:max_chars]} for idx, it in enumerate(batch)]
+        batch_no = start // batch_size + 1
+        content = _chat([
+            {"role": "system", "content": "你是专业的社交媒体翻译。将每条推文翻译成自然流畅的简体中文，保留专有名词、账号、话题标签和链接。术语规范：Stellar Blade、StellarBlade 及其相关版本名称统一译为《剑星》，禁止使用《星刃》。只返回 JSON 数组，格式 [{\"i\":序号,\"zh\":\"译文\"}]，不要多余文字。"},
+            {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
+        ], max_tokens=2000)
+        if not content:
+            log.warning("翻译第 %d 批无返回，跳过该批（%d 条）", batch_no, len(batch))
+            continue
+        try:
+            rows = json.loads(content[content.find("["):content.rfind("]") + 1])
+            trans_map = {row["i"]: row["zh"] for row in rows}
+        except Exception as e:  # noqa
+            log.warning("翻译第 %d 批解析失败: %s；跳过该批（%d 条）", batch_no, e, len(batch))
+            continue
+        for idx, it in enumerate(batch):
+            if idx in trans_map:
+                it["text_zh"] = normalize_terms(trans_map[idx])
+                done += 1
+    return done
+
+
 def interpret_daily(fetch_result: dict) -> dict:
     """给每条非中文推文加中文译文；给每个账号加一句话话题概括。"""
     for acc in fetch_result["accounts"]:
         items = acc["items"]
-        # 1) 批量翻译非中文推文（仅 2026 年、且 lang 非中文）
-        to_translate = [
-            it for it in items
-            if _is_2026(it)
-            and not it.get("text_zh")
-            and (it.get("lang") or "").lower() not in ("zh", "zh-cn", "zh-tw", "zh-hans", "zh-hant")
-        ]
-        if to_translate:
-            payload = [{"i": idx, "text": it["text"][:500]} for idx, it in enumerate(to_translate)]
-            content = _chat([
-                {"role": "system", "content": "你是专业的社交媒体翻译。将每条推文翻译成自然流畅的简体中文，保留专有名词与话题标签。术语规范：Stellar Blade、StellarBlade 及其相关版本名称统一译为《剑星》，禁止使用《星刃》。只返回 JSON 数组，格式 [{\"i\":序号,\"zh\":\"译文\"}]，不要多余文字。"},
-                {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
-            ])
-            trans_map = {}
-            if content:
-                try:
-                    for row in json.loads(content[content.find("["):content.rfind("]") + 1]):
-                        trans_map[row["i"]] = row["zh"]
-                except Exception as e:  # noqa
-                    log.warning("翻译解析失败: %s", e)
-            for idx, it in enumerate(to_translate):
-                if idx in trans_map:
-                    it["text_zh"] = normalize_terms(trans_map[idx])
+        # 1) 分批翻译非中文推文（仅 2026 年、且 lang 非中文）
+        translate_items(items)
         # 2) 账号话题概括
         if items:
             joined = "\n".join(f"- [{it['kind']}] {it.get('text_zh') or it['text']}" for it in items[:20])

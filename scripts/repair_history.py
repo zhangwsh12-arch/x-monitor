@@ -6,64 +6,29 @@
 用法：python repair_history.py [YYYY-MM-DD]
 默认修复 2026-08-17。
 """
-import json
 import sys
 
 from common import DAILY_DIR, WEEKLY_DIR, load_accounts, read_json, write_json, log
-from interpret import _chat, _is_2026
+from interpret import translate_items
 from render import render_daily, render_weekly
 
 TARGET_DATE = sys.argv[1] if len(sys.argv) > 1 else "2026-08-17"
-CHINESE_LANGS = {"zh", "zh-cn", "zh-tw", "zh-hans", "zh-hant"}
 
 
 def translate_missing_items(daily: dict) -> int:
-    """只补译当前快照中缺失译文的非中文内容，返回成功补译条数。"""
-    targets = []
-    for acc in daily.get("accounts", []):
-        for item in acc.get("items", []):
-            lang = (item.get("lang") or "").lower()
-            if (
-                _is_2026(item)
-                and lang not in CHINESE_LANGS
-                and not item.get("text_zh")
-                and item.get("text")
-            ):
-                targets.append(item)
+    """只补译当前快照中缺失译文的非中文内容，返回成功补译条数。
 
-    if not targets:
-        log.info("%s 没有需要补译的内容", daily.get("date"))
-        return 0
-
-    payload = [{"i": idx, "text": item["text"][:800]} for idx, item in enumerate(targets)]
-    content = _chat([
-        {
-            "role": "system",
-            "content": (
-                "你是专业的社交媒体翻译。将每条推文翻译成自然流畅的简体中文，"
-                "保留专有名词、账号、话题标签和链接。"
-                "只返回 JSON 数组，格式 [{\"i\":序号,\"zh\":\"译文\"}]，不要多余文字。"
-            ),
-        },
-        {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
-    ])
-
-    if not content:
-        log.warning("%s 补译失败：LLM 没有返回内容", daily.get("date"))
-        return 0
-
-    try:
-        rows = json.loads(content[content.find("["):content.rfind("]") + 1])
-        translated = {row["i"]: row["zh"] for row in rows}
-    except Exception as e:  # noqa
-        log.warning("%s 补译解析失败：%s", daily.get("date"), e)
-        return 0
-
-    count = 0
-    for idx, item in enumerate(targets):
-        if idx in translated:
-            item["text_zh"] = translated[idx]
-            count += 1
+    复用 interpret.translate_items 的分批逻辑：单批失败只丢该批，
+    避免大批量日一次请求输出被截断导致整批译文丢失。
+    """
+    items = [
+        item
+        for acc in daily.get("accounts", [])
+        for item in acc.get("items", [])
+    ]
+    count = translate_items(items)
+    if not count:
+        log.info("%s 没有成功补译的内容", daily.get("date"))
     return count
 
 
