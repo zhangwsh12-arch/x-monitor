@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-14T16:46:29.242699+08:00",
+  "generated_at": "2026-12-15T21:21:11.800184+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,11 +21,11 @@
           "created_at": "Sun Dec 13 04:14:12 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 13592,
-            "retweet": 1469,
-            "reply": 124,
-            "quote": 107,
-            "view": 392107
+            "like": 13814,
+            "retweet": 1488,
+            "reply": 127,
+            "quote": 111,
+            "view": 410957
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -36,7 +36,7 @@
           "text_zh": "RT @yokotaro: 大家好，我是游戏行业的寄生虫，横尾太郎。呵呵呵～"
         }
       ],
-      "topic": "横尾太郎自嘲游戏行业寄生虫，引发关注讨论。"
+      "topic": "横尾太郎自嘲为游戏行业寄生虫，引发关注讨论。"
     },
     {
       "handle": "_yoojoonseok",
@@ -56,11 +56,11 @@
           "created_at": "Sun Dec 13 14:24:02 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 130,
-            "retweet": 7,
-            "reply": 1,
+            "like": 147,
+            "retweet": 8,
+            "reply": 0,
             "quote": 0,
-            "view": 1726
+            "view": 2277
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -71,7 +71,7 @@
           "text_zh": "转发 @eve_fanside：来自我的小小圣诞祝福。🧑‍🎄🫶\n\n还在寻找完美的礼物吗？给你自己来一个可爱的伊芙小雕像怎么样…"
         }
       ],
-      "topic": "该账号今日转发伊芙粉丝周边圣诞祝福，关注可爱小雕像礼物推荐。"
+      "topic": "该账号今日在转发伊芙粉丝账号的圣诞祝福及周边小雕像推荐。"
     },
     {
       "handle": "hsyoo___",
