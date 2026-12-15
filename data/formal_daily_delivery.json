@@ -135,7 +135,7 @@
     },
     "2026-12-14": {
       "date": "2026-12-14",
-      "status": "sending",
+      "status": "sent",
       "updates": 1,
       "run_token": "49549765064:1",
       "archive_sha256": "4ead96882167f77cd30d747d53d6222409c6f4f19f71da11fa5717d6a821726d",
@@ -148,5 +148,5 @@
       ]
     }
   },
-  "checksum": "52cc116ab73d0160aaecbe4ce2808f3fd56b9336d00bb58bbebc18112bc06331"
+  "checksum": "a4cb6b5616ff24f0792a68ed4018c15cd755f2c824b075bd7777f5d5c4347ccd"
 }
