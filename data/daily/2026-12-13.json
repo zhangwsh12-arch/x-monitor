@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-16T16:05:29.369947+08:00",
+  "generated_at": "2026-12-17T07:27:38.479458+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -22,10 +22,10 @@
           "lang": "ja",
           "metrics": {
             "like": 13814,
-            "retweet": 1488,
+            "retweet": 1490,
             "reply": 127,
             "quote": 111,
-            "view": 412640
+            "view": 413564
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -60,7 +60,7 @@
             "retweet": 8,
             "reply": 0,
             "quote": 0,
-            "view": 2405
+            "view": 2462
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -71,7 +71,7 @@
           "text_zh": "转发 @eve_fanside：来自我的小小圣诞祝福。🧑‍🎄🫶\n\n还在寻找完美的礼物吗？给你自己来一个可爱的伊芙小雕像怎么样…"
         }
       ],
-      "topic": "该账号今日在转发伊芙粉丝站的小圣诞祝福及周边小雕像推荐。"
+      "topic": "该账号今日在转发伊芙粉丝的圣诞祝福及周边小雕像推荐。"
     },
     {
       "handle": "hsyoo___",

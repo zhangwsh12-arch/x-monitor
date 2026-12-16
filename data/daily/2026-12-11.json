@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-16T16:05:29.369947+08:00",
+  "generated_at": "2026-12-17T07:27:38.479458+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -25,7 +25,7 @@
             "retweet": 63,
             "reply": 0,
             "quote": 8,
-            "view": 17900
+            "view": 17979
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -43,11 +43,11 @@
           "created_at": "Fri Dec 11 04:35:30 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 484,
+            "like": 485,
             "retweet": 156,
             "reply": 9,
             "quote": 24,
-            "view": 64604
+            "view": 64827
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -69,7 +69,7 @@
             "retweet": 106,
             "reply": 16,
             "quote": 21,
-            "view": 107846
+            "view": 108129
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -91,7 +91,7 @@
             "retweet": 542,
             "reply": 20,
             "quote": 53,
-            "view": 156377
+            "view": 156678
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -113,7 +113,7 @@
             "retweet": 280,
             "reply": 33,
             "quote": 12,
-            "view": 30576
+            "view": 30670
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -124,7 +124,7 @@
           "text_zh": "RT @SHIFTUP_Corp: @UNBND_Official 与 @shinji_mikami 刚刚在@thegameawards上公布了3个新项目！\n\n• 《LUFONA：里奥尔的夜曲》\n• Codenam…"
         }
       ],
-      "topic": "关注TGA新作公布：三上真司Project Sanguis及LUFONA等三项目。"
+      "topic": "关注TGA上UNBND与三上真司公布的三款新作，含《LUFONA》等。"
     },
     {
       "handle": "_yoojoonseok",
@@ -148,7 +148,7 @@
             "retweet": 8,
             "reply": 2,
             "quote": 0,
-            "view": 1333
+            "view": 1338
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "Jason 遇见了 Jason，还有 Lucia\n很高兴再次见到你\n恭喜获奖，实至名归！\n#TheGameAwards"
@@ -165,7 +165,7 @@
             "retweet": 83,
             "reply": 4,
             "quote": 4,
-            "view": 96635
+            "view": 96904
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -183,11 +183,11 @@
           "created_at": "Fri Dec 11 03:31:31 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 455,
+            "like": 456,
             "retweet": 64,
             "reply": 5,
             "quote": 0,
-            "view": 10671
+            "view": 10720
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -209,7 +209,7 @@
             "retweet": 47,
             "reply": 1,
             "quote": 3,
-            "view": 8366
+            "view": 8376
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -231,7 +231,7 @@
             "retweet": 93,
             "reply": 1,
             "quote": 2,
-            "view": 14078
+            "view": 14087
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -249,11 +249,11 @@
           "created_at": "Fri Dec 11 02:53:25 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 303,
+            "like": 302,
             "retweet": 111,
             "reply": 0,
             "quote": 9,
-            "view": 62500
+            "view": 62588
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -271,11 +271,11 @@
           "created_at": "Fri Dec 11 02:53:17 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 97,
+            "like": 96,
             "retweet": 39,
             "reply": 0,
             "quote": 1,
-            "view": 36822
+            "view": 36854
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -293,11 +293,11 @@
           "created_at": "Fri Dec 11 02:52:44 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 432,
-            "retweet": 175,
+            "like": 431,
+            "retweet": 174,
             "reply": 0,
             "quote": 14,
-            "view": 51504
+            "view": 51579
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -319,7 +319,7 @@
             "retweet": 2,
             "reply": 0,
             "quote": 0,
-            "view": 1051
+            "view": 1054
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -341,7 +341,7 @@
             "retweet": 9,
             "reply": 0,
             "quote": 1,
-            "view": 13139
+            "view": 13150
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -363,7 +363,7 @@
             "retweet": 7,
             "reply": 0,
             "quote": 0,
-            "view": 12715
+            "view": 12728
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -385,7 +385,7 @@
             "retweet": 48,
             "reply": 3,
             "quote": 2,
-            "view": 11886
+            "view": 11935
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -407,7 +407,7 @@
             "retweet": 12,
             "reply": 0,
             "quote": 1,
-            "view": 16017
+            "view": 16030
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -429,7 +429,7 @@
             "retweet": 53,
             "reply": 1,
             "quote": 2,
-            "view": 8183
+            "view": 8191
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -451,7 +451,7 @@
             "retweet": 16,
             "reply": 0,
             "quote": 0,
-            "view": 11043
+            "view": 11064
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -473,7 +473,7 @@
             "retweet": 40,
             "reply": 1,
             "quote": 2,
-            "view": 32279
+            "view": 32331
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -539,7 +539,7 @@
             "retweet": 131,
             "reply": 7,
             "quote": 25,
-            "view": 143829
+            "view": 143909
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -561,7 +561,7 @@
             "retweet": 6,
             "reply": 2,
             "quote": 0,
-            "view": 937
+            "view": 942
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -583,13 +583,13 @@
             "retweet": 29,
             "reply": 6,
             "quote": 0,
-            "view": 3561
+            "view": 3566
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "来自 @TheGameAwards 的重磅消息！🎉\n\n今天，我们非常激动地揭晓 3 款由 @UNBND_Official 开发、@SHIFTUP_Corp 发行的全新 IP：\n• LUFONA: Lior's Nocturne\n• Codename: Rain\n• Project Sanguis\n\n发行我们的首批全新 IP 是一个令人振奋的新篇章。为这一里程碑感到自豪，感谢所有团队和合作伙伴，并对未来充满期待！\n\n#TheGameAwards #SHIFTUP #UNBOUND #LUFONA #CodenameRain #ProjectSanguis"
         }
       ],
-      "topic": "关注TGA上三上真司UNBOUND与SHIFT UP公布的三款新作。"
+      "topic": "聚焦TGA上三上真司UNBOUND与SHIFT UP公布的三款新作。"
     },
     {
       "handle": "hsyoo___",

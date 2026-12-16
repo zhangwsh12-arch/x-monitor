@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-17T07:27:38.479458+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 3,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2133037534590775308",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2133037534590775308",
+          "text": "RT @geoffkeighley: Pragmata has sold more than 3 million copies globally. https://t.co/JV9CTF3j3E",
+          "created_at": "Wed Dec 16 03:12:32 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 6266,
+            "retweet": 280,
+            "reply": 110,
+            "quote": 12,
+            "view": 113358
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "geoffkeighley",
+            "text": "Pragmata has sold more than 3 million copies globally. https://t.co/JV9CTF3j3E",
+            "url": "https://x.com/geoffkeighley/status/2133033194513707390"
+          },
+          "text_zh": "RT @geoffkeighley：Pragmata 全球销量已突破300万份。https://t.co/JV9CTF3j3E"
+        },
+        {
+          "id": "2133037464596152685",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2133037464596152685",
+          "text": "RT @StellarBlade: 🛠️ [Nintendo Switch 2 | 1.0.4 Patch Notes]\n\n🖥️ [New Graphics Modes]\nGraphics settings have been added to the Display menu…",
+          "created_at": "Wed Dec 16 03:12:16 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 5068,
+            "retweet": 454,
+            "reply": 122,
+            "quote": 45,
+            "view": 138858
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "🛠️ [Nintendo Switch 2 | 1.0.4 Patch Notes]\n\n🖥️ [New Graphics Modes]\nGraphics settings have been added to the Display menu so that TV mode and Handheld mode can be configured separately.\n• TV Mode\n  - Prioritize Performance\n  - Prioritize Resolution\n• Handheld Mode\n  - Prioritize Performance\n\n🔄 [VRR Support]\nIn addition to the existing support in handheld mode, VRR support has been added in TV mode for displays that support VRR (variable refresh rate).\nThe requirements are as follows:\n• Nintendo Switch 2 system version 23.0.0 or later + dock update\n• A display that supports VRR\n• Graphics Mode set to Default (Frame Generation off) or Prioritize Performance\n\n[Additional Notes]\n🔸Improved an issue where EVE's ponytail hair flickered while she was moving.\n🔸Improved Tachy's hair rendering in some cutscenes.\n🔸Fixed an issue where the game could crash during the Blink tutorial in the Training Ground in Eidos 7.\n🔸Fixed an issue where the game could crash during the Tetrapod drop cutscene when a Burst Skill was triggered in the Nikke minigame.\n🔸Fixed an issue where the game could crash right after cover was destroyed in the Nikke minigame.\n🔸Improved overall gameplay performance through additional optimization.\n🔸Improved game stability and fixed intermittent crashes during gameplay.\n🔸Fixed some text display errors.",
+            "url": "https://x.com/StellarBlade/status/2133019280329634188"
+          },
+          "text_zh": "RT @StellarBlade：🛠️ [Nintendo Switch 2 | 1.0.4 补丁说明]\n\n🖥️ [全新画面模式]\n显示菜单中新增了画面设置选项……"
+        },
+        {
+          "id": "2133037402700792222",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2133037402700792222",
+          "text": "RT @StellarBlade: New graphics modes have been added to Stellar Blade on Nintendo Switch 2 so that you can prioritize what is most importan…",
+          "created_at": "Wed Dec 16 03:12:01 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 2416,
+            "retweet": 240,
+            "reply": 59,
+            "quote": 10,
+            "view": 59253
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "New graphics modes have been added to Stellar Blade on Nintendo Switch 2 so that you can prioritize what is most important to you!\n\nYou can now choose between Prioritize Performance, Default, or Prioritize Resolution.\n\nKeep reading to learn more about what each mode does!\n\n⚡️ Prioritize Performance\n- Targets 45+ FPS\n- Lowers some graphical effects (eg. shadow distance, bloom, lens flare) to prioritize frame rate\n- Frame Generation and Motion Blur are unavailable\n\n⚖️ Default\n- Keeps the same visual presentation as before\n- Frame Generation is available\n\n🖼️ Prioritize Resolution\n- Up to 1440p output\n- Locked at 30 FPS\n- Only available in TV Mode, and Frame Generation is unavailable\n\nFind these new options by going to Settings → Display. You can even configure separate settings for TV Mode and Handheld Mode!",
+            "url": "https://x.com/StellarBlade/status/2133026829145620697"
+          },
+          "text_zh": "RT @StellarBlade：《剑星》Nintendo Switch 2 版新增了全新画面模式，让你可以优先选择自己最看重的……"
+        }
+      ],
+      "topic": "关注《Pragmata》销量破300万及《剑星》Switch 2版画面模式更新。"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "剑星Switch2",
+        "LUFONA新作",
+        "三上真司新作",
+        "TGA游戏公布"
+      ],
+      "_yoojoonseok": [
+        "LUFONA新作",
+        "三上真司新作",
+        "SHIFTUP发行",
+        "NIKKE周边"
+      ]
+    },
+    "common": [
+      "LUFONA新作",
+      "三上真司新作",
+      "SHIFTUP发行"
+    ]
+  }
+}
