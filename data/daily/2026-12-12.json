@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-15T21:21:11.800184+08:00",
+  "generated_at": "2026-12-16T16:05:29.369947+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,11 +21,11 @@
           "created_at": "Sat Dec 12 00:48:03 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 493,
+            "like": 492,
             "retweet": 57,
             "reply": 3,
             "quote": 0,
-            "view": 6146
+            "view": 6220
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -47,7 +47,7 @@
             "retweet": 7,
             "reply": 0,
             "quote": 0,
-            "view": 3249
+            "view": 3283
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -69,7 +69,7 @@
             "retweet": 8,
             "reply": 1,
             "quote": 0,
-            "view": 4047
+            "view": 4086
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -104,7 +104,7 @@
             "retweet": 15,
             "reply": 0,
             "quote": 0,
-            "view": 1363
+            "view": 1383
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -115,7 +115,7 @@
           "text_zh": "RT @PlayLufona：一场秘密仪式正在进行，而光之子民正是祭品。每一次奔跑都是与时钟尖塔的赛跑：规划……"
         }
       ],
-      "topic": "该账号今日在转发讨论一场以光之子民为祭品的秘密仪式游戏内容。"
+      "topic": "该账号今日在转发讨论光之子民被当作祭品的秘密仪式与时钟尖塔赛跑游戏内容。"
     },
     {
       "handle": "hsyoo___",
