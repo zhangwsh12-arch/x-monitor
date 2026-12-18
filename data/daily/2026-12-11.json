@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-18T05:19:02.264747+08:00",
+  "generated_at": "2026-12-19T05:13:52.949188+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,11 +21,11 @@
           "created_at": "Fri Dec 11 07:50:46 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 134,
+            "like": 135,
             "retweet": 63,
             "reply": 0,
             "quote": 8,
-            "view": 18062
+            "view": 18122
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -43,11 +43,11 @@
           "created_at": "Fri Dec 11 04:35:30 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 487,
+            "like": 490,
             "retweet": 156,
             "reply": 9,
             "quote": 24,
-            "view": 65033
+            "view": 65186
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -69,7 +69,7 @@
             "retweet": 106,
             "reply": 16,
             "quote": 21,
-            "view": 108456
+            "view": 108735
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -87,11 +87,11 @@
           "created_at": "Fri Dec 11 04:34:09 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 1770,
+            "like": 1772,
             "retweet": 542,
-            "reply": 20,
-            "quote": 53,
-            "view": 156930
+            "reply": 21,
+            "quote": 54,
+            "view": 157214
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -109,11 +109,11 @@
           "created_at": "Fri Dec 11 04:34:06 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 1479,
+            "like": 1480,
             "retweet": 280,
-            "reply": 33,
+            "reply": 35,
             "quote": 12,
-            "view": 30802
+            "view": 30923
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -124,7 +124,7 @@
           "text_zh": "RT @SHIFTUP_Corp: @UNBND_Official 与 @shinji_mikami 刚刚在@thegameawards上公布了3个新项目！\n\n• 《LUFONA：里奥尔的夜曲》\n• Codenam…"
         }
       ],
-      "topic": "该账号今日关注TGA公布的三上真司新作及LUFONA等游戏项目。"
+      "topic": "关注TGA新作公布：三上真司《Project Sanguis》及《LUFONA》等三款游戏。"
     },
     {
       "handle": "_yoojoonseok",
@@ -148,7 +148,7 @@
             "retweet": 8,
             "reply": 2,
             "quote": 0,
-            "view": 1345
+            "view": 1352
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "Jason 遇见了 Jason，还有 Lucia\n很高兴再次见到你\n恭喜获奖，实至名归！\n#TheGameAwards"
@@ -165,7 +165,7 @@
             "retweet": 83,
             "reply": 4,
             "quote": 4,
-            "view": 97193
+            "view": 97407
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -185,15 +185,15 @@
           "metrics": {
             "like": 456,
             "retweet": 64,
-            "reply": 5,
+            "reply": 6,
             "quote": 0,
-            "view": 10791
+            "view": 10829
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
-            "handle": "SHIFTUP_Corp",
-            "text": "UNBOUND's first title is LUFONA: Lior's Nocturne, a 3D action-puzzle adventure directed by Sosuke Honda!\n\nFollow @PlayLufona to learn more about the game!",
-            "url": "https://x.com/SHIFTUP_Corp/status/2131220960334512474"
+            "handle": null,
+            "text": "",
+            "url": ""
           },
           "text_zh": "RT @SHIFTUP_Corp：UNBOUND的首部作品是《LUFONA: 里奥尔的夜曲》，这是一款由本田宗介执导的3D动作解谜冒险游戏！\n\n关注 @PlayLuf…"
         },
@@ -209,7 +209,7 @@
             "retweet": 47,
             "reply": 1,
             "quote": 3,
-            "view": 8385
+            "view": 8389
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -231,7 +231,7 @@
             "retweet": 93,
             "reply": 1,
             "quote": 2,
-            "view": 14106
+            "view": 14119
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -253,7 +253,7 @@
             "retweet": 111,
             "reply": 0,
             "quote": 9,
-            "view": 62683
+            "view": 62763
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -275,7 +275,7 @@
             "retweet": 39,
             "reply": 0,
             "quote": 1,
-            "view": 36882
+            "view": 36894
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -293,11 +293,11 @@
           "created_at": "Fri Dec 11 02:52:44 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 431,
+            "like": 430,
             "retweet": 174,
             "reply": 0,
             "quote": 14,
-            "view": 51652
+            "view": 51693
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -341,7 +341,7 @@
             "retweet": 9,
             "reply": 0,
             "quote": 1,
-            "view": 13162
+            "view": 13173
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -363,7 +363,7 @@
             "retweet": 7,
             "reply": 0,
             "quote": 0,
-            "view": 12744
+            "view": 12755
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -385,7 +385,7 @@
             "retweet": 48,
             "reply": 3,
             "quote": 2,
-            "view": 11976
+            "view": 12006
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -407,7 +407,7 @@
             "retweet": 12,
             "reply": 0,
             "quote": 1,
-            "view": 16045
+            "view": 16056
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -429,7 +429,7 @@
             "retweet": 53,
             "reply": 1,
             "quote": 2,
-            "view": 8204
+            "view": 8205
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -451,7 +451,7 @@
             "retweet": 16,
             "reply": 0,
             "quote": 0,
-            "view": 11105
+            "view": 11120
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -473,7 +473,7 @@
             "retweet": 40,
             "reply": 1,
             "quote": 2,
-            "view": 32401
+            "view": 32422
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -495,7 +495,7 @@
             "retweet": 12,
             "reply": 0,
             "quote": 0,
-            "view": 1737
+            "view": 1758
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -517,7 +517,7 @@
             "retweet": 8,
             "reply": 3,
             "quote": 0,
-            "view": 2373
+            "view": 2381
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -539,7 +539,7 @@
             "retweet": 131,
             "reply": 7,
             "quote": 25,
-            "view": 144009
+            "view": 144113
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -561,7 +561,7 @@
             "retweet": 6,
             "reply": 2,
             "quote": 0,
-            "view": 944
+            "view": 950
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -583,7 +583,7 @@
             "retweet": 29,
             "reply": 6,
             "quote": 0,
-            "view": 3575
+            "view": 3583
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "来自 @TheGameAwards 的重磅消息！🎉\n\n今天，我们非常激动地揭晓 3 款由 @UNBND_Official 开发、@SHIFTUP_Corp 发行的全新 IP：\n• LUFONA: Lior's Nocturne\n• Codename: Rain\n• Project Sanguis\n\n发行我们的首批全新 IP 是一个令人振奋的新篇章。为这一里程碑感到自豪，感谢所有团队和合作伙伴，并对未来充满期待！\n\n#TheGameAwards #SHIFTUP #UNBOUND #LUFONA #CodenameRain #ProjectSanguis"

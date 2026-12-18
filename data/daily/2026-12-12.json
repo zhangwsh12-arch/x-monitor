@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-18T05:19:02.264747+08:00",
+  "generated_at": "2026-12-19T05:13:52.949188+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -25,7 +25,7 @@
             "retweet": 57,
             "reply": 3,
             "quote": 0,
-            "view": 6313
+            "view": 6357
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -47,7 +47,7 @@
             "retweet": 7,
             "reply": 0,
             "quote": 0,
-            "view": 3316
+            "view": 3324
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -69,7 +69,7 @@
             "retweet": 8,
             "reply": 1,
             "quote": 0,
-            "view": 4125
+            "view": 4163
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -80,7 +80,7 @@
           "text_zh": "转发 @PlayLufona：探索一座紧凑却层次丰富的城堡，隐藏路线、传送房间与钟楼尖塔交织其中，机关会响应利奥的……"
         }
       ],
-      "topic": "该账号今日集中转发《剑星》多平台上线及《黑之书》新作宣传内容。"
+      "topic": "该账号今日聚焦《剑星》多平台上线及《黑之书》新作宣传。"
     },
     {
       "handle": "_yoojoonseok",
@@ -104,7 +104,7 @@
             "retweet": 15,
             "reply": 0,
             "quote": 0,
-            "view": 1404
+            "view": 1439
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -115,7 +115,7 @@
           "text_zh": "RT @PlayLufona：一场秘密仪式正在进行，而光之子民正是祭品。每一次奔跑都是与时钟尖塔的赛跑：规划……"
         }
       ],
-      "topic": "该账号今日在转发讨论游戏《光之子民》的秘密仪式与时钟尖塔赛跑玩法。"
+      "topic": "该账号今日在转发讨论游戏《光之子民》中的秘密仪式与限时奔跑玩法。"
     },
     {
       "handle": "hsyoo___",

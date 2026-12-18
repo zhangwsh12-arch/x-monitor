@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-18T05:19:02.264747+08:00",
+  "generated_at": "2026-12-19T05:13:52.949188+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -33,11 +33,11 @@
           "created_at": "Tue Dec 08 12:10:53 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 3082,
-            "retweet": 337,
+            "like": 3085,
+            "retweet": 339,
             "reply": 65,
             "quote": 42,
-            "view": 148831
+            "view": 149442
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -55,11 +55,11 @@
           "created_at": "Tue Dec 08 09:30:07 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 775,
+            "like": 774,
             "retweet": 178,
             "reply": 3,
             "quote": 85,
-            "view": 357097
+            "view": 357407
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-19T05:13:52.949188+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 1,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2133843199932428616",
+          "kind": "quote",
+          "url": "https://x.com/_yoojoonseok/status/2133843199932428616",
+          "text": "Glow by Nature. Disappear by Choice\n\n#LUFONA #UNBOUND #SHIFTUP",
+          "created_at": "Fri Dec 18 08:33:58 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 9,
+            "retweet": 0,
+            "reply": 0,
+            "quote": 0,
+            "view": 335
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "PlayLufona",
+            "text": "In LUFONA: Lior's Nocturne, light is both your greatest weapon and your greatest risk. \nRemain unseen while hidden in darkness, then strategically reveal yourself to attack, manipulate the environment, and navigate encounters.\n\nLearn more at https://t.co/DSz49MGhFu https://t.co/tJu6VQMCbG",
+            "url": "https://x.com/PlayLufona/status/2133838497635348947"
+          },
+          "text_zh": "天生闪耀，随心隐现\n\n#LUFONA #UNBOUND #SHIFTUP"
+        }
+      ],
+      "topic": "该账号今日在推广LUFONA品牌，主打“天生闪耀，随心隐现”的UNBOUND SHIFTUP产品。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "LUFONA",
+        "三上真司新作",
+        "Switch 2",
+        "剑星",
+        "游戏大奖"
+      ],
+      "_yoojoonseok": [
+        "LUFONA",
+        "SHIFT UP",
+        "三上真司新作",
+        "NIKKE周边",
+        "游戏大奖"
+      ]
+    },
+    "common": [
+      "LUFONA",
+      "三上真司新作",
+      "游戏大奖"
+    ]
+  }
+}
