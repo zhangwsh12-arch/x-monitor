@@ -1,4 +1,4 @@
-"""公共工具：配置加载、KST 时区、TwitterAPI.io 客户端、路径、日志。"""
+"""公共工具：配置加载、KST 时区、X 时间线客户端、路径、日志。"""
 import json
 import os
 import sys
@@ -88,13 +88,15 @@ def write_json(path: Path, obj) -> None:
         json.dump(obj, f, ensure_ascii=False, indent=2)
 
 
-# ---------- TwitterAPI.io 客户端 ----------
+# ---------- X 时间线客户端 ----------
 TWITTERAPI_BASE = "https://api.twitterapi.io"
 
 
 class TwitterApiClient:
     def __init__(self, api_key: str | None = None):
         self.api_key = api_key or os.getenv("TWITTERAPI_IO_KEY", "")
+        # 显式传入的旧版密钥始终只用于原接口。
+        self.sorsa_key = "" if api_key else os.getenv("SORSA_API_KEY", "").strip()
         self.session = None  # lazy import requests
 
     def _get(self, path: str, params: dict) -> dict:
@@ -122,7 +124,61 @@ class TwitterApiClient:
                 backoff *= 2
         return {}
 
+    @staticmethod
+    def _sorsa_tweet(t: dict) -> dict:
+        """保留 fetch.simplify 所需的字段和原文，ID 全程按字符串传递。"""
+        if not isinstance(t, dict) or not str(t.get("id") or "").isdigit():
+            raise ValueError("Sorsa 返回的推文缺少有效 ID")
+        tid = str(t["id"])
+        user = t.get("user") or {}
+        handle = user.get("username") if isinstance(user, dict) else None
+        tweet = {
+            "id": tid, "createdAt": t.get("created_at"), "lang": t.get("lang"),
+            "url": f"https://x.com/{handle or 'i'}/status/{tid}",
+            "author": {"userName": handle}, "text": t.get("full_text") or "",
+            "isReply": bool(t.get("is_reply")),
+            "likeCount": t.get("likes_count") or 0,
+            "retweetCount": t.get("retweet_count") or 0,
+            "replyCount": t.get("reply_count") or 0,
+            "quoteCount": t.get("quote_count") or 0,
+            "viewCount": t.get("view_count") or 0,
+        }
+        for src, dst in (("retweeted_status", "retweeted_tweet"), ("quoted_status", "quoted_tweet")):
+            nested = t.get(src)
+            if isinstance(nested, dict) and nested.get("id"):
+                tweet[dst] = TwitterApiClient._sorsa_tweet(nested)
+        return tweet
+
+    def _sorsa_page(self, handle: str, cursor: str, replies: bool) -> dict:
+        import requests
+        if self.session is None:
+            self.session = requests.Session()
+        body = {"username": handle.lstrip("@"), "type": "posts", "with_replies": replies}
+        if cursor:
+            body["next_cursor"] = cursor
+        # 每页消耗一次额度。超时可能已计费，不自动重试或切换数据源。
+        r = self.session.post(
+            "https://api.sorsa.io/v3/user-tweets",
+            headers={"ApiKey": self.sorsa_key}, json=body,
+            timeout=20, allow_redirects=False,
+        )
+        if r.status_code != 200:
+            raise RuntimeError(f"Sorsa HTTP {r.status_code}")
+        data = r.json()
+        if not isinstance(data, dict) or not isinstance(data.get("tweets"), list):
+            raise ValueError("Sorsa 时间线返回格式异常")
+        nxt = data.get("next_cursor") or ""
+        if not isinstance(nxt, str) or (nxt and nxt == cursor):
+            raise ValueError("Sorsa 下一页游标无效")
+        return {
+            "tweets": [self._sorsa_tweet(t) for t in data["tweets"]],
+            "has_next_page": bool(nxt), "next_cursor": nxt,
+            "status": "success", "code": 200, "message": None,
+        }
+
     def last_tweets(self, user_name: str, cursor: str = "", include_replies: bool = False) -> dict:
+        if self.sorsa_key:
+            return self._sorsa_page(user_name, cursor, include_replies)
         raw = self._get(
             "/twitter/user/last_tweets",
             {"userName": user_name, "cursor": cursor,
