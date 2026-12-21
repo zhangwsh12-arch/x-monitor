@@ -9,6 +9,7 @@ from pathlib import Path
 
 from common import DAILY_DIR, DATA_DIR, load_accounts, log, read_json
 from fetch import parse_created_at
+from topics import classify_item, normalize_analysis
 
 BEIJING = timezone(timedelta(hours=8))
 
@@ -83,8 +84,8 @@ def _beijing_now(now: datetime | None) -> datetime:
     return current.astimezone(BEIJING)
 
 
+# 仅用于 _description 里的 Eve→伊芙 替换；分类统一交给 topics.classify_item。
 _DAILY_TOPIC = re.compile(r"(?i)(?<![a-z])stellar\s*blade(?![a-z])|剑星|劍星|스텔라\s*블레이드|ステラーブレイド")
-_NIKKE_TOPIC = re.compile(r"(?i)(?<![a-z])nikke(?![a-z])|勝利の女神|승리의\s*여신")
 
 
 def _visible(text: str) -> str:
@@ -112,28 +113,8 @@ def _chinese(text: str) -> str:
 
 
 def _topic(item: dict) -> str:
-    source = item.get("source_tweet") or {}
-    parent = item.get("reply_parent") or {}
-    evidence = ((parent.get("text") or "") + " " + (item.get("text") or "")) if item["kind"] == "reply" else (
-        source.get("text") or "") if item["kind"] == "retweet" else (
-        (item.get("text") or "") + " " + (source.get("text") or ""))
-    evidence = re.sub(r"https?://\S+|@[A-Za-z0-9_]+", " ", evidence)
-    tags = parent.get("hashtags") or []
-    if isinstance(tags, list) and item["kind"] == "reply":
-        evidence += " " + " ".join(tag for tag in tags if isinstance(tag, str))
-    stellar, nikke = bool(_DAILY_TOPIC.search(evidence)), bool(_NIKKE_TOPIC.search(evidence))
-    if item["kind"] == "retweet" and not (stellar or nikke):
-        handle = (source.get("handle") or "").lower()
-        stellar, nikke = handle == "stellarblade", handle.startswith("nikke_")
-    if stellar and not nikke:
-        return "《剑星》"
-    if nikke and not stellar:
-        # 日报分类行与《剑星》统一书名号；周报 analysis 与译文正文仍按术语规范写 NIKKE。
-        return "《NIKKE》"
-    event = re.search(r"(?i)\bG-STAR\s*(20\d{2})\b", evidence)
-    if event:
-        return f"G-STAR {event.group(1)}"
-    return "互动回复" if item["kind"] == "reply" else "其他动态"
+    """与周报分组标题共用同一套作品名口径（见 topics.py）。"""
+    return classify_item(item)
 
 
 def _daily_llm(item: dict) -> str:
@@ -606,7 +587,8 @@ def build_weekly_markdown(
                 f"引用 {c['quote']} / 回复 {c['reply']}"
             )
         lines.append("")
-    lines.append(analysis)
+    # 双保险：即使周报正文来自旧缓存或模型没遵守书名号规则，推送前也统一分组标题。
+    lines.append(normalize_analysis(analysis))
     lines.append("")
     lines.append(f"> 🏠 看板首页：[x-monitor↗]({base}/)")
     return "\n".join(lines)

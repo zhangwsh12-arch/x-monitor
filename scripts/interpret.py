@@ -4,6 +4,7 @@ import json
 import os
 
 from common import log
+from topics import normalize_analysis
 
 
 # 看板中文译名统一口径：仅作用于模型生成的中文内容，不改动原始推文。
@@ -220,7 +221,7 @@ def interpret_weekly(daily_snapshots: list[dict], monitored: list[dict] | None =
         "要求：\n"
         "1. 账号名称必须严格使用输入中给出的昵称，禁止输出任何 @账号ID。\n"
         "2. 不要重复「本周概览」里已有的原创/转发/引用/回复条数统计，只描述内容本身。\n"
-        "3. 当某账号围绕多个作品/主题有多条动态时，必须按作品分组（如《剑星》、NIKKE），"
+        "3. 当某账号围绕多个作品/主题有多条动态时，必须按作品分组（如《剑星》、《NIKKE》），"
         "同一作品的多条用 ① ② ③ 逐条列出，不同组之间空一行；不要所有动态平铺成一大段。\n"
         "4. 用具体、可感知的语言描述该账号本周实际发了/转了什么：点名具体游戏、作品、角色、活动、公告，"
         "或说明转发的是谁的什么内容。不要用『数条XX资讯』『若干动态』这类一笔带过的表述。\n"
@@ -229,8 +230,11 @@ def interpret_weekly(daily_snapshots: list[dict], monitored: list[dict] | None =
         "6. 若本周该账号无任何新增内容，该账号下写「- 本周无更新」。\n"
         "7. 每条动态控制在 60 字以内（一行能看完）。\n"
         "8. 语言精炼、干货、可直接阅读；总长度控制在 600 字以内。\n"
-        "9. 术语规范：Stellar Blade 统一译为《剑星》，禁止用《星刃》；NIKKE 直接使用英文 NIKKE，不要写成《妮姬》或《胜利女神：妮姬》。\n"
-        "10. 账号之间用纯文本横线 ———— 分隔，不要用 > 引用块格式（企微引用块会带左侧竖线）。"
+        "9. 术语规范：Stellar Blade 统一译为《剑星》，禁止用《星刃》；正文中的 NIKKE 保留英文不译，不要写成《妮姬》或《胜利女神：妮姬》。\n"
+        "10. 账号之间用纯文本横线 ———— 分隔，不要用 > 引用块格式（企微引用块会带左侧竖线）。\n"
+        "11. 分组标题统一：作品/游戏名一律加书名号《》，如《剑星》《NIKKE》《LUFONA》《Pragmata》"
+        "《Project Sanguis》《Codename: Rain》；「其他」等非作品分类不加书名号；"
+        "同一作品只用规范短名（LUFONA 系列统一写《LUFONA》），不要写副标题或全名。"
     )
     analysis = _chat([
         {"role": "system", "content": prompt},
@@ -248,4 +252,5 @@ def interpret_weekly(daily_snapshots: list[dict], monitored: list[dict] | None =
     for handle, name in display_names.items():
         analysis = analysis.replace(f"@{handle}", name)
 
-    return normalize_terms(analysis)
+    # 落盘与渲染前统一分组标题口径：周报推送、周报网页、data/weekly/*.json 三处一致。
+    return normalize_terms(normalize_analysis(analysis))
