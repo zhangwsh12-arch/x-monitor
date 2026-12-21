@@ -23,7 +23,7 @@ def classify(t: dict) -> str:
     """原创 / 转发 / 引用。"""
     if t.get("retweeted_tweet"):
         return "retweet"
-    if t.get("quoted_tweet"):
+    if t.get("quoted_tweet") or t.get("isQuote"):
         return "quote"
     if t.get("isReply"):
         return "reply"
@@ -67,55 +67,90 @@ def simplify(t: dict, kind: str) -> dict:
                 "text": (src.get("text") or "").strip(),
                 "url": src.get("url"),
             }
+            break  # 转发优先保留被转来源，不能被引用对象覆盖。
     return item
 
 
-def fetch_account(client: TwitterApiClient, handle: str, last_seen_id: str | None,
-                  since: datetime, max_pages: int = 40) -> tuple[list[dict], str | None]:
-    """回看 since 后的所有内容；若漏跑多日，还要读到旧游标才可前移游标。"""
-    if since.tzinfo is None:
-        raise ValueError("since 必须带时区")
+def _fetch_timeline(client: TwitterApiClient, handle: str, last_seen_id: str | None,
+                    since: datetime, include_replies: bool,
+                    max_pages: int) -> tuple[list[dict], str | None]:
+    """每条时间线使用自己的分页游标，不能混用 tweets 与 replies 的游标。"""
     collected: list[dict] = []
     seen_ids: set[str] = set()
+    seen_cursors: set[str] = {""}
     cursor = ""
     newest_id = last_seen_id
+    label = "tweets-and-replies" if include_replies else "tweets"
     for _ in range(max_pages):
-        resp = client.last_tweets(handle, cursor=cursor, include_replies=True)
+        resp = client.last_tweets(handle, cursor=cursor, include_replies=include_replies)
         status = resp.get("status")
         if (status is False or
                 (isinstance(status, str) and status.lower() in ("error", "failed", "fail")) or
                 resp.get("code") not in (None, 0, 200, "0", "200")):
-            raise RuntimeError(f"@{handle} 接口返回失败状态: {status}, code={resp.get('code')}")
-        tweets = resp.get("tweets") or []
+            raise RuntimeError(f"@{handle} {label} 接口返回失败状态")
+        tweets = resp.get("tweets")
+        if not isinstance(tweets, list):
+            raise ValueError(f"@{handle} {label} 缺少 tweets 数组")
         if not tweets:
             if resp.get("has_next_page"):
-                raise RuntimeError(f"@{handle} 当前页为空但接口仍提示有下一页")
+                raise RuntimeError(f"@{handle} {label} 当前页为空但仍提示有下一页")
             break
-        reached_boundary = False
+        page_dates = []
+        boundary_flags = []
+        # 整页检查，避免旧置顶帖排在第一条时提前停止漏掉后面的新动态。
         for t in tweets:
             tid = str(t.get("id") or "")
             created = parse_created_at(t.get("createdAt", ""))
-            if not tid or not created or created.tzinfo is None:
-                raise ValueError(f"@{handle} 返回缺少 ID 或有效 createdAt 的动态，停止归档")
-            # 最近的帖即使已越过游标也需重读，以补收 API 延迟出现的动态；
-            # 旧游标在回看窗口之外时继续翻页，避免调度延迟造成整日遗漏。
-            if created < since and (not last_seen_id or tweet_id_num(tid) <= tweet_id_num(last_seen_id)):
-                reached_boundary = True
-                break
+            if not tid.isdigit() or not created or created.tzinfo is None:
+                raise ValueError(f"@{handle} 返回缺少有效 ID/createdAt 的动态，停止归档")
+            old = created < since and (not last_seen_id or
+                                       tweet_id_num(tid) <= tweet_id_num(last_seen_id))
+            if not t.get("isPinned"):
+                page_dates.append(created)
+                boundary_flags.append(old)
+            if old:
+                continue
             if tid not in seen_ids:
                 collected.append(simplify(t, classify(t)))
                 seen_ids.add(tid)
             if not newest_id or tweet_id_num(tid) > tweet_id_num(newest_id):
                 newest_id = tid
+        # 仅在非置顶帖顺序可验证且页尾越过边界时，确认此时间线回看完成。
+        ordered = all(a >= b for a, b in zip(page_dates, page_dates[1:]))
+        reached_boundary = bool(boundary_flags and boundary_flags[-1] and ordered)
         if reached_boundary or not resp.get("has_next_page"):
             break
         next_cursor = resp.get("next_cursor") or ""
-        if not next_cursor or next_cursor == cursor:
-            raise RuntimeError(f"@{handle} 分页未结束但缺少有效下一页游标")
+        if not isinstance(next_cursor, str) or not next_cursor or next_cursor in seen_cursors:
+            raise RuntimeError(f"@{handle} {label} 分页未结束但游标缺失或循环")
+        seen_cursors.add(next_cursor)
         cursor = next_cursor
     else:
-        raise RuntimeError(f"@{handle} 达到 {max_pages} 页上限，尚未确认抓取边界；不更新游标")
+        raise RuntimeError(f"@{handle} {label} 达到 {max_pages} 页上限；不更新游标")
     return collected, newest_id
+
+
+def fetch_account(client: TwitterApiClient, handle: str, last_seen_id: str | None,
+                  since: datetime, max_pages: int = 40) -> tuple[list[dict], str | None]:
+    """两条时间线分别完整回看，再按管理层外层事件 ID 合并；任一失败整体停止。"""
+    if since.tzinfo is None:
+        raise ValueError("since 必须带时区")
+    if max_pages < 1:
+        raise ValueError("max_pages 必须大于 0")
+    merged: dict[str, dict] = {}
+    newest_id = last_seen_id
+    for include_replies in (False, True):
+        items, newest = _fetch_timeline(client, handle, last_seen_id, since,
+                                       include_replies, max_pages)
+        for item in items:
+            key = str(item["id"])
+            merged[key] = {**merged.get(key, {}), **item}
+        if newest and (not newest_id or tweet_id_num(newest) > tweet_id_num(newest_id)):
+            newest_id = newest
+    items = sorted(merged.values(),
+                   key=lambda it: (parse_created_at(it["created_at"]), tweet_id_num(it["id"])),
+                   reverse=True)
+    return items, newest_id
 
 
 def run_fetch(since: datetime) -> dict:
