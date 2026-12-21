@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-21T11:26:05.384578+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 2,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2134670698501271829",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2134670698501271829",
+          "text": "RT @LufonaJP: 永遠の夜に囚われた城。その回廊には、奇妙な謎が潜み、不思議な存在が行き交う。\n\n『LUFONA：リオルと夜の城』は、Steam、PS5、Xbox Series X|S、Nintendo Switch 2向けに2027年発売予定。\n\n今すぐウィッシュリ…",
+          "created_at": "Sun Dec 20 15:22:09 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 4,
+            "reply": 0,
+            "quote": 0,
+            "view": 13
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "LufonaJP",
+            "text": "永遠の夜に囚われた城。その回廊には、奇妙な謎が潜み、不思議な存在が行き交う。\n\n『LUFONA：リオルと夜の城』は、Steam、PS5、Xbox Series X|S、Nintendo Switch 2向けに2027年発売予定。\n\n今すぐウィッシュリストに追加しよう！\nhttps://t.co/KI9VI2YaoH https://t.co/mxIFRaImpM",
+            "url": "https://x.com/LufonaJP/status/2134650035061305415"
+          },
+          "text_zh": "RT @LufonaJP: 被永恒之夜囚禁的城堡。在那回廊之中，潜藏着奇妙的谜团，不可思议的存在来来往往。\n\n《LUFONA：里奥尔与夜之城堡》预计将于2027年在Steam、PS5、Xbox Series X|S、Nintendo Switch 2平台发售。\n\n立即加入愿望单…"
+        },
+        {
+          "id": "2134653258480435707",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2134653258480435707",
+          "text": "RT @PlayLufona: Curious secrets and mysterious beings roam the halls of a castle trapped in eternal night.\n\nLUFONA: Lior's Nocturne release…",
+          "created_at": "Sun Dec 20 14:12:51 +0000 2026",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 27,
+            "reply": 0,
+            "quote": 0,
+            "view": 13
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "PlayLufona",
+            "text": "Curious secrets and mysterious beings roam the halls of a castle trapped in eternal night.\n\nLUFONA: Lior's Nocturne releases on Steam, PS5, XBOX Series X|S, and Nintendo Switch 2 in 2027.\n\nWishlist LUFONA: Lior's Nocturne now! https://t.co/DSz49MFJPW https://t.co/GBJhajcR6K",
+            "url": "https://x.com/PlayLufona/status/2134650024214581343"
+          },
+          "text_zh": "RT @PlayLufona: 奇妙的秘密与神秘的存在游荡在一座被永恒之夜囚禁的城堡的回廊中。\n\n《LUFONA：里奥尔的夜曲》发售…"
+        }
+      ],
+      "topic": "该账号在转发推广奇幻冒险游戏《LUFONA》系列，关注其2027年多平台发售。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "LUFONA新作",
+        "SHIFT UP发行",
+        "TGA新作公布",
+        "剑星Switch2",
+        "三上真司新作"
+      ],
+      "_yoojoonseok": [
+        "LUFONA新作",
+        "SHIFT UP发行",
+        "NIKKE周边",
+        "TGA获奖",
+        "三上真司新作"
+      ]
+    },
+    "common": [
+      "LUFONA新作",
+      "SHIFT UP发行",
+      "三上真司新作"
+    ]
+  }
+}

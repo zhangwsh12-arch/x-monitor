@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-19T05:13:52.949188+08:00",
+  "generated_at": "2026-12-21T11:26:05.384578+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,17 +21,17 @@
           "created_at": "Sun Dec 13 04:14:12 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 13820,
+            "like": 0,
             "retweet": 1491,
-            "reply": 127,
-            "quote": 111,
-            "view": 417084
+            "reply": 0,
+            "quote": 0,
+            "view": 1667
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
-            "handle": null,
-            "text": "",
-            "url": ""
+            "handle": "yokotaro",
+            "text": "こんにちは。ゲーム業界の寄生虫、ヨコオタロウです。ホッホッホー",
+            "url": "https://x.com/yokotaro/status/2131917997455614049"
           },
           "text_zh": "RT @yokotaro: 大家好，我是游戏行业的寄生虫，横尾太郎。呵呵呵～"
         }
@@ -56,11 +56,11 @@
           "created_at": "Sun Dec 13 14:24:02 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 149,
+            "like": 0,
             "retweet": 9,
             "reply": 0,
             "quote": 0,
-            "view": 2651
+            "view": 14
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-19T05:13:52.949188+08:00",
+  "generated_at": "2026-12-21T11:26:05.384578+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,11 +21,11 @@
           "created_at": "Sat Dec 12 00:48:03 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 492,
+            "like": 0,
             "retweet": 57,
-            "reply": 3,
+            "reply": 0,
             "quote": 0,
-            "view": 6357
+            "view": 1832
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -43,11 +43,11 @@
           "created_at": "Sat Dec 12 00:47:59 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 37,
+            "like": 0,
             "retweet": 7,
             "reply": 0,
             "quote": 0,
-            "view": 3324
+            "view": 0
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -65,11 +65,11 @@
           "created_at": "Sat Dec 12 00:46:34 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 48,
+            "like": 0,
             "retweet": 8,
-            "reply": 1,
+            "reply": 0,
             "quote": 0,
-            "view": 4163
+            "view": 0
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -80,7 +80,7 @@
           "text_zh": "转发 @PlayLufona：探索一座紧凑却层次丰富的城堡，隐藏路线、传送房间与钟楼尖塔交织其中，机关会响应利奥的……"
         }
       ],
-      "topic": "该账号今日聚焦《剑星》多平台上线及《黑之书》新作宣传。"
+      "topic": "该账号今日关注《剑星》多平台上线及《黑之书》等游戏宣传。"
     },
     {
       "handle": "_yoojoonseok",
@@ -100,11 +100,11 @@
           "created_at": "Fri Dec 11 23:14:51 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 93,
+            "like": 0,
             "retweet": 15,
             "reply": 0,
             "quote": 0,
-            "view": 1439
+            "view": 0
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-19T05:13:52.949188+08:00",
+  "generated_at": "2026-12-21T11:26:05.384578+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -21,11 +21,11 @@
           "created_at": "Wed Dec 16 03:12:32 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 6829,
-            "retweet": 313,
-            "reply": 119,
-            "quote": 13,
-            "view": 129465
+            "like": 0,
+            "retweet": 315,
+            "reply": 0,
+            "quote": 0,
+            "view": 1585
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -43,11 +43,11 @@
           "created_at": "Wed Dec 16 03:12:16 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 5514,
-            "retweet": 496,
-            "reply": 131,
-            "quote": 46,
-            "view": 154642
+            "like": 0,
+            "retweet": 498,
+            "reply": 0,
+            "quote": 0,
+            "view": 1071
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -65,11 +65,11 @@
           "created_at": "Wed Dec 16 03:12:01 +0000 2026",
           "lang": "en",
           "metrics": {
-            "like": 2557,
-            "retweet": 254,
-            "reply": 69,
-            "quote": 10,
-            "view": 66087
+            "like": 0,
+            "retweet": 255,
+            "reply": 0,
+            "quote": 0,
+            "view": 1130
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -80,7 +80,7 @@
           "text_zh": "RT @StellarBlade：《剑星》Nintendo Switch 2 版新增了全新画面模式，让你可以优先选择自己最看重的……"
         }
       ],
-      "topic": "关注《Pragmata》销量破300万及《剑星》Switch 2版画面模式更新。"
+      "topic": "该账号今日关注《Pragmata》销量破300万及《剑星》Switch 2版画面模式更新。"
     },
     {
       "handle": "_yoojoonseok",

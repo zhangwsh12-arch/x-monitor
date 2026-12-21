@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-19T05:13:52.949188+08:00",
+  "generated_at": "2026-12-21T11:26:05.384578+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -33,11 +33,11 @@
           "created_at": "Mon Dec 14 00:02:07 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 796,
+            "like": 0,
             "retweet": 77,
-            "reply": 4,
-            "quote": 7,
-            "view": 20512
+            "reply": 0,
+            "quote": 0,
+            "view": 16
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -48,7 +48,7 @@
           "text_zh": "RT @code_alchemy：NIKKE黏土人系列中，布兰也加入后，空间已经占得差不多了（＾ω＾） https://t.co/QhEL8d215u"
         }
       ],
-      "topic": "关注NIKKE黏土人系列收藏，布兰加入后空间已近饱和。"
+      "topic": "关注NIKKE黏土人系列收藏，布兰加入后展示空间已接近饱和。"
     },
     {
       "handle": "hsyoo___",

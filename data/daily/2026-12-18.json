@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-19T05:13:52.949188+08:00",
+  "generated_at": "2026-12-21T11:26:05.384578+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -34,10 +34,10 @@
           "lang": "en",
           "metrics": {
             "like": 9,
-            "retweet": 0,
+            "retweet": 1,
             "reply": 0,
             "quote": 0,
-            "view": 335
+            "view": 402
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -48,7 +48,7 @@
           "text_zh": "天生闪耀，随心隐现\n\n#LUFONA #UNBOUND #SHIFTUP"
         }
       ],
-      "topic": "该账号今日在推广LUFONA品牌，主打“天生闪耀，随心隐现”的UNBOUND SHIFTUP产品。"
+      "topic": "该账号今日在推广LUFONA与SHIFTUP合作的UNBOUND系列，主打“天生闪耀，随心隐现”概念。"
     },
     {
       "handle": "hsyoo___",
