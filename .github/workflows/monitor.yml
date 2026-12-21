@@ -2,8 +2,8 @@ name: X Account Monitor
 
 on:
   schedule:
-    # 日报：北京时间次日 01:23 = UTC 17:23；从 03:48 到 00:23 的中间档，非整点
-    - cron: "23 17 * * *"
+    # 日报：北京时间每天 05:23 = UTC 前一天 21:23；避开整点，实际执行仍可能延迟
+    - cron: "23 21 * * *"
     # 周报：KST 周一 11:00 = UTC 周一 02:00
     - cron: "0 2 * * 1"
   workflow_dispatch:
