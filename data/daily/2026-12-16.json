@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-22T10:44:33.247264+08:00",
+  "generated_at": "2026-12-23T09:28:37.797014+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -25,7 +25,7 @@
             "retweet": 315,
             "reply": 0,
             "quote": 0,
-            "view": 1594
+            "view": 1596
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -47,7 +47,7 @@
             "retweet": 498,
             "reply": 0,
             "quote": 0,
-            "view": 1077
+            "view": 1079
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -69,7 +69,7 @@
             "retweet": 255,
             "reply": 0,
             "quote": 0,
-            "view": 1136
+            "view": 1138
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -80,7 +80,7 @@
           "text_zh": "RT @StellarBlade：《剑星》Nintendo Switch 2 版新增了全新画面模式，让你可以优先选择自己最看重的……"
         }
       ],
-      "topic": "关注Pragmata销量破300万及《剑星》Switch 2版新增画面模式。"
+      "topic": "关注《Pragmata》销量破300万及《剑星》Switch 2版新增画面模式。"
     },
     {
       "handle": "_yoojoonseok",
