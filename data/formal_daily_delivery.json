@@ -228,7 +228,7 @@
     },
     "2026-12-24": {
       "date": "2026-12-24",
-      "status": "reserved",
+      "status": "sending",
       "updates": 1,
       "run_token": "51701745986:1",
       "archive_sha256": "a6e0d376c97a4fbfede96d4b84e568f8fa86da2d48e7262b0ec288f8b685c15f",
@@ -236,10 +236,10 @@
         {
           "text": "# 📈 X 账号动态日报 · 2026-12-24\n> 覆盖 2026-12-24 00:00—24:00 · 北京时间\n\n## 📊 本期概览\n- **金亨泰**：原创 0 / 转发 0 / 引用 0 / 回复 0\n- **Jason**：原创 0 / 转发 0 / 引用 0 / 回复 0\n- **Yoo**：原创 1 / 转发 0 / 引用 0 / 回复 0\n\n## 📌 主要内容\n\n**金亨泰**\n- 当日无更新\n\n──────────\n\n**Jason**\n- 当日无更新\n\n──────────\n\n**Yoo**\n\n**《NIKKE》**\n- ① 发布原创帖，提到：祝大家圣诞快乐，希望明年对所有人都更温暖一些，新年快乐。\n\n> 🏠 看板首页：[x-monitor↗](https://zhangwsh12-arch.github.io/x-monitor/)",
           "sha256": "06e13a139982f42acdbf6d531086b32d7fa636e4bf981ee87c28e8483aef8f1f",
-          "status": "reserved"
+          "status": "sending"
         }
       ]
     }
   },
-  "checksum": "c9950dc8f738c5898a228b4919fb967182d241a0ffbe14c80737f9bc56b30af0"
+  "checksum": "673e670103e677e874973dfa1a34ce24ec77cf3329c22da7b3e5592ab41eeb29"
 }
