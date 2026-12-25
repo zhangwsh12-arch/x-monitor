@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-24T09:34:06.521740+08:00",
+  "generated_at": "2026-12-25T09:27:28.686491+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -110,7 +110,7 @@
           "lang": "en",
           "metrics": {
             "like": 0,
-            "retweet": 280,
+            "retweet": 281,
             "reply": 0,
             "quote": 0,
             "view": 1062
@@ -124,7 +124,7 @@
           "text_zh": "RT @SHIFTUP_Corp: @UNBND_Official 与 @shinji_mikami 刚刚在@thegameawards上公布了3个新项目！\n\n• 《LUFONA：里奥尔的夜曲》\n• Codenam…"
         }
       ],
-      "topic": "关注TGA新作公布：LUFONA、三上真司Project Sanguis等三项目。"
+      "topic": "关注TGA新作公布：三上真司新项目及多款2027年发售游戏。"
     },
     {
       "handle": "_yoojoonseok",
@@ -148,7 +148,7 @@
             "retweet": 8,
             "reply": 2,
             "quote": 0,
-            "view": 1377
+            "view": 1379
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "Jason 遇见了 Jason，还有 Lucia\n很高兴再次见到你\n恭喜获奖，实至名归！\n#TheGameAwards"
@@ -184,7 +184,7 @@
           "lang": "en",
           "metrics": {
             "like": 0,
-            "retweet": 64,
+            "retweet": 65,
             "reply": 0,
             "quote": 0,
             "view": 6
@@ -495,7 +495,7 @@
             "retweet": 12,
             "reply": 0,
             "quote": 0,
-            "view": 1795
+            "view": 1797
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -517,7 +517,7 @@
             "retweet": 8,
             "reply": 3,
             "quote": 0,
-            "view": 2411
+            "view": 2414
           },
           "author_handle": "_yoojoonseok",
           "source_tweet": {
@@ -583,7 +583,7 @@
             "retweet": 29,
             "reply": 6,
             "quote": 0,
-            "view": 3606
+            "view": 3609
           },
           "author_handle": "_yoojoonseok",
           "text_zh": "来自 @TheGameAwards 的重磅消息！🎉\n\n今天，我们非常激动地揭晓 3 款由 @UNBND_Official 开发、@SHIFTUP_Corp 发行的全新 IP：\n• LUFONA: Lior's Nocturne\n• Codename: Rain\n• Project Sanguis\n\n发行我们的首批全新 IP 是一个令人振奋的新篇章。为这一里程碑感到自豪，感谢所有团队和合作伙伴，并对未来充满期待！\n\n#TheGameAwards #SHIFTUP #UNBOUND #LUFONA #CodenameRain #ProjectSanguis"

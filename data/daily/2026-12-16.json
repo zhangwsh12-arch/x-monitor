@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-24T09:34:06.521740+08:00",
+  "generated_at": "2026-12-25T09:27:28.686491+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -44,7 +44,7 @@
           "lang": "en",
           "metrics": {
             "like": 0,
-            "retweet": 498,
+            "retweet": 499,
             "reply": 0,
             "quote": 0,
             "view": 1079
@@ -66,7 +66,7 @@
           "lang": "en",
           "metrics": {
             "like": 0,
-            "retweet": 255,
+            "retweet": 256,
             "reply": 0,
             "quote": 0,
             "view": 1138
@@ -80,7 +80,7 @@
           "text_zh": "RT @StellarBlade：《剑星》Nintendo Switch 2 版新增了全新画面模式，让你可以优先选择自己最看重的……"
         }
       ],
-      "topic": "关注《Pragmata》销量破300万及《剑星》Switch 2版新增画面模式。"
+      "topic": "该账号今日关注《Pragmata》销量破300万及《剑星》Switch 2版画面模式更新。"
     },
     {
       "handle": "_yoojoonseok",

@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-25T09:27:28.686491+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 1,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2136103461423095928",
+          "kind": "post",
+          "url": "https://x.com/hsyoo___/status/2136103461423095928",
+          "text": "메리 크리스마스 🎄\n\n내년은 부디 모두에게 조금 더 따뜻한 한 해였으면 좋겠습니다.\n새해 복 많이 받으세요!\n\n #니케 #NIKKE #ニケ #メガニケ https://t.co/mwJJfjJTWU",
+          "created_at": "Thu Dec 24 14:15:26 +0000 2026",
+          "lang": "ko",
+          "metrics": {
+            "like": 1053,
+            "retweet": 176,
+            "reply": 67,
+            "quote": 8,
+            "view": 20860
+          },
+          "author_handle": "hsyoo___",
+          "text_zh": "圣诞快乐 🎄\n\n希望明年对大家来说都是更温暖的一年。\n新年快乐！\n\n#NIKKE #NIKKE #ニケ #メガニケ https://t.co/mwJJfjJTWU"
+        }
+      ],
+      "topic": "@hsyoo___ 今日发布圣诞与新年祝福，向NIKKE玩家送上温暖祝愿。"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "LUFONA新作",
+        "SHIFT UP发行",
+        "三上真司新作",
+        "Switch 2版",
+        "TGA游戏公布"
+      ],
+      "_yoojoonseok": [
+        "LUFONA宣传",
+        "SHIFT UP新作",
+        "NIKKE周边",
+        "TGA获奖",
+        "三上真司恐怖游戏"
+      ],
+      "hsyoo___": [
+        "NIKKE",
+        "节日祝福"
+      ]
+    },
+    "common": [
+      "LUFONA",
+      "SHIFT UP新作"
+    ]
+  }
+}
