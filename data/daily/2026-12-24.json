@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-27T08:56:48.342942+08:00",
+  "generated_at": "2026-12-28T09:21:54.774940+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -45,17 +45,17 @@
           "created_at": "Thu Dec 24 14:15:26 +0000 2026",
           "lang": "ko",
           "metrics": {
-            "like": 1407,
-            "retweet": 234,
-            "reply": 78,
+            "like": 1414,
+            "retweet": 235,
+            "reply": 81,
             "quote": 10,
-            "view": 32045
+            "view": 32916
           },
           "author_handle": "hsyoo___",
           "text_zh": "圣诞快乐 🎄\n\n希望明年对大家来说都是更温暖的一年。\n新年快乐！\n\n#NIKKE #NIKKE #ニケ #メガニケ https://t.co/mwJJfjJTWU"
         }
       ],
-      "topic": "该账号今日在发布圣诞与新年祝福，并附带NIKKE相关话题标签。"
+      "topic": "该账号今日发布圣诞与新年祝福，并关联NIKKE游戏话题。"
     }
   ],
   "keywords": {
