@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-29T11:46:37.857035+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2137562716932063448",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2137562716932063448",
+          "text": "RT @totakeke___: セットや新しいグッズ、新刊のお写真です📸\n印刷所さんから写真も含まれていますので、私も現地で早く拝みたいな…！ https://t.co/rbrIteamZ5",
+          "created_at": "Mon Dec 28 14:54:00 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 43,
+            "reply": 0,
+            "quote": 0,
+            "view": 10
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "totakeke___",
+            "text": "セットや新しいグッズ、新刊のお写真です📸\n印刷所さんから写真も含まれていますので、私も現地で早く拝みたいな…！ https://t.co/rbrIteamZ5",
+            "url": "https://x.com/totakeke___/status/2137490602128552112"
+          },
+          "text_zh": "RT @totakeke___: 这是套装、新周边和新刊的照片📸\n印刷厂发来的照片里也包含这些，我也想尽快在现场亲眼看看啊…！ https://t.co/rbrIteamZ5"
+        }
+      ],
+      "topic": "该账号转发新周边、套装与新刊的印刷厂照片，期待现场亲见。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "剑星",
+        "LUFONA",
+        "游戏大奖",
+        "新作公布",
+        "横尾太郎"
+      ],
+      "_yoojoonseok": [
+        "LUFONA",
+        "SHIFT UP",
+        "NIKKE周边",
+        "游戏大奖",
+        "伊芙雕像"
+      ],
+      "hsyoo___": [
+        "NIKKE",
+        "节日祝福"
+      ]
+    },
+    "common": [
+      "LUFONA",
+      "游戏大奖"
+    ]
+  }
+}
