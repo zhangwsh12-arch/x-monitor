@@ -117,12 +117,17 @@ def _socialdata_time(value: str) -> str:
     return parsed.strftime("%a %b %d %H:%M:%S %z %Y")
 
 
+class UnverifiedTimelineEventError(ValueError):
+    """时间线只给出源作者对象，缺少可确认的本人事件。"""
+
+
 def _socialdata_author_diagnostic(raw: dict, expected_handle: str) -> dict:
     """只记录结构与身份/时间字段，不记录正文、密钥或完整用户资料。"""
     def describe(value, depth=0):
         if isinstance(value, dict):
             result = {"keys": sorted(str(key) for key in value)}
-            allowed = {"id", "id_str", "screen_name", "tweet_created_at", "created_at"}
+            allowed = {"id", "id_str", "screen_name", "tweet_created_at", "created_at",
+                       "type", "is_pinned", "is_quote_status", "quoted_status_id_str"}
             for key, item in value.items():
                 name = str(key).lower()
                 # 用户只保留身份字段，不展开位置、简介等资料。
@@ -168,8 +173,9 @@ def normalize_socialdata_tweet(raw: dict, expected_handle: str | None = None,
         diagnostic = _socialdata_author_diagnostic(raw, expected_handle)
         log.error("SOCIALDATA_AUTHOR_MISMATCH_DIAGNOSTIC %s",
                   json.dumps(diagnostic, ensure_ascii=False, sort_keys=True))
-        raise ValueError(f"@{expected_handle} 时间线返回 @{handle} 的外层动态；"
-                         "无法确认管理层本人事件，停止归档")
+        raise UnverifiedTimelineEventError(
+            f"@{expected_handle} 时间线返回 @{handle} 的外层动态；"
+            "无法确认管理层本人事件，停止归档")
     text = raw.get("full_text")
     if not isinstance(text, str):
         text = raw.get("text")
@@ -216,6 +222,7 @@ class TwitterApiClient:
         self.api_key = api_key or os.getenv("SOCIALDATA_API_KEY", "")
         self.session = None
         self._user_ids: dict[str, str] = {}
+        self._retweet_recovery: dict[str, dict[str, dict[str, dict]]] = {}
 
     def _get(self, path: str, params: dict) -> dict:
         if not self.api_key:
@@ -279,6 +286,81 @@ class TwitterApiClient:
             self._user_ids[key] = _socialdata_id(profile.get("id_str") or profile.get("id"))
         return self._user_ids[key]
 
+    def _load_verified_retweet_recovery(self, name: str) -> dict[str, dict[str, dict]]:
+        """补查原生转推。搜索窗口有限，只恢复已找到的真实事件，不证明没有更新。"""
+        cache_key = name.casefold()
+        if cache_key in self._retweet_recovery:
+            return self._retweet_recovery[cache_key]
+        query = f"from:{name} filter:nativeretweets"
+        cursor = ""
+        seen_cursors = {""}
+        matches: dict[str, dict[str, dict]] = {}
+        max_pages = 5
+        for page in range(max_pages):
+            params = {"query": query, "type": "Latest"}
+            if cursor:
+                params["cursor"] = cursor
+            response = self._get("/twitter/search", params)
+            tweets = response.get("tweets")
+            if not isinstance(tweets, list) or "next_cursor" not in response:
+                raise ValueError(f"@{name} 转推补查响应缺少 tweets/next_cursor，停止归档")
+            next_cursor = response["next_cursor"]
+            if next_cursor is not None and not isinstance(next_cursor, str):
+                raise ValueError(f"@{name} 转推补查游标类型无效，停止归档")
+            next_cursor = next_cursor or ""
+            if not tweets and next_cursor:
+                raise ValueError(f"@{name} 转推补查当前页为空但分页未结束，停止归档")
+            for raw in tweets:
+                # 不信任查询表达式本身，必须重新核验每条结果的外层作者。
+                event = normalize_socialdata_tweet(raw, expected_handle=name)
+                source = event.get("retweeted_tweet")
+                if not isinstance(source, dict):
+                    continue
+                source_id = _socialdata_id(source.get("id"))
+                event_id = _socialdata_id(event.get("id"))
+                event_time = datetime.strptime(event["createdAt"], "%a %b %d %H:%M:%S %z %Y")
+                if source.get("createdAt"):
+                    source_time = datetime.strptime(source["createdAt"], "%a %b %d %H:%M:%S %z %Y")
+                    if event_time < source_time:
+                        raise ValueError(f"@{name} 转推补查事件时间早于原帖，停止归档")
+                by_event = matches.setdefault(source_id, {})
+                if event_id in by_event and by_event[event_id] != event:
+                    raise ValueError(f"@{name} 转推补查同一事件字段冲突，停止归档")
+                by_event[event_id] = event
+            log.info("@%s 转推补查：第 %d 页，返回 %d 条", name, page + 1, len(tweets))
+            if not next_cursor:
+                self._retweet_recovery[cache_key] = matches
+                return matches
+            if next_cursor in seen_cursors:
+                raise ValueError(f"@{name} 转推补查游标循环，停止归档")
+            seen_cursors.add(next_cursor)
+            cursor = next_cursor
+        raise ValueError(f"@{name} 转推补查达到 {max_pages} 页上限；不使用不完整结果，停止归档")
+
+    def _normalize_timeline_item(self, raw: dict, name: str) -> dict:
+        try:
+            return normalize_socialdata_tweet(raw, expected_handle=name)
+        except UnverifiedTimelineEventError as exc:
+            source_id = _socialdata_id(raw.get("id_str") or raw.get("id"))
+            source_handle = raw["user"]["screen_name"]
+            log.warning("@%s 时间线缺少本人外层事件：源作者 @%s，源帖 %s；尝试原生转推补查",
+                        name, source_handle, source_id)
+            matches = self._load_verified_retweet_recovery(name).get(source_id, {})
+            if len(matches) != 1:
+                reason = "未找到" if not matches else "找到多个，无法唯一对应"
+                raise UnverifiedTimelineEventError(
+                    f"@{name} 源帖 {source_id} 的本人转推事件{reason}；"
+                    "搜索原生转推约限最近 7-10 天，不能据此认定无更新，停止归档") from exc
+            event = next(iter(matches.values()))
+            verified_source = event["retweeted_tweet"]
+            verified_handle = (verified_source.get("author") or {}).get("userName")
+            if not isinstance(verified_handle, str) or verified_handle.casefold() != source_handle.casefold():
+                raise UnverifiedTimelineEventError(
+                    f"@{name} 转推补查原帖作者不一致，停止归档") from exc
+            log.info("SOCIALDATA_RETWEET_EVENT_RECOVERED @%s event_id=%s event_time=%s source=@%s/%s",
+                     name, event["id"], event["createdAt"], source_handle, source_id)
+            return event
+
     def last_tweets(self, user_name: str, cursor: str = "", include_replies: bool = False) -> dict:
         name = user_name.lstrip("@")
         uid = self._user_id(name)
@@ -296,7 +378,7 @@ class TwitterApiClient:
             raise ValueError(f"@{name} SocialData 下一页游标类型无效")
         next_cursor = next_cursor or ""
         return {
-            "tweets": [normalize_socialdata_tweet(t, expected_handle=name) for t in tweets],
+            "tweets": [self._normalize_timeline_item(t, name) for t in tweets],
             "has_next_page": bool(next_cursor),
             "next_cursor": next_cursor,
             "status": "success",
