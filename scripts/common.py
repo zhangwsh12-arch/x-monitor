@@ -117,6 +117,40 @@ def _socialdata_time(value: str) -> str:
     return parsed.strftime("%a %b %d %H:%M:%S %z %Y")
 
 
+def _socialdata_author_diagnostic(raw: dict, expected_handle: str) -> dict:
+    """只记录结构与身份/时间字段，不记录正文、密钥或完整用户资料。"""
+    def describe(value, depth=0):
+        if isinstance(value, dict):
+            result = {"keys": sorted(str(key) for key in value)}
+            allowed = {"id", "id_str", "screen_name", "tweet_created_at", "created_at"}
+            for key, item in value.items():
+                name = str(key).lower()
+                # 用户只保留身份字段，不展开位置、简介等资料。
+                if key == "user":
+                    if isinstance(item, dict):
+                        result[key] = {field: item.get(field) for field in
+                                       ("id", "id_str", "screen_name") if field in item}
+                    else:
+                        result[key] = {"type": type(item).__name__}
+                elif key in allowed:
+                    result[key] = item if isinstance(item, (str, int, float, bool, type(None))) else {"type": type(item).__name__}
+                elif any(part in name for part in ("retweet", "repost", "context")) or key == "quoted_status":
+                    if any(part in name for part in ("key", "token", "secret", "auth", "password", "cookie")):
+                        continue
+                    if depth < 4 and isinstance(item, (dict, list)):
+                        result[key] = describe(item, depth + 1)
+                    elif isinstance(item, (str, int, float, bool, type(None))):
+                        result[key] = item
+                    else:
+                        result[key] = {"type": type(item).__name__}
+            return result
+        if isinstance(value, list):
+            return {"count": len(value), "first_items": [describe(item, depth + 1) for item in value[:3]] if depth < 4 else []}
+        return {"type": type(value).__name__}
+
+    return {"expected_handle": expected_handle, "raw_structure": describe(raw)}
+
+
 def normalize_socialdata_tweet(raw: dict, expected_handle: str | None = None,
                                require_event: bool = True, depth: int = 0) -> dict:
     """适配为旧抓取字段。只用外层事件 ID/时间，绝不借用被转原帖日期。"""
@@ -130,6 +164,10 @@ def normalize_socialdata_tweet(raw: dict, expected_handle: str | None = None,
     if not isinstance(handle, str) or not handle:
         raise ValueError(f"动态 {tid} 缺少作者 screen_name")
     if expected_handle and handle.casefold() != expected_handle.casefold():
+        # 仅补充诊断信息：仍然中止，不跳过异常，不伪造管理层事件。
+        diagnostic = _socialdata_author_diagnostic(raw, expected_handle)
+        log.error("SOCIALDATA_AUTHOR_MISMATCH_DIAGNOSTIC %s",
+                  json.dumps(diagnostic, ensure_ascii=False, sort_keys=True))
         raise ValueError(f"@{expected_handle} 时间线返回 @{handle} 的外层动态；"
                          "无法确认管理层本人事件，停止归档")
     text = raw.get("full_text")
