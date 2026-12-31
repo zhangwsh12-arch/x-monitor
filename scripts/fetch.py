@@ -131,15 +131,21 @@ def _fetch_timeline(client: TwitterApiClient, handle: str, last_seen_id: str | N
 
 
 def fetch_account(client: TwitterApiClient, handle: str, last_seen_id: str | None,
-                  since: datetime, max_pages: int = 40) -> tuple[list[dict], str | None]:
-    """两条时间线分别完整回看，再按管理层外层事件 ID 合并；任一失败整体停止。"""
+                  since: datetime, max_pages: int = 40,
+                  fetch_replies: bool = True) -> tuple[list[dict], str | None]:
+    """完整回看已启用的时间线并按外层事件 ID 合并；默认保留回复补抓。"""
     if since.tzinfo is None:
         raise ValueError("since 必须带时区")
     if max_pages < 1:
         raise ValueError("max_pages 必须大于 0")
+    if not isinstance(fetch_replies, bool):
+        raise ValueError("fetch_replies 必须为布尔值")
     merged: dict[str, dict] = {}
     newest_id = last_seen_id
-    for include_replies in (False, True):
+    timelines = (False, True) if fetch_replies else (False,)
+    if not fetch_replies:
+        log.info("@%s: 已停用回复补抓，仅请求 tweets 主列表", handle)
+    for include_replies in timelines:
         items, newest = _fetch_timeline(client, handle, last_seen_id, since,
                                        include_replies, max_pages)
         for item in items:
@@ -165,7 +171,9 @@ def run_fetch(since: datetime) -> dict:
         handle = acc["handle"].lstrip("@")
         last_seen = (state.get(handle) or {}).get("last_seen_id")
         # 任一账号失败必须整体中止，不能将网络错误写成三个账号均无更新。
-        items, newest = fetch_account(client, handle, last_seen, since)
+        items, newest = fetch_account(
+            client, handle, last_seen, since,
+            fetch_replies=acc.get("fetch_replies", True))
         if newest:
             next_state[handle] = {**(state.get(handle) or {}), "last_seen_id": newest}
         counts = {"post": 0, "retweet": 0, "quote": 0, "reply": 0}
