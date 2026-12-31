@@ -2,7 +2,7 @@
   "accounts": [
     { "handle": "jamm3rd",       "name": "金亨泰" },
     { "handle": "_yoojoonseok",  "name": "Jason" },
-    { "handle": "hsyoo___",      "name": "Yoo" }
+    { "handle": "hsyoo___",      "name": "Yoo", "fetch_replies": false }
   ],
   "note": "handle 不带 @；name 为网页、关键词卡片、周报及推送显示名。"
 }
