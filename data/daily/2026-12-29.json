@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-31T14:48:40.804619+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 1,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2137801491729809629",
+          "kind": "post",
+          "url": "https://x.com/_yoojoonseok/status/2137801491729809629",
+          "text": "飲むのがもったいないです！\nIt’s too good to drink!\n#NIKKE #CM109 https://t.co/ZgKB4qClM4",
+          "created_at": "Tue Dec 29 06:42:48 +0000 2026",
+          "lang": "ja",
+          "metrics": {
+            "like": 27,
+            "retweet": 2,
+            "reply": 1,
+            "quote": 1,
+            "view": 1038
+          },
+          "author_handle": "_yoojoonseok",
+          "text_zh": "好喝到舍不得喝！\nIt’s too good to drink!\n#NIKKE #CM109 https://t.co/ZgKB4qClM4"
+        }
+      ],
+      "topic": "该账号今日在分享《NIKKE》联动饮品，感叹好喝到舍不得喝。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ]
+}
