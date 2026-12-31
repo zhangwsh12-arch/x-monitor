@@ -42,7 +42,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/x-monitor-oneoff"
           echo "HOTFIX_DIR=$RUNNER_TEMP/x-monitor-oneoff" >> "$GITHUB_ENV"
           cat > "$RUNNER_TEMP/x-monitor-oneoff/hotfix_runtime.py" <<'PY'
-          """一次性网页更新：精准隔离一个不明外层事件，保留历史和游标，阻断缺测发送。"""
+          """一次性网页更新：隔离已知对象及指定作者的一个新对象，保留历史和游标，阻断缺测发送。"""
           import ast
           import copy
           import inspect
@@ -55,6 +55,7 @@ jobs:
           TARGET = "hsyoo___"
           SOURCE_ID = "2083129402741911990"
           SOURCE_AUTHOR = "uzru0428"
+          ADDITIONAL_SOURCE_AUTHOR = "monjawaNIKKE"
           WORKFLOW_NAME = "X Monitor One-off Web Update - no messages"
           RECEIPT_REL = "data/oneoff_hotfix/hsyoo-2083129402741911990.json"
           MARKER = "oneoff_quarantine_2083129402741911990"
@@ -86,6 +87,23 @@ jobs:
               user = raw.get("user")
               handle = user.get("screen_name") if isinstance(user, dict) else None
               return isinstance(handle, str) and handle.casefold() == SOURCE_AUTHOR
+          
+          
+          def additional_case_id(raw, expected_handle):
+              """只在指定账号里捕获新源作者对象的实际ID；不猜ID，不放宽其他作者。"""
+              if not isinstance(raw, dict) or not isinstance(expected_handle, str) or expected_handle.casefold() != TARGET:
+                  return None
+              user = raw.get("user")
+              handle = user.get("screen_name") if isinstance(user, dict) else None
+              if not isinstance(handle, str) or handle.casefold() != ADDITIONAL_SOURCE_AUTHOR.casefold():
+                  return None
+              ids = [raw[key] for key in ("id_str", "id") if raw.get(key) is not None]
+              if not ids or any(isinstance(value, bool) or not isinstance(value, (str, int)) for value in ids):
+                  return None
+              values = [str(value) for value in ids]
+              if len(set(values)) != 1 or not values[0].isdigit() or int(values[0]) <= 0:
+                  return None
+              return values[0]
           
           
           def inject_guard(text, function_name, statement, *, before_assignment=None):
@@ -187,11 +205,28 @@ jobs:
                   try:
                       return original_normalize(raw, expected_handle=expected_handle, require_event=require_event, depth=depth)
                   except ValueError as exc:
-                      if not exact_case(raw, expected_handle) or "外层动态" not in str(exc):
+                      if "外层动态" not in str(exc):
                           raise
-                      context["issues"][SOURCE_ID] = {"handle": TARGET, "source_id": SOURCE_ID,
-                          "source_handle": SOURCE_AUTHOR, "reason": "missing_verified_outer_event", "event_date": "unknown"}
-                      common.log.warning("ONEOFF_QUARANTINED @%s source=%s；不推断事件日期，不推进此账号游标", TARGET, SOURCE_ID)
+                      if exact_case(raw, expected_handle):
+                          source_id, source_handle = SOURCE_ID, SOURCE_AUTHOR
+                          policy = "exact_known_object"
+                      else:
+                          source_id = additional_case_id(raw, expected_handle)
+                          if source_id is None:
+                              raise
+                          previous_id = context.get("additional_source_id")
+                          if previous_id is not None and previous_id != source_id:
+                              raise RuntimeError("@hsyoo___ 返回 @monjawaNIKKE 的多个不同对象；本次只授权额外隔离一个，停止，不写归档") from exc
+                          context["additional_source_id"] = source_id
+                          source_handle = ADDITIONAL_SOURCE_AUTHOR
+                          policy = "single_additional_object_from_author"
+                      previous = context["issues"].get(source_id)
+                      if previous and previous["source_handle"].casefold() != source_handle.casefold():
+                          raise RuntimeError("同一源帖ID出现不同作者，停止以避免混淆对象") from exc
+                      context["issues"][source_id] = {"handle": TARGET, "source_id": source_id,
+                          "source_handle": source_handle, "reason": "missing_verified_outer_event",
+                          "event_date": "unknown", "quarantine_policy": policy}
+                      common.log.warning("ONEOFF_QUARANTINED @%s source=@%s/%s；不推断事件日期，不推进此账号游标", TARGET, source_handle, source_id)
                       return SENTINEL
           
               # 复制当前客户端的分页/身份校验，只替换单条时间线归一化入口。
@@ -270,7 +305,7 @@ jobs:
                       return updates
                   first_key = context["since"].date().isoformat()
                   last_key = completed_date.isoformat()
-                  note = f"数据不完整：回看窗口 {first_key}—{last_key} 隔离了1个待核实对象（@{TARGET}）；无法确定它是否属于本日。已确认动态照常展示，禁止正式推送。"
+                  note = f"数据不完整：回看窗口 {first_key}—{last_key} 隔离了{len(context['issues'])}个待核实对象（@{TARGET}）；无法确定它是否属于本日。已确认动态照常展示，禁止正式推送。"
                   for key in sorted(history):
                       if not first_key <= key <= last_key:
                           continue
@@ -334,6 +369,7 @@ jobs:
               if context["issues"] and (target.get("data_integrity") or {}).get("complete") is not False:
                   raise RuntimeError("缺测标记缺失，停止，不提交")
               report = {"completed_date": completed.isoformat(), "quarantined_unique_objects": len(context["issues"]),
+                        "additional_source_id": context.get("additional_source_id"),
                         "issues": list(context["issues"].values()), "frozen_account": TARGET if context["issues"] else None,
                         "confirmed_counts": {account["handle"]: account["counts"] for account in target["accounts"]},
                         "source_date_not_used_as_event_date": True, "messages_sent": 0, "changed_guard_files": changed_files}
@@ -511,6 +547,48 @@ jobs:
                   own=html.split("@hsyoo___",1)[1].split("</section>",1)[0]
                   self.assertIn("非完整总数",own); self.assertIn("不能据此认定该日无更新",own)
                   self.assertNotIn("该日无新增内容。",own)
+              def test_additional_author_single_id_captured_and_skipped(self):
+                  simulated_id="2083000000000000091"
+                  pages={"":{"tweets":[raw("monjawaNIKKE",simulated_id)],"next_cursor":"p2"},"p2":{"tweets":[raw()],"next_cursor":None}}
+                  calls=self.execute(pages)
+                  report=self.load(hotfix.RECEIPT_REL)
+                  self.assertEqual(report["additional_source_id"],simulated_id)
+                  self.assertEqual(report["quarantined_unique_objects"],1)
+                  self.assertEqual(sum(p.get("cursor")=="p2" for _,p in calls),2)
+                  self.assertEqual(self.load("data/state.json")["hsyoo___"],self.initial["hsyoo___"])
+                  self.assertEqual(report["messages_sent"],0)
+                  self.assertFalse(any(it["id"]==simulated_id for a in self.load("data/daily/2026-12-30.json")["accounts"] for it in a["items"]))
+              def test_known_plus_single_additional_object_counted_honestly(self):
+                  self.execute({"":{"tweets":[bad(),raw("monjawaNIKKE","2083000000000000091"),raw()],"next_cursor":None}})
+                  report=self.load(hotfix.RECEIPT_REL); self.assertEqual(report["quarantined_unique_objects"],2)
+                  self.assertEqual({i["source_handle"] for i in report["issues"]},{"uzru0428","monjawaNIKKE"})
+                  self.assertIn("隔离了2个待核实对象",(self.root/"docs/index.html").read_text(encoding="utf-8"))
+              def test_second_additional_id_fails_before_archive(self):
+                  with self.assertRaisesRegex(RuntimeError,"多个不同对象"):
+                      self.execute({"":{"tweets":[raw("monjawaNIKKE","2083000000000000091")],"next_cursor":"p2"},"p2":{"tweets":[raw("monjawaNIKKE","2083000000000000092")],"next_cursor":None}})
+                  self.assertFalse((self.root/hotfix.RECEIPT_REL).exists())
+                  self.assertFalse((self.root/"data/daily/2026-12-30.json").exists())
+                  self.assertEqual(self.load("data/state.json"),self.initial)
+              def test_additional_author_only_in_requested_account(self):
+                  with self.assertRaises(ValueError):
+                      self.execute(others={"":{"tweets":[raw("monjawaNIKKE","2083000000000000091")],"next_cursor":None}})
+                  self.assertEqual(self.load("data/state.json"),self.initial)
+              def test_additional_id_must_be_consistent_and_real_numeric(self):
+                  for item in [{**raw("monjawaNIKKE","2083000000000000091"),"id":True},
+                               {**raw("monjawaNIKKE","2083000000000000091"),"id":1},
+                               {**raw("monjawaNIKKE","2083000000000000091"),"id_str":"unknown"}]:
+                      self.assertIsNone(hotfix.additional_case_id(item,"hsyoo___"))
+                  self.assertIsNone(hotfix.additional_case_id(raw("someone","2083000000000000091"),"hsyoo___"))
+              def test_valid_outer_retweet_of_additional_author_not_skipped(self):
+                  self.execute({"":{"tweets":[raw(retweeted_status=raw("monjawaNIKKE","2083000000000000091","2026-07-01T00:00:00Z"),full_text="RT @monjawaNIKKE: 离线模拟")],"next_cursor":None}})
+                  report=self.load(hotfix.RECEIPT_REL); self.assertEqual(report["quarantined_unique_objects"],0)
+                  own=self.load("data/daily/2026-12-30.json")["accounts"][0]["items"][0]
+                  self.assertEqual(own["kind"],"retweet"); self.assertEqual(own["source_tweet"]["handle"],"monjawaNIKKE")
+              def test_same_id_with_conflicting_source_authors_fails(self):
+                  with self.assertRaisesRegex(RuntimeError,"不同作者"):
+                      self.execute({"":{"tweets":[bad(),raw("monjawaNIKKE",hotfix.SOURCE_ID)],"next_cursor":None}})
+                  self.assertFalse((self.root/hotfix.RECEIPT_REL).exists())
+                  self.assertEqual(self.load("data/state.json"),self.initial)
           if __name__=="__main__": unittest.main(verbosity=2)
           PY
           cat > "$RUNNER_TEMP/x-monitor-oneoff/pages_publish.py" <<'PY'
