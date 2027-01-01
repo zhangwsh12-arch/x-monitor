@@ -274,7 +274,23 @@
           "status": "sent"
         }
       ]
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "status": "empty",
+      "updates": 0,
+      "run_token": "53072400456:1",
+      "parts": [],
+      "skip_reason": "skipped_stale_daily"
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "status": "empty",
+      "updates": 0,
+      "run_token": "53072400456:1",
+      "parts": [],
+      "skip_reason": "skipped_stale_daily"
     }
   },
-  "checksum": "f80b3a2f74fee24508c9ca1b79af725ab683bd2e2c1287bd3566da5637398490"
+  "checksum": "56329842549b1c357daa25e6d3b507f3d4c35c1a65f135ffcdc0e59da48b2536"
 }
