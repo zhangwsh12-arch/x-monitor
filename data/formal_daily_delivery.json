@@ -307,7 +307,7 @@
     },
     "2027-01-01": {
       "date": "2027-01-01",
-      "status": "sending",
+      "status": "sent",
       "updates": 14,
       "run_token": "53233065790:1",
       "archive_sha256": "50ae76ea3cc8dd198567a88e25bd5529fac552d6fc147043852bfb697b1e52f6",
@@ -325,5 +325,5 @@
       ]
     }
   },
-  "checksum": "6c1f127100cebd6e1d1e6e18059e982022ab0db1c31b7ea05a5f32b8d3bc164a"
+  "checksum": "8af101588bb1bd8ff28f4b00200dd1653bad9bab3ea69256834fce93b67f7694"
 }
