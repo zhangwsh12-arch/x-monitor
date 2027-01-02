@@ -1,0 +1,365 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-02T10:01:50.674681+08:00",
+  "archive_basis": "created_at_beijing_day",
+  "accounts": [
+    {
+      "handle": "jamm3rd",
+      "name": "金亨泰",
+      "counts": {
+        "post": 0,
+        "retweet": 13,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2138986505720971469",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138986505720971469",
+          "text": "RT @PRISCILLA290930: 明けましておめでとうございます ！🎍\nみなさまにとって良い一年になりますように\n\nHappy New Year!🎉\nI hope you all have a wonderful year https://t.co/qgrRKnBOTC",
+          "created_at": "Fri Jan 01 13:11:38 +0000 2027",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 12,
+            "reply": 0,
+            "quote": 0,
+            "view": 1364
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "PRISCILLA290930",
+            "text": "明けましておめでとうございます ！🎍\nみなさまにとって良い一年になりますように\n\nHappy New Year!🎉\nI hope you all have a wonderful year https://t.co/qgrRKnBOTC",
+            "url": "https://x.com/PRISCILLA290930/status/2138651390717362576"
+          }
+        },
+        {
+          "id": "2138986192884597117",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138986192884597117",
+          "text": "RT @teanasts: Nikkeのコミケ終了挨拶は本当に良かった\n\n熱気と人望が違う\n\n#C109 https://t.co/dMNSJDqXGt",
+          "created_at": "Fri Jan 01 13:10:23 +0000 2027",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 173,
+            "reply": 0,
+            "quote": 0,
+            "view": 1197
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "teanasts",
+            "text": "Nikkeのコミケ終了挨拶は本当に良かった\n\n熱気と人望が違う\n\n#C109 https://t.co/dMNSJDqXGt",
+            "url": "https://x.com/teanasts/status/2138548031054397521"
+          }
+        },
+        {
+          "id": "2138984510788403436",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138984510788403436",
+          "text": "RT @CrimsonRoze: Happy New Year!!! 🎉Good bye 2️⃣0️⃣2️⃣6️⃣ and Welcome 2️⃣0️⃣2️⃣7️⃣✨ EVE watching the ball drop with me on 📺I I think she re…",
+          "created_at": "Fri Jan 01 13:03:42 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 14,
+            "reply": 0,
+            "quote": 0,
+            "view": 1270
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "CrimsonRoze",
+            "text": "Happy New Year!!! 🎉Good bye 2️⃣0️⃣2️⃣6️⃣ and Welcome 2️⃣0️⃣2️⃣7️⃣✨ EVE watching the ball drop with me on 📺I I think she really likes the confetti 🎊 🤭\nMay EVE keeps rockin’🔥 https://t.co/SHPXOoFDen",
+            "url": "https://x.com/CrimsonRoze/status/2138872209170891180"
+          }
+        },
+        {
+          "id": "2138984390512574904",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138984390512574904",
+          "text": "RT @SADOUKUJIRA: HAPPY NEW YEAR 2027 https://t.co/DLfKCLAV9G",
+          "created_at": "Fri Jan 01 13:03:13 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 169,
+            "reply": 0,
+            "quote": 0,
+            "view": 1019
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "SADOUKUJIRA",
+            "text": "HAPPY NEW YEAR 2027 https://t.co/DLfKCLAV9G",
+            "url": "https://x.com/SADOUKUJIRA/status/2138661906948993127"
+          }
+        },
+        {
+          "id": "2138984363861934267",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138984363861934267",
+          "text": "RT @pbzero_official: Happy New Year! 🎉\n\nAs 2026 comes to a close, these are just a few of the many reasons we have to celebrate.\n\nWe’re dee…",
+          "created_at": "Fri Jan 01 13:03:07 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 420,
+            "reply": 0,
+            "quote": 0,
+            "view": 987
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "pbzero_official",
+            "text": "Happy New Year! 🎉\n\nAs 2026 comes to a close, these are just a few of the many reasons we have to celebrate.\n\nWe’re deeply grateful for every honor Phantom Blade Zero has received and for the incredible support from players around the world.\n\nHere's to an exciting 2027! 🥂 https://t.co/HT8Gf2dU9N",
+            "url": "https://x.com/pbzero_official/status/2138656313307734389"
+          }
+        },
+        {
+          "id": "2138984303891812655",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138984303891812655",
+          "text": "RT @Damcheong7: Happy New Year!\nI illustrated Dorothy: Goddess for the Goddess of Victory: NIKKE 2027 New Year celebration.\n\n#NIKKEDorothy…",
+          "created_at": "Fri Jan 01 13:02:53 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 620,
+            "reply": 0,
+            "quote": 0,
+            "view": 1056
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "Damcheong7",
+            "text": "Happy New Year!\nI illustrated Dorothy: Goddess for the Goddess of Victory: NIKKE 2027 New Year celebration.\n\n#NIKKEDorothy https://t.co/o066IlWYVS",
+            "url": "https://x.com/Damcheong7/status/2138924033538425210"
+          }
+        },
+        {
+          "id": "2138983788998971750",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138983788998971750",
+          "text": "RT @NIKKE_japan: 【開発・運営より新年のご挨拶】\n2027年を迎え、『勝利の女神：NIKKE』は5年目の歩みを進めていきます✨\n\nディレクターのユ・ヒョンソクと開発チームより、指揮官の皆さまへ新年のご挨拶をお届けします🎬… https://t.co/JsOEGB…",
+          "created_at": "Fri Jan 01 13:00:50 +0000 2027",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 787,
+            "reply": 0,
+            "quote": 0,
+            "view": 921
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "NIKKE_japan",
+            "text": "【開発・運営より新年のご挨拶】\n2027年を迎え、『勝利の女神：NIKKE』は5年目の歩みを進めていきます✨\n\nディレクターのユ・ヒョンソクと開発チームより、指揮官の皆さまへ新年のご挨拶をお届けします🎬\n\nシーズン1を共に歩んでくださった指揮官の皆さまへの感謝と、これから始まるシーズン2に向けた開発チームの思いをお伝えします。\n\nさらに、一年間のご声援に感謝を込めて、新年限定の報酬をご用意しました🎁\n報酬は1月1日にゲーム内メールにて配布いたしましたので、ぜひゲームにログインして、お受け取りください！\n\n新たな一年も、物語は続いていきます。\n指揮官の皆さま、2027年もどうぞよろしくお願いいたします🍑\n\n※メールの有効期限は、配布から7日間となります。\n\n#NIKKE新年2027",
+            "url": "https://x.com/NIKKE_japan/status/2138863812384276615"
+          }
+        },
+        {
+          "id": "2138983759097794614",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138983759097794614",
+          "text": "RT @NIKKE_japan: 【あけましておめでとうございます】\nアークを訪れたゴッデス部隊。\nどうやら、どこへ遊びに行こうか相談しているようです✨️\n\n指揮官は、ゴッデス部隊と一緒にどこで新年最初の一日を過ごしたいですか？🎍\n\n2027年も『勝利の女神：NIKKE』と共に…",
+          "created_at": "Fri Jan 01 13:00:43 +0000 2027",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 3603,
+            "reply": 0,
+            "quote": 0,
+            "view": 812
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "NIKKE_japan",
+            "text": "【あけましておめでとうございます】\nアークを訪れたゴッデス部隊。\nどうやら、どこへ遊びに行こうか相談しているようです✨️\n\n指揮官は、ゴッデス部隊と一緒にどこで新年最初の一日を過ごしたいですか？🎍\n\n2027年も『勝利の女神：NIKKE』と共に、素敵な思い出を紡いでいきましょう！\n\n指揮官の皆さま、あけましておめでとうございます🍑\n\n🎨イラスト：Mell(@mellymelly_luv)\n\n#NIKKE",
+            "url": "https://x.com/NIKKE_japan/status/2138923205238702408"
+          }
+        },
+        {
+          "id": "2138983735936901505",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138983735936901505",
+          "text": "RT @NIKKE_en: 【GODDESS OF VICTORY: NIKKE Producer's New Year Greetings 2027】\n\nAs 2026 comes to a close, NIKKE enters its fifth year 🎉\n\nDire…",
+          "created_at": "Fri Jan 01 13:00:37 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 405,
+            "reply": 0,
+            "quote": 0,
+            "view": 853
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "NIKKE_en",
+            "text": "【GODDESS OF VICTORY: NIKKE Producer's New Year Greetings 2027】\n\nAs 2026 comes to a close, NIKKE enters its fifth year 🎉\n\nDirector Yoo HyungSuk and the Dev team have prepared a special New Year's message for all Commanders ✨\n\nIn addition to expressing their gratitude to everyone who stayed with NIKKE through Season 1, the Dev team also shares what they're thinking when preparing for the upcoming Season 2, and wishes to open up their hearts as the Dev team of GODDESS OF VICTORY: NIKKE.\n\nPlus, to express our gratitude for Commanders' support throughout the year, we also secure New Year's exclusive rewards for everyone 🎁\n\nThe rewards will be delivered via in-game mail on January 1, 2027.\nBe sure to log in and claim your first surprise of the New Year!\n*The mail is valid for 7 days from the date of distribution.\n\nA new year begins, but the story continues.\nThank you for being with us on this journey.\nWe look forward to another wonderful year with you, Commanders!\n\n#NIKKENewYear2027",
+            "url": "https://x.com/NIKKE_en/status/2138863704360010228"
+          }
+        },
+        {
+          "id": "2138983556856914248",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138983556856914248",
+          "text": "RT @ykintsuba: 建設現場のクレーンに登る方法\n1度は行ってみたい絶景スポットです https://t.co/GJ4IkGVfjA",
+          "created_at": "Fri Jan 01 12:59:55 +0000 2027",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 219,
+            "reply": 0,
+            "quote": 0,
+            "view": 1102
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "ykintsuba",
+            "text": "建設現場のクレーンに登る方法\n1度は行ってみたい絶景スポットです https://t.co/GJ4IkGVfjA",
+            "url": "https://x.com/ykintsuba/status/2138878185463054460"
+          }
+        },
+        {
+          "id": "2138983473406939144",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138983473406939144",
+          "text": "RT @yokotaro: アケマシテオメデトウゴザイマスコトシモヨロシクオネガイイタシマス\nHAPPY NEW YEAR https://t.co/HTAeXvAWqd",
+          "created_at": "Fri Jan 01 12:59:35 +0000 2027",
+          "lang": "ja",
+          "metrics": {
+            "like": 0,
+            "retweet": 1462,
+            "reply": 0,
+            "quote": 0,
+            "view": 1064
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "yokotaro",
+            "text": "アケマシテオメデトウゴザイマスコトシモヨロシクオネガイイタシマス\nHAPPY NEW YEAR https://t.co/HTAeXvAWqd",
+            "url": "https://x.com/yokotaro/status/2138667751057379342"
+          }
+        },
+        {
+          "id": "2138983313998332166",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138983313998332166",
+          "text": "RT @PlayStationCA: Happy New Year’s, Eve 🌸 https://t.co/ubXeECGQjO",
+          "created_at": "Fri Jan 01 12:58:57 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 82,
+            "reply": 0,
+            "quote": 0,
+            "view": 1183
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "PlayStationCA",
+            "text": "Happy New Year’s, Eve 🌸 https://t.co/ubXeECGQjO",
+            "url": "https://x.com/PlayStationCA/status/2138645678259855606"
+          }
+        },
+        {
+          "id": "2138983263817638044",
+          "kind": "retweet",
+          "url": "https://x.com/jamm3rd/status/2138983263817638044",
+          "text": "RT @StellarBlade: Wishing everyone an absolutely stellar New Year! 💫 https://t.co/COcDeGxrQU",
+          "created_at": "Fri Jan 01 12:58:45 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 2958,
+            "reply": 0,
+            "quote": 0,
+            "view": 868
+          },
+          "author_handle": "jamm3rd",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "Wishing everyone an absolutely stellar New Year! 💫 https://t.co/COcDeGxrQU",
+            "url": "https://x.com/StellarBlade/status/2138847687931805808"
+          }
+        }
+      ],
+      "topic": "账号今日集中转发新年祝福，重点围绕《胜利女神：NIKKE》五周年及游戏圈贺岁内容。"
+    },
+    {
+      "handle": "_yoojoonseok",
+      "name": "Jason",
+      "counts": {
+        "post": 0,
+        "retweet": 1,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [
+        {
+          "id": "2139021088252395574",
+          "kind": "retweet",
+          "url": "https://x.com/_yoojoonseok/status/2139021088252395574",
+          "text": "RT @StellarBlade: Wishing everyone an absolutely stellar New Year! 💫 https://t.co/COcDeGxrQU",
+          "created_at": "Fri Jan 01 15:29:03 +0000 2027",
+          "lang": "en",
+          "metrics": {
+            "like": 0,
+            "retweet": 2958,
+            "reply": 0,
+            "quote": 0,
+            "view": 3
+          },
+          "author_handle": "_yoojoonseok",
+          "source_tweet": {
+            "handle": "StellarBlade",
+            "text": "Wishing everyone an absolutely stellar New Year! 💫 https://t.co/COcDeGxrQU",
+            "url": "https://x.com/StellarBlade/status/2138847687931805808"
+          }
+        }
+      ],
+      "topic": "转发《剑星》官方新年祝福，关注游戏《剑星》的新年动态。"
+    },
+    {
+      "handle": "hsyoo___",
+      "name": "Yoo",
+      "counts": {
+        "post": 0,
+        "retweet": 0,
+        "quote": 0,
+        "reply": 0
+      },
+      "items": [],
+      "topic": "今日无更新"
+    }
+  ],
+  "keywords": {
+    "accounts": {
+      "jamm3rd": [
+        "NIKKE新年",
+        "新年贺词",
+        "NIKKE五周年",
+        "游戏官方动态"
+      ],
+      "_yoojoonseok": [
+        "NIKKE周边",
+        "LUFONA新作",
+        "SHIFT UP",
+        "角色喜爱"
+      ],
+      "hsyoo___": [
+        "NIKKE同人",
+        "反对诽谤",
+        "角色喜爱",
+        "节日问候"
+      ]
+    },
+    "common": [
+      "NIKKE",
+      "角色喜爱"
+    ]
+  }
+}

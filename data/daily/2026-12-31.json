@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2027-01-01T09:56:55.629631+08:00",
+  "generated_at": "2027-01-02T10:01:50.674681+08:00",
   "archive_basis": "created_at_beijing_day",
   "accounts": [
     {
@@ -22,10 +22,10 @@
           "lang": "ja",
           "metrics": {
             "like": 0,
-            "retweet": 1941,
+            "retweet": 2011,
             "reply": 0,
             "quote": 0,
-            "view": 1426
+            "view": 1486
           },
           "author_handle": "jamm3rd",
           "source_tweet": {
@@ -57,7 +57,7 @@
           "lang": "ja",
           "metrics": {
             "like": 0,
-            "retweet": 1941,
+            "retweet": 2011,
             "reply": 0,
             "quote": 0,
             "view": 13
@@ -71,7 +71,7 @@
           "text_zh": "RT @hsyoo___: 我觉得，大家以各自的方式表达对角色喜爱之情的样子，是非常美好的。\n\n如果在这个汇聚了这些心意的地方，有什么不美好的东西，那难道不是不尊重他人的心意、说出无情话语的行为吗？…"
         }
       ],
-      "topic": "该账号在讨论尊重他人对角色的喜爱表达，反对无情言论。"
+      "topic": "该账号在讨论粉丝表达角色喜爱时应彼此尊重、避免无情言论。"
     },
     {
       "handle": "hsyoo___",
@@ -91,17 +91,17 @@
           "created_at": "Wed Dec 30 23:37:24 +0000 2026",
           "lang": "ja",
           "metrics": {
-            "like": 6149,
-            "retweet": 1941,
-            "reply": 89,
-            "quote": 237,
-            "view": 714891
+            "like": 6406,
+            "retweet": 2011,
+            "reply": 98,
+            "quote": 256,
+            "view": 796293
           },
           "author_handle": "hsyoo___",
           "text_zh": "我认为，以各自的方式表达对角色的喜爱之情，是非常美好的姿态。\n\n如果在这份心意汇聚的地方存在不美好的事物，那恐怕就是不去尊重他人的心意、说出无情话语的行为吧。\n\n不经意的一句话，有时会践踏某人精心培育的梦想，在心中留下深深的伤痕。\n\n恳请大家停止对登台者的诽谤中伤。🙏\n\n#NIKKEコミケ109"
         }
       ],
-      "topic": "呼吁停止对NIKKE同人登台者的诽谤中伤，尊重他人对角色的喜爱。"
+      "topic": "呼吁停止对NIKKE登台者的诽谤中伤，尊重他人对角色的喜爱。"
     }
   ],
   "keywords": {
